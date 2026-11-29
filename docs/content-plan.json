@@ -811,6 +811,31 @@
       "remainingBlocker": "All three articles and cards need mobile-width visual review. Local Chromium exits 127: /usr/lib/chromium/chromium: not found. Cloud browser exposes no viewport-resize capability. Next: use a working mobile-capable browser to inspect all six renderings, then rerun the live daily gate.",
       "searchConsoleStatus": "Weekly 25 November check found no PAYE property available; next review 2 December.",
       "automationStatus": "No automation settings changed in this run."
+    },
+    {
+      "date": "2026-11-29",
+      "articles": [
+        {
+          "title": "NSSF Retirement Claims: Documents and Checks",
+          "slug": "nssf-retirement-claim-preparation",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Pay After Suspension: Payroll Reconciliation",
+          "slug": "payroll-after-suspension-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "title": "Duplicate Payroll Records: Checks Before Merging",
+          "slug": "duplicate-employee-payroll-records",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Queue exhausted. Retirement claim submission differs from quotation review; suspension reconciliation differs from agreed unpaid leave; duplicate employee identity/history resolution differs from run approval. Bonus comparison rejected as overlapping retention article.",
+      "verificationStatus": "Pending build and production verification"
     }
   ],
   "nextBatch": [
