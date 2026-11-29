@@ -835,13 +835,16 @@
         }
       ],
       "selectionNote": "Queue exhausted. Retirement claim submission differs from quotation review; suspension reconciliation differs from agreed unpaid leave; duplicate employee identity/history resolution differs from run approval. Bonus comparison rejected as overlapping retention article.",
-      "verificationStatus": "Pending build and production verification"
+      "verificationStatus": "PUBLISHING INCOMPLETE: three live articles. Build, blog audit, payroll tests and production daily gate PASS. Desktop articles and blog cards visually PASS. Mandatory mobile-width review remains blocked.",
+      "releaseCommit": "8947b64a505b735b85afb6bee26b760187f419e3",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/6YhDSnhaXsQ5pMEf78DXTdYXZeLe",
+      "remainingBlocker": "Local Chromium exits127: /usr/lib/chromium/chromium: not found. Cloud browser exposes no viewport-resize capability. Review all three articles/cards at mobile width in a working browser, then rerun live daily gate. No automation settings changed."
     }
   ],
   "nextBatch": [
-    "Payroll reconciliation after unpaid suspension",
-    "NSSF retirement claim preparation",
-    "Comparing a guaranteed bonus with a discretionary bonus"
+    "NSSF benefit payment returned by bank: claim follow-up",
+    "Payroll correction after a changed court attachment order",
+    "Checking a payslip after a promotion with new benefits"
   ],
   "rules": [
     "Check latest main and existing content to avoid duplicate publishing.",

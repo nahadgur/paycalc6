@@ -14,3 +14,8 @@ Three original built-in generated images: exec-25d429d9-2b30-4594-98de-7b797268d
 Hub assignments: retirement /nssf-calculator, suspension /, duplicates /employer-cost-calculator. Contextual inbound links from contribution-check, salary-arrears and payroll-migration articles. Existing reciprocal grids include new spokes. Supporting guides and at least two relevant published siblings supplied.
 
 Build passed. An audit invoked before build completion initially found absent generated HTML; rerun after successful build passed. Blog audit126articles/five redirects/four drafts, payroll regressions and built daily gate all PASS; no checks weakened. Production and rendered review pending. Weekly25November Search Console check lacked PAYE property; next2December. No automation settings changed.
+
+## Production outcome
+Release8947b64a505b735b85afb6bee26b760187f419e3 pushed with expected-head lease; exact Vercel status success. Deployment: https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/6YhDSnhaXsQ5pMEf78DXTdYXZeLe . Production daily gate PASS for3: sitemap/index, dates, canonical, metadata/schema, reciprocal calculator links and image responses. Desktop live heroes and all3blog cards visually reviewed: loaded relevant images, readable titles and matching hub breadcrumbs. All3official source URLs HTTP200.
+
+PUBLISHING INCOMPLETE: mobile-width visual review still required for all3articles/cards. Fresh Chromium exit127: /usr/lib/chromium/chromium: not found. Cloud browser documentation exposes no viewport resize. Restore a mobile-capable review browser and rerun live gate after inspection. No automation settings changed.
