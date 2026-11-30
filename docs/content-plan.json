@@ -839,12 +839,38 @@
       "releaseCommit": "8947b64a505b735b85afb6bee26b760187f419e3",
       "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/6YhDSnhaXsQ5pMEf78DXTdYXZeLe",
       "remainingBlocker": "Local Chromium exits127: /usr/lib/chromium/chromium: not found. Cloud browser exposes no viewport-resize capability. Review all three articles/cards at mobile width in a working browser, then rerun live daily gate. No automation settings changed."
+    },
+    {
+      "date": "2026-11-30",
+      "articles": [
+        {
+          "title": "NSSF Benefit Payment Not Received: What to Check",
+          "slug": "nssf-benefit-payment-not-received",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Adding SHA Dependants: Documents and Checks",
+          "slug": "add-sha-dependants-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Payroll After an Employee’s Death in Kenya",
+          "slug": "payroll-after-employee-death-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Original queue exhausted. Court-order amendment and promotion follow-ups rejected as overlapping existing complete articles; HELB statement candidate also rejected. Selected payment tracing after an NSSF claim, SHA family-record additions and statutory payroll duties after death.",
+      "verificationStatus": "Build, blog audit (129 published, five redirects, four excluded drafts), payroll regression and built daily release gate PASS. Deployment and live/visual verification pending.",
+      "searchConsoleStatus": "30 November: connected Search Console list returned no sites. No performance claims or volumes inferred."
     }
   ],
   "nextBatch": [
-    "NSSF benefit payment returned by bank: claim follow-up",
-    "Payroll correction after a changed court attachment order",
-    "Checking a payslip after a promotion with new benefits"
+    "NSSF funeral grant: claimant and payment evidence",
+    "SHA records when a child turns 18",
+    "Payroll after a business transfer: employee records"
   ],
   "rules": [
     "Check latest main and existing content to avoid duplicate publishing.",
