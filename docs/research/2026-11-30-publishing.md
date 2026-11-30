@@ -44,3 +44,11 @@ Paths:
 Pending build, regression, daily gate, exact-commit deployment, production content/link/image checks and desktop/mobile visual reviews. Local Chromium presently exits127 because /usr/lib/chromium/chromium is missing; investigate available browser review capability before final outcome. Do not count an unreviewed rendering as passed.
 
 Build, blog audit129/five redirects/four drafts, payroll regression and built daily release gate passed. Existing publication dates and draft states preserved.
+
+## Confirmed production outcome
+
+Release ba89de9e4590892a89987d73902ae72800cfa21f deployed successfully according to exact-commit Vercel GitHub status: https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/6MnXx9NztRsU2mGqoWXLgqHiGRH9 . Production daily gate PASS for all three articles, including reciprocal calculator links, sitemap, index, canonical/date/schema/social/featured image metadata and fetched image bytes. Extra check matched all three full article bodies, oneH1 each and SHA256 image hashes to local assets; twelve contextual internal destinations and allthree existing-content inbound links resolved. Editorial claims and examples reviewed against the source map above.
+
+Desktop article heroes and blog cards visually PASS at1353CSSpx. Local browser binary missing and cloud DevTools blocked by organisation; neither restriction bypassed. Native browser Ctrl+equal zoom worked at400%, giving measured330–340CSSpx viewport, mobile navigation and wrapped single-column content. Inspected allthree article headers, heroes and calculator CTAs plus allthree blog cards at that width, scrolling lazy images into view before judging loading/crop. No horizontal overflow in measured articles/index. Restored100% browserzoom after review. This is a mobile-width responsive-layout review, not a claim of physical-device emulation. All required desktop/mobile image checks now PASS for30November. Prior daily batches were not retroactively marked complete.
+
+Existing publisher automation6ad892d512b88191a11afca387e591f2 confirmed enabled; no duplicate task or settings change. Search Console lookup returned no connected sites. No remaining blocker for this batch.

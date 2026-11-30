@@ -863,8 +863,13 @@
         }
       ],
       "selectionNote": "Original queue exhausted. Court-order amendment and promotion follow-ups rejected as overlapping existing complete articles; HELB statement candidate also rejected. Selected payment tracing after an NSSF claim, SHA family-record additions and statutory payroll duties after death.",
-      "verificationStatus": "Build, blog audit (129 published, five redirects, four excluded drafts), payroll regression and built daily release gate PASS. Deployment and live/visual verification pending.",
-      "searchConsoleStatus": "30 November: connected Search Console list returned no sites. No performance claims or volumes inferred."
+      "verificationStatus": "COMPLETE: three distinct new articles live. Build, blog audit, payroll regression, built and production daily gates PASS. Full deployed article bodies, one H1 each, exact image bytes, twelve internal destinations and three contextual inbound links verified. Desktop and mobile CSS-width article/card visual reviews PASS.",
+      "searchConsoleStatus": "30 November: connected Search Console list returned no sites. No performance claims or volumes inferred.",
+      "releaseCommit": "ba89de9e4590892a89987d73902ae72800cfa21f",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/6MnXx9NztRsU2mGqoWXLgqHiGRH9",
+      "remainingBlocker": null,
+      "automationStatus": "Existing daily publisher confirmed enabled on30November; settings unchanged.",
+      "visualReview": "Native browser zoom at400% produced measured330–340CSS-pixel viewport widths and mobile navigation/layout; all three article heroes and index cards inspected after scrolling images into view. Desktop restored100%,1353CSS pixels. This is responsive-layout review, not physical-device emulation."
     }
   ],
   "nextBatch": [
