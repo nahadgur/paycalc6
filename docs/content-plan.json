@@ -870,12 +870,38 @@
       "remainingBlocker": null,
       "automationStatus": "Existing daily publisher confirmed enabled on30November; settings unchanged.",
       "visualReview": "Native browser zoom at400% produced measured330–340CSS-pixel viewport widths and mobile navigation/layout; all three article heroes and index cards inspected after scrolling images into view. Desktop restored100%,1353CSS pixels. This is responsive-layout review, not physical-device emulation."
+    },
+    {
+      "date": "2026-12-01",
+      "articles": [
+        {
+          "title": "NSSF Funeral Grant in Kenya: Eligibility and Claims",
+          "slug": "nssf-funeral-grant-kenya",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "SHA Registration at 18: Updating Your Child’s Record",
+          "slug": "sha-registration-at-18",
+          "hub": "/",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Payroll After a Business Transfer in Kenya",
+          "slug": "payroll-business-transfer-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Original queue exhausted. Separate funeral-grant deadline and claimant rules; adult SHA registration and continued-beneficiary conditions; legal-employer/continuity records on a business transfer. Adjacent survivor, dependant-addition and software-handover coverage reviewed for overlap.",
+      "verificationStatus": "Prepared; build and production verification pending.",
+      "searchConsoleStatus": "Latest connected-site check on 30 November returned no sites; no performance or volume claims."
     }
   ],
   "nextBatch": [
-    "NSSF funeral grant: claimant and payment evidence",
-    "SHA records when a child turns 18",
-    "Payroll after a business transfer: employee records"
+    "NSSF contribution statement for a deceased member: authority and records",
+    "SHA household income changes: updating assessment information",
+    "Payroll records for employees returning after a break in service"
   ],
   "rules": [
     "Check latest main and existing content to avoid duplicate publishing.",
