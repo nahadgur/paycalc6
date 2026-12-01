@@ -30,4 +30,10 @@ Subjects:
 Original PNGs preserved in generated_images. Final files public/blog-images/<slug>-featured.jpg,1200x630 JPEG, quality84 progressive,115507/118998/126960 bytes. Final optimized files visually inspected; relevant subjects, clean crops, no fabricated records or official marks. Descriptive alt text and metadata fields supplied.
 
 ## Release checks
-Pending completion; do not count prepared files as publication.
+Build, blog audit (132 published, five redirects, four drafts), payroll regression and built daily release gate PASS. Metadata/date/draft preservation check PASS. All eight external source URLs returned HTTP200 with correct HTML/PDF types.
+
+Article release badde5fdda13016203ee7c695d8c1aba528d5a3b deployed successfully per exact-commit Vercel status: https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/4pak4BEKatYFETTGMMbRL3CnG4yR . Production daily gate PASS for all three, including canonical/date/Article/breadcrumb/social metadata, blog and sitemap inclusion, reciprocal calculator links and actual images. Extra production checks matched all three complete article bodies and SHA256 image bytes, oneH1 and indexability, thirteen contextual internal destinations and allthree existing-content inbound links.
+
+Desktop article and blog-card visual review PASS at1353CSSpx. Native400% browser zoom produced330–340CSSpx mobile layout, inspected each article title/hero/calculatorCTA and each new blog card. Scrolled lazy images into view before checking; all loaded with relevant crops. No measured horizontal overflow. Restored100% browserzoom. This is responsive CSS-layout review, not physical-device emulation. Editorial review of live text agrees with source mapping above; no unsupported tax exemption, beneficiary guarantee or automatic-contract-transfer claim.
+
+Existing publisher6ad892d512b88191a11afca387e591f2 confirmed enabled, unchanged. No publication blocker remains. Next-batch topics are provisional and require fresh overlap/source review on that day.

@@ -894,8 +894,13 @@
         }
       ],
       "selectionNote": "Original queue exhausted. Separate funeral-grant deadline and claimant rules; adult SHA registration and continued-beneficiary conditions; legal-employer/continuity records on a business transfer. Adjacent survivor, dependant-addition and software-handover coverage reviewed for overlap.",
-      "verificationStatus": "Prepared; build and production verification pending.",
-      "searchConsoleStatus": "Latest connected-site check on 30 November returned no sites; no performance or volume claims."
+      "verificationStatus": "COMPLETE: three distinct new articles live. Build, blog audit, payroll regression, built and production daily gates PASS. All eight external sources HTTP200. Full deployed bodies, one H1 each, exact image hashes, thirteen internal destinations and three contextual inbound links verified. Desktop and mobile CSS-width article/card visual reviews PASS.",
+      "searchConsoleStatus": "Latest connected-site check on 30 November returned no sites; no performance or volume claims.",
+      "releaseCommit": "badde5fdda13016203ee7c695d8c1aba528d5a3b",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/4pak4BEKatYFETTGMMbRL3CnG4yR",
+      "remainingBlocker": null,
+      "visualReview": "All three article heroes, titles, calculator CTAs and blog cards inspected at desktop1353CSSpx and mobile330–340CSSpx via native400% zoom; lazy images scrolled into view. No horizontal overflow. Restored100% zoom. Responsive-layout review, not physical-device emulation.",
+      "automationStatus": "Existing daily publisher confirmed enabled on1December; settings unchanged."
     }
   ],
   "nextBatch": [
