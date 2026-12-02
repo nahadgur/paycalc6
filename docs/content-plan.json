@@ -925,8 +925,13 @@
         }
       ],
       "selectionNote": "Original queue exhausted. Deceased-member statement proposal rejected as overlapping survivor-claim coverage. Selected concurrent-employer NSSF arrangements, SHA income reassessment, and rehire payroll opening balances; adjacent second-job tax, contribution checking and duplicate-profile articles inspected.",
-      "verificationStatus": "Build, blog audit, payroll regression and built daily gate PASS. Deployment and production/visual gates pending.",
-      "searchConsoleStatus": "2 December connected-site query returned sites: []; no connected property or performance evidence available."
+      "verificationStatus": "PUBLISHING INCOMPLETE: three distinct new articles live; mandatory mobile visual review blocked. Build, blog audit, payroll regression, built and production daily gates PASS. Full deployed bodies, one H1 each, indexability, exact image hashes, thirteen internal destinations, reciprocal calculator links, sitemap and three contextual inbound links verified. Desktop article and card review PASS.",
+      "searchConsoleStatus": "2 December connected-site query returned sites: []; no connected property or performance evidence available.",
+      "releaseCommit": "8d5cf7141f6afddc8966af90e78b53394662b13a",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/EymgKTPryW4LjQxR9NGfqux4sqD7",
+      "remainingBlocker": "Mobile visual review of all three articles and blog cards. Browser exposes no viewport-resize capability; native computer APIs disabled. Navigation to chrome://settings/appearance rejected by browser security policy: requested URL protocol not allowed (only http and https). No workaround attempted after denial. Next step: review these existing live pages at mobile width in an authorised capable browser and record the result; do not publish duplicate articles.",
+      "visualReview": "All three article titles, breadcrumbs and 1200x630 heroes, plus their blog cards, inspected at desktop1363CSSpx. No horizontal overflow (document1353px). New card images visibly loaded. Mobile review NOT completed.",
+      "automationStatus": "Existing daily publisher confirmed enabled on2December; settings unchanged."
     }
   ],
   "nextBatch": [

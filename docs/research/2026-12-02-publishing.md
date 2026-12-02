@@ -42,3 +42,11 @@ Primary hubs: /nssf-calculator, /, /employer-cost-calculator respectively. SHA C
 Build, audit, payroll regression, local daily gate, exact-commit Vercel success, production daily gate and visual review: pending at preparation.
 
 Local results: npm build, blog audit (135 articles, 5 redirects, 4 drafts), payroll regression and 2 December built daily gate PASS. Existing article metadata and complete draft objects preserved. Six external URLs returned HTTP200 directly; SHA/Refworld direct HTTP requests returned403, while the research service successfully retrieved the cited source text. No claim that those direct probes passed.
+
+## Deployment and outstanding gate
+
+Release commit 8d5cf7141f6afddc8966af90e78b53394662b13a pushed under matching-head lease from 332a49ed0b0af2864eaecee17557a0027f1fc887. Exact-commit Vercel status succeeded: https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/EymgKTPryW4LjQxR9NGfqux4sqD7 . Production daily checker PASS for all three on 2 December, including reciprocal calculator links, sitemap, metadata and image bytes. Additional full-body, one-H1, no-noindex, image SHA256, thirteen internal destinations and three existing contextual inbound checks PASS. Initial auxiliary verification lacked bs4; rerun used standard-library HTML normalisation and passed, without changing repository checks.
+
+Desktop visual review PASS: each article title, breadcrumb and hero and all three new blog cards viewed. Viewport1363CSSpx, document1353px; relevant complete crops and visible image loads.
+
+**PUBLISHING INCOMPLETE:** three live articles, but mandatory mobile visual review remains outstanding. Current browser API advertises no viewport resize; native computer APIs are disabled. A documented key attempt did not change viewport width. Navigation to chrome://settings/appearance to inspect zoom was rejected by browser security policy (protocol not allowed; http/https only), with explicit prohibition on workarounds. No workaround attempted. Next required action is mobile-width visual review of these existing three articles and cards in an authorised browser with that capability, followed by ledger update. Do not duplicate the batch. Existing daily publisher remains enabled, confirmed through automation lookup on2December.
