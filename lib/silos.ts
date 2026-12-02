@@ -49,6 +49,8 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/statutory-deductions',
     blurb: 'NSSF, SHIF, and the Housing Levy: the three mandatory deductions that come out of every Kenyan payslip in 2026.',
     spokes: [
+      'nssf-two-employers',
+      'sha-income-change',
       'nssf-funeral-grant-kenya',
       'sha-registration-at-18',
       'nssf-benefit-payment-not-received',
@@ -187,6 +189,7 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/employer-guide',
     blurb: 'Payroll obligations for Kenyan employers: the true cost of hiring, NSSF and Housing Levy duties, iTax filing, and benefits in kind.',
     spokes: [
+      'rehire-payroll-kenya',
       'payroll-business-transfer-kenya',
       'payroll-after-employee-death-kenya',
       'duplicate-employee-payroll-records',
@@ -247,6 +250,7 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'sha-income-change': { href: '/', label: 'Check your salary deductions' },
   'sha-registration-at-18': { href: '/', label: 'Check your salary deductions' },
   'add-sha-dependants-kenya': { href: '/', label: 'Check your salary deductions' },
   'payroll-after-suspension-kenya': { href: '/', label: 'Check your PAYE calculation' },

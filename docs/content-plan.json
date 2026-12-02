@@ -901,12 +901,38 @@
       "remainingBlocker": null,
       "visualReview": "All three article heroes, titles, calculator CTAs and blog cards inspected at desktop1353CSSpx and mobile330–340CSSpx via native400% zoom; lazy images scrolled into view. No horizontal overflow. Restored100% zoom. Responsive-layout review, not physical-device emulation.",
       "automationStatus": "Existing daily publisher confirmed enabled on1December; settings unchanged."
+    },
+    {
+      "date": "2026-12-02",
+      "articles": [
+        {
+          "title": "NSSF Contributions With Two Employers in Kenya",
+          "slug": "nssf-two-employers",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "SHA Income Changes: Updating Your Assessment",
+          "slug": "sha-income-change",
+          "hub": "/",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Rehiring an Employee in Kenya: Payroll Checklist",
+          "slug": "rehire-payroll-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Original queue exhausted. Deceased-member statement proposal rejected as overlapping survivor-claim coverage. Selected concurrent-employer NSSF arrangements, SHA income reassessment, and rehire payroll opening balances; adjacent second-job tax, contribution checking and duplicate-profile articles inspected.",
+      "verificationStatus": "Build, blog audit, payroll regression and built daily gate PASS. Deployment and production/visual gates pending.",
+      "searchConsoleStatus": "2 December connected-site query returned sites: []; no connected property or performance evidence available."
     }
   ],
   "nextBatch": [
-    "NSSF contribution statement for a deceased member: authority and records",
-    "SHA household income changes: updating assessment information",
-    "Payroll records for employees returning after a break in service"
+    "NSSF employer registration details changed: updating remittance records",
+    "SHA payment made to the wrong member record: tracing and correction",
+    "Payroll after changing the monthly payday: period and payment reconciliation"
   ],
   "rules": [
     "Check latest main and existing content to avoid duplicate publishing.",
