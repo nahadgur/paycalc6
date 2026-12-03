@@ -932,12 +932,38 @@
       "remainingBlocker": "Mobile visual review of all three articles and blog cards. Browser exposes no viewport-resize capability; native computer APIs disabled. Navigation to chrome://settings/appearance rejected by browser security policy: requested URL protocol not allowed (only http and https). No workaround attempted after denial. Next step: review these existing live pages at mobile width in an authorised capable browser and record the result; do not publish duplicate articles.",
       "visualReview": "All three article titles, breadcrumbs and 1200x630 heroes, plus their blog cards, inspected at desktop1363CSSpx. No horizontal overflow (document1353px). New card images visibly loaded. Mobile review NOT completed.",
       "automationStatus": "Existing daily publisher confirmed enabled on2December; settings unchanged."
+    },
+    {
+      "date": "2026-12-03",
+      "articles": [
+        {
+          "title": "Updating NSSF Employer Details: Keep Payments Traceable",
+          "slug": "nssf-employer-details",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Using SHA for Planned Treatment: Checks Before You Book",
+          "slug": "sha-planned-treatment",
+          "hub": "/",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Changing Payday in Kenya: Protect the Transition Month",
+          "slug": "changing-payday-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Queue exhausted. Wrong-member SHA payment tracing rejected as overlapping existing contribution-check guide. Selected employer record update, planned-treatment approval/billing checks and payday transition reconciliation.",
+      "verificationStatus": "Local build, blog audit, payroll regression and daily publishing checks passed; production deployment and visual review pending.",
+      "searchConsoleStatus": "2 December lookup returned no connected sites; weekly limitation remains."
     }
   ],
   "nextBatch": [
-    "NSSF employer registration details changed: updating remittance records",
-    "SHA payment made to the wrong member record: tracing and correction",
-    "Payroll after changing the monthly payday: period and payment reconciliation"
+    "Compare an employer pension contribution offer",
+    "Payroll deductions during a salary dispute",
+    "SHA household records after marriage: avoid duplicate registration"
   ],
   "rules": [
     "Check latest main and existing content to avoid duplicate publishing.",

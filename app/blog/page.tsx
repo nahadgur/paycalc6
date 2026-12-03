@@ -55,6 +55,8 @@ const categories: Record<string, string[]> = {
     'working-backwards-from-net-to-gross-salary-in-kenya',
   ],
   'Statutory deductions': [
+    'nssf-employer-details',
+    'sha-planned-treatment',
     'nssf-two-employers',
     'sha-income-change',
     'nssf-funeral-grant-kenya',
@@ -165,6 +167,7 @@ const categories: Record<string, string[]> = {
     'how-a-second-job-is-taxed-in-kenya',
   ],
   'For employers': [
+    'changing-payday-kenya',
     'rehire-payroll-kenya',
     'payroll-business-transfer-kenya',
       'payroll-after-employee-death-kenya',
