@@ -52,3 +52,11 @@ Descriptive alt text and intrinsic dimensions recorded in article data. Images r
 ## Validation
 
 Local production build passed. Blog audit passed: 138 rendered articles, five redirects, four excluded drafts, metadata dates, internal destinations and salary examples. Payroll regression checks passed. Daily publishing check for 2026-12-03 passed all three articles, image metadata and reciprocal calculator links. Deployment, live checks and rendered-page review are recorded in the release ledger after publication.
+
+## Production outcome
+
+Release commit `0973b1e34b99e672b3fbcd4f1694939a89bad0c3` was published to main with expected-head lease protection. Exact commit Vercel status succeeded: https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/DQLVMhumjwNNYGV86mPnv8ghfXb9 . Live daily publishing checker passed all three article URLs, reciprocal calculator links, sitemap/index entries, canonical/date/social/schema metadata and deployed image MIME/bytes.
+
+Desktop rendered review passed for each article and all three blog cards: 1363 CSS-pixel viewport, document width 1353, one H1 per article, loaded 1200x630 images, relevant crop and legible headings. Article text was reviewed again on production.
+
+**PUBLISHING INCOMPLETE** despite three live URLs: required mobile visual review could not be completed. Current browser has no supported viewport-resize API and native computer APIs are disabled. A supported ctrl+plus shortcut did not change measured viewport width; ctrl+0 was sent to restore normal zoom. The prior browser-security denial for chrome settings was not retried or bypassed. Remaining step is an authorised mobile-width review of these same articles and cards; do not duplicate publication. Scheduling was not changed.
