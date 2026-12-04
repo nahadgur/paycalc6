@@ -166,10 +166,12 @@ async function verifyFeaturedImage(article, html, index, articleSchema) {
 async function main() {
   assert.match(date, /^\d{4}-\d{2}-\d{2}$/, 'Use --date=YYYY-MM-DD');
   const batch = plan.batches.filter(batch => batch.date === date).flatMap(batch => batch.articles);
-  assert.equal(batch.length, plan.dailyTarget, `${date}: expected ${plan.dailyTarget} release entries, found ${batch.length}`);
+  // Owner cadence override: five prospectively; preserve historical three-post releases.
+  const expectedCount = date >= '2026-12-04' ? 5 : 3;
+  assert.equal(batch.length, expectedCount, `${date}: expected ${expectedCount} release entries, found ${batch.length}`);
   assert.equal(new Set(batch.map(article => article.slug)).size, batch.length, 'Duplicate release entries');
   const datedArticles = articles.filter(article => !article.draft && article.publishedAt === date);
-  assert.equal(datedArticles.length, plan.dailyTarget, `${date}: incorrect published article count`);
+  assert.equal(datedArticles.length, expectedCount, `${date}: incorrect published article count`);
   const [index, sitemap] = await Promise.all([readPage('/blog'), readPage('/sitemap.xml')]);
   const results = await Promise.all(batch.map(async entry => {
     const article = datedArticles.find(article => article.slug === entry.slug);

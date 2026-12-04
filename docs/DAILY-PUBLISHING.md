@@ -1,5 +1,10 @@
 # PAYE daily publication programme
 
+## Current owner override — 3 December 2026
+
+From 4 December 2026 the target is **five** new articles per day. Prioritise the exact numbered titles in `docs/december-owner-titles.md`, imported from the owner attachment Pasted text(6).md. Preserve title numbers in the ledger. The older three-article cadence below is historical; all source, image, calculator, build, real mobile-width and production checks still apply. Do not backfill 3 December or count commissioning selections as publications. The checker requires three before 4 December and five from that date.
+
+
 Owner reconfirmation: 25 October 2026. Publish **three new, researched articles every day**, continuing without a chat reply. The publisher resumes on 26 October at approximately 08:00 Europe/London. A separate check runs at approximately 10:00 Europe/London. These are scheduled jobs, not a guarantee of successful execution; record and report failures.
 
 ## Source of truth

@@ -1,5 +1,5 @@
 {
-  "dailyTarget": 3,
+  "dailyTarget": 5,
   "timezone": "Europe/London",
   "approximateRunTime": "08:00",
   "batches": [
@@ -988,5 +988,56 @@
   "verificationAutomationId": "6ade5ac3cfb0819183da38a646ef7731",
   "approximateVerificationTime": "10:00",
   "resumedFrom": "2026-10-26",
-  "historicalPublishedCount": 27
+  "historicalPublishedCount": 27,
+  "dailyTargetEffectiveFrom": "2026-12-04",
+  "historicalDailyTarget": 3,
+  "ownerQueue": {
+    "source": "Pasted text(6).md",
+    "libraryFileId": "libfile_fde3_f-d0ea2fccc12c8191878ceed3baae157b_82c2b8b6630481918c1265af2d9ccc20",
+    "path": "docs/december-owner-titles.md",
+    "approvedCount": 98
+  },
+  "publishingAttempts": [
+    {
+      "date": "2026-12-04",
+      "expectedCount": 5,
+      "publishedCount": 0,
+      "status": "PUBLISHING INCOMPLETE",
+      "candidates": [
+        {
+          "ownerTitleNumber": 7,
+          "title": "How Much Should a Kenyan Employee Keep in an Emergency Fund?",
+          "hub": "/",
+          "status": "selected for research; not written or published"
+        },
+        {
+          "ownerTitleNumber": 12,
+          "title": "What Happens to Your Monthly Budget When Your Rent Increases by KSh 5,000?",
+          "hub": "/net-gross-calculator",
+          "status": "selected for research; not written or published"
+        },
+        {
+          "ownerTitleNumber": 20,
+          "title": "Should You Accept a Lower Salary for a Fully Remote Job?",
+          "hub": "/salary-comparison",
+          "status": "selected for research; not written or published"
+        },
+        {
+          "ownerTitleNumber": 52,
+          "title": "What Happens When Your Employer Pays You in Cash Without a Payslip?",
+          "hub": "/",
+          "status": "selected for research; not written or published"
+        },
+        {
+          "ownerTitleNumber": 89,
+          "title": "How to Work Out Whether Your Salary Can Support Another Financial Commitment",
+          "hub": "/",
+          "status": "selected for research; not written or published"
+        }
+      ],
+      "blocker": "Real mobile-width visual review unavailable. Browser exposes no viewport resize; ctrl+equal left measured width unchanged at 1363 CSS px on 4 December. No security bypass attempted.",
+      "nextStep": "Provide an authorised browser with viewport control, then finish research, write and illustrate the selected articles, run all build and production gates and log real publication dates.",
+      "privateDotDelivery": "No private Dot messaging capability exposed; delivery to chat 6af4286cd6b88192bac7e3d9111e9b64 not completed."
+    }
+  ]
 }
