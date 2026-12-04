@@ -122,6 +122,8 @@ const categories: Record<string, string[]> = {
     'the-real-cost-of-earning-kes-200000-in-kenya',
   ],
   'Employment situations': [
+    'lower-salary-fully-remote-job-kenya',
+    'paid-cash-without-payslip-kenya',
     'payroll-after-suspension-kenya',
     'retention-bonus-agreement-kenya',
       'expense-claim-reconciliation-kenya',
@@ -206,6 +208,9 @@ const categories: Record<string, string[]> = {
     'key-kra-tax-deadlines-every-kenyan-should-know',
   ],
   'Lifestyle': [
+    'emergency-fund-kenya-employees',
+    'rent-increase-5000-budget-kenya',
+    'can-my-salary-support-another-commitment-kenya',
     'what-salary-do-you-need-to-live-comfortably-in-nairobi',
   ],
 }
