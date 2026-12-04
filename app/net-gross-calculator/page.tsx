@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import PAYECalculator from '@/components/PAYECalculator'
 import ToolNav from '@/components/ToolNav'
+import { SpokeGrid } from '@/components/SpokeGrid'
 
 export const metadata: Metadata = {
   title: { absolute: 'Net to Gross Salary Calculator Kenya 2026 | Reverse PAYE' },
@@ -88,6 +89,7 @@ export default function NetGrossCalculatorPage() {
             </div>
           </div>
 
+          <SpokeGrid hubHref="/net-gross-calculator" light heading="Plan the take-home you need" />
           <ToolNav current="/net-gross-calculator" />
         </div>
       </section>

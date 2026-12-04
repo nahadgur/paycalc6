@@ -965,6 +965,48 @@
       "remainingBlocker": "Mobile visual review of all three articles and blog cards. Available browser API exposes no viewport resize; native computer APIs disabled. On 3 December, ctrl+plus left innerWidth at 1363 CSS px (document clientWidth 1353); reset with ctrl+0. Prior browser security denial of chrome settings was respected and not retried. Next step: inspect these existing live pages and cards at mobile width in an authorised capable browser, then record the result; do not create duplicate articles.",
       "visualReview": "All three deployed H1s, calculator breadcrumbs, 1200x630 featured images and blog-index cards inspected at desktop width 1363 CSS px. Images loaded, relevant crops and no horizontal document overflow (1353 px). Deployed article text reviewed for headline promise, reader benefit, evidence and practical next steps. Mobile review NOT completed.",
       "automationStatus": "Existing daily publisher was confirmed enabled on 2 December; this run made no scheduling changes."
+    },
+    {
+      "date": "2026-12-04",
+      "articles": [
+        {
+          "ownerTitleNumber": 7,
+          "title": "How Much Should a Kenyan Employee Keep in an Emergency Fund?",
+          "slug": "emergency-fund-kenya-employees",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 12,
+          "title": "What Happens to Your Monthly Budget When Your Rent Increases by KSh 5,000?",
+          "slug": "rent-increase-5000-budget-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 20,
+          "title": "Should You Accept a Lower Salary for a Fully Remote Job?",
+          "slug": "lower-salary-fully-remote-job-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 52,
+          "title": "What Happens When Your Employer Pays You in Cash Without a Payslip?",
+          "slug": "paid-cash-without-payslip-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 89,
+          "title": "How to Work Out Whether Your Salary Can Support Another Financial Commitment",
+          "slug": "can-my-salary-support-another-commitment-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "selectionNote": "Manual recovery of five approved titles. Hypothetical examples use take-home inputs, without changes to payroll logic.",
+      "verificationStatus": "Release candidate; requires exact production and mobile verification."
     }
   ],
   "nextBatch": [
