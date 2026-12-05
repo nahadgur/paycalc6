@@ -1007,6 +1007,48 @@
       ],
       "selectionNote": "Manual recovery of five approved titles. Hypothetical examples use take-home inputs, without changes to payroll logic.",
       "verificationStatus": "Release candidate; requires exact production and mobile verification."
+    },
+    {
+      "date": "2026-12-05",
+      "articles": [
+        {
+          "ownerTitleNumber": 11,
+          "title": "How Much of Your Salary Can You Afford to Send to Your Family?",
+          "slug": "family-support-salary-budget-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 24,
+          "title": "How Much Is an Extra Week of Annual Leave Actually Worth?",
+          "slug": "extra-week-annual-leave-value-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 54,
+          "title": "Why I'd Keep Every Payslip From Every Job I've Ever Had",
+          "slug": "keep-payslips-every-job-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 67,
+          "title": "How Much of Your Salary Are You Spending Just Getting to Work?",
+          "slug": "salary-commuting-costs-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 88,
+          "title": "Should You Use Your Annual Bonus to Clear Your Outstanding Loans?",
+          "slug": "annual-bonus-clear-loans-kenya",
+          "hub": "/bonus-calculator",
+          "supportingGuide": "/guides/employment-situations"
+        }
+      ],
+      "selectionNote": "Owner December titles 11, 24, 54, 67 and 88: family support, usable leave value, personal records, commuting measurement and bonus debt settlement. Distinct from December 4 and existing general guides.",
+      "verificationStatus": "Release candidate pending exact production deployment and live checks."
     }
   ],
   "nextBatch": [

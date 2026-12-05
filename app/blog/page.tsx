@@ -104,6 +104,9 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
+    'family-support-salary-budget-kenya',
+    'extra-week-annual-leave-value-kenya',
+    'salary-commuting-costs-kenya',
     'payroll-rounding-differences-kenya',
     'missing-p9-form-kenya',
     'salary-sacrifice-proposal-kenya',
@@ -122,6 +125,8 @@ const categories: Record<string, string[]> = {
     'the-real-cost-of-earning-kes-200000-in-kenya',
   ],
   'Employment situations': [
+    'keep-payslips-every-job-kenya',
+    'annual-bonus-clear-loans-kenya',
     'lower-salary-fully-remote-job-kenya',
     'paid-cash-without-payslip-kenya',
     'payroll-after-suspension-kenya',

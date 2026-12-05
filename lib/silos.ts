@@ -114,6 +114,9 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'family-support-salary-budget-kenya',
+      'extra-week-annual-leave-value-kenya',
+      'salary-commuting-costs-kenya',
       'emergency-fund-kenya-employees',
       'rent-increase-5000-budget-kenya',
       'lower-salary-fully-remote-job-kenya',
@@ -144,6 +147,8 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/employment-situations',
     blurb: 'How PAYE behaves in real working life: bonuses, freelancing, HELB, changing jobs, employer errors, second jobs and terminal dues.',
     spokes: [
+      'keep-payslips-every-job-kenya',
+      'annual-bonus-clear-loans-kenya',
       'paid-cash-without-payslip-kenya',
       'payroll-after-suspension-kenya',
       'retention-bonus-agreement-kenya',
@@ -258,6 +263,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'family-support-salary-budget-kenya': { href: '/', label: 'Check your take-home pay' },
+  'extra-week-annual-leave-value-kenya': { href: '/salary-comparison', label: 'Compare the salary offers' },
+  'keep-payslips-every-job-kenya': { href: '/', label: 'Check your take-home pay' },
+  'salary-commuting-costs-kenya': { href: '/', label: 'Check your take-home pay' },
+  'annual-bonus-clear-loans-kenya': { href: '/bonus-calculator', label: 'Estimate the PAYE effect of your bonus' },
   'emergency-fund-kenya-employees': { href: '/', label: 'Check your take-home pay' },
   'rent-increase-5000-budget-kenya': { href: '/net-gross-calculator', label: 'Find the gross salary you need' },
   'paid-cash-without-payslip-kenya': { href: '/', label: 'Check your take-home pay' },
