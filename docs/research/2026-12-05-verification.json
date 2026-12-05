@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-05",
+  "releaseCommit": "3e3392ff64e602a6e139424b3fa989b544505b0b",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/5y9vVyAtkWa9KuS2RQbiYe2fsEU5",
+  "productionGate": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-05",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How Much of Your Salary Can You Afford to Send to Your Family?",
+        "url": "https://www.payecalculator.co.ke/blog/family-support-salary-budget-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/family-support-salary-budget-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Is an Extra Week of Annual Leave Actually Worth?",
+        "url": "https://www.payecalculator.co.ke/blog/extra-week-annual-leave-value-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/extra-week-annual-leave-value-kenya-featured.jpg"
+      },
+      {
+        "title": "Why I'd Keep Every Payslip From Every Job I've Ever Had",
+        "url": "https://www.payecalculator.co.ke/blog/keep-payslips-every-job-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/keep-payslips-every-job-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much of Your Salary Are You Spending Just Getting to Work?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-commuting-costs-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-commuting-costs-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Use Your Annual Bonus to Clear Your Outstanding Loans?",
+        "url": "https://www.payecalculator.co.ke/blog/annual-bonus-clear-loans-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/bonus-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/annual-bonus-clear-loans-kenya-featured.jpg"
+      }
+    ]
+  },
+  "visualReview": {
+    "passed": true,
+    "articleViews": [
+      {
+        "slug": "family-support-salary-budget-kenya",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "extra-week-annual-leave-value-kenya",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "keep-payslips-every-job-kenya",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "salary-commuting-costs-kenya",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "annual-bonus-clear-loans-kenya",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "family-support-salary-budget-kenya",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "extra-week-annual-leave-value-kenya",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "keep-payslips-every-job-kenya",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "salary-commuting-costs-kenya",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "annual-bonus-clear-loans-kenya",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "family-support-salary-budget-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "extra-week-annual-leave-value-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "keep-payslips-every-job-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "salary-commuting-costs-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      },
+      {
+        "slug": "annual-bonus-clear-loans-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "hero": {
+          "loaded": true,
+          "w": 1200,
+          "h": 630
+        }
+      }
+    ],
+    "exactBlogCardsInspected": 15,
+    "widths": [
+      340,
+      390,
+      1440
+    ],
+    "transport": "Owner-authorised public-site-only curl HTTPS response routing in Playwright Chromium"
+  },
+  "deployedImageChecks": [
+    {
+      "slug": "family-support-salary-budget-kenya",
+      "status": 200,
+      "mime": "image/jpeg",
+      "bytes": 123017,
+      "sha256": "b500b86b6ed1c34ffd43cbdafc344edf7fc85599d4f4ea6a630a8e1961d9b809",
+      "matchesLocal": true
+    },
+    {
+      "slug": "extra-week-annual-leave-value-kenya",
+      "status": 200,
+      "mime": "image/jpeg",
+      "bytes": 122906,
+      "sha256": "18334e2f19c3ec12060af05e6852f0e92eec29be7336d884815f012b4527a0a9",
+      "matchesLocal": true
+    },
+    {
+      "slug": "keep-payslips-every-job-kenya",
+      "status": 200,
+      "mime": "image/jpeg",
+      "bytes": 132850,
+      "sha256": "c8cf0f7e83edd69cd42b23762367d0e88e5f78192e786ddfa8576f58164ca298",
+      "matchesLocal": true
+    },
+    {
+      "slug": "salary-commuting-costs-kenya",
+      "status": 200,
+      "mime": "image/jpeg",
+      "bytes": 147982,
+      "sha256": "bb640450a5603d05f9e5ef7cbe402cfd16199023889010e20538d74bf2d4004b",
+      "matchesLocal": true
+    },
+    {
+      "slug": "annual-bonus-clear-loans-kenya",
+      "status": 200,
+      "mime": "image/jpeg",
+      "bytes": 140019,
+      "sha256": "01e7660a1c3c367f6e3afd78e63ed60ee8dd87115c55a545bf635f79b9bed443",
+      "matchesLocal": true
+    }
+  ]
+}

@@ -1048,7 +1048,16 @@
         }
       ],
       "selectionNote": "Owner December titles 11, 24, 54, 67 and 88: family support, usable leave value, personal records, commuting measurement and bonus debt settlement. Distinct from December 4 and existing general guides.",
-      "verificationStatus": "Release candidate pending exact production deployment and live checks."
+      "verificationStatus": "COMPLETE: five distinct new articles live. Build, blog audit, payroll regression, built and production daily gates PASS. Deployed metadata, indexability, exact featured-image bytes, sitemap, contextual internal destinations and reciprocal calculator links verified. All five article heroes and exact blog cards visually reviewed at 340, 390 and 1440 CSS pixels.",
+      "releaseCommit": "3e3392ff64e602a6e139424b3fa989b544505b0b",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/5y9vVyAtkWa9KuS2RQbiYe2fsEU5",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "remainingBlocker": null,
+      "searchConsoleStatus": "5 December connected-site query returned no connected properties; no performance evidence or volume claims.",
+      "visualReview": "Playwright Chromium measured document width equal to viewport at 340, 390 and 1440 CSS pixels for every article. All 15 article views had one H1 and a decoded 1200x630 hero. All 15 exact blog cards loaded and were visually inspected; existing promotions dismissed through their visible buttons. Direct Chromium networking failed, so the owner-authorised fallback served only this public site through normal curl HTTPS responses. Responsive-layout review, not a physical-device test.",
+      "automationStatus": "Existing daily 08:00 Europe/London publisher confirmed enabled and active on 5 December; no new publisher or schedule changes.",
+      "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified live results reported in the run response."
     }
   ],
   "nextBatch": [
