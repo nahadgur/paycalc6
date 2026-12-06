@@ -188,5 +188,309 @@
       "grossRounded": 107256
     }
   },
-  "production": "pending"
+  "production": "PASS",
+  "releaseCommit": "bc90c0c168ce2119df862a1a0dd3f5e570911259",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/CgzzoFMTwkeTTqaxuiQqvNpZ6frs",
+  "productionViewportChecks": [
+    {
+      "slug": "bank-loan-offer-personal-budget-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-moving-out-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-part-paid-mpesa-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "permanent-job-twelve-month-contract-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "saving-10000-monthly-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "bank-loan-offer-personal-budget-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-moving-out-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-part-paid-mpesa-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "permanent-job-twelve-month-contract-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "saving-10000-monthly-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "bank-loan-offer-personal-budget-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-moving-out-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-part-paid-mpesa-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "permanent-job-twelve-month-contract-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "saving-10000-monthly-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    }
+  ],
+  "deployedImageChecks": [
+    {
+      "slug": "bank-loan-offer-personal-budget-kenya",
+      "bytes": 118893,
+      "sha256": "bf8048fefec26856e67b9593689ccae6bc23ca7c84660480962bae44dadd9ab5",
+      "matchesLocal": true
+    },
+    {
+      "slug": "salary-before-moving-out-kenya",
+      "bytes": 133152,
+      "sha256": "c03f5e2d5af9a8bd97a91f6b2841c0d7cb5323ecbc29fb7615fe5d66f9171caf",
+      "matchesLocal": true
+    },
+    {
+      "slug": "salary-part-paid-mpesa-kenya",
+      "bytes": 112013,
+      "sha256": "fd2a6cf2656596625f19c2d0117e3718e38cd7a30da2d4c4a040e247ae2023c0",
+      "matchesLocal": true
+    },
+    {
+      "slug": "permanent-job-twelve-month-contract-kenya",
+      "bytes": 108519,
+      "sha256": "90e539b5fe5b46f547e55f43480d95f1c4be4069f4e91c278b7544ed55d11d81",
+      "matchesLocal": true
+    },
+    {
+      "slug": "saving-10000-monthly-kenya",
+      "bytes": 124174,
+      "sha256": "9e36fa80f968613f1f078615dcac3506b7854de01bd666cdf7094d79142fd525",
+      "matchesLocal": true
+    }
+  ],
+  "deployedBodyChecks": [
+    {
+      "slug": "bank-loan-offer-personal-budget-kenya",
+      "completeArticleBodyMatches": true
+    },
+    {
+      "slug": "salary-before-moving-out-kenya",
+      "completeArticleBodyMatches": true
+    },
+    {
+      "slug": "salary-part-paid-mpesa-kenya",
+      "completeArticleBodyMatches": true
+    },
+    {
+      "slug": "permanent-job-twelve-month-contract-kenya",
+      "completeArticleBodyMatches": true
+    },
+    {
+      "slug": "saving-10000-monthly-kenya",
+      "completeArticleBodyMatches": true
+    }
+  ],
+  "contextualDestinations": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/blog/annual-bonus-clear-loans-kenya",
+      "status": 200
+    },
+    {
+      "path": "/blog/can-my-salary-support-another-commitment-kenya",
+      "status": 200
+    },
+    {
+      "path": "/blog/emergency-fund-kenya-employees",
+      "status": 200
+    },
+    {
+      "path": "/blog/family-support-salary-budget-kenya",
+      "status": 200
+    },
+    {
+      "path": "/blog/how-to-read-your-kenyan-payslip",
+      "status": 200
+    },
+    {
+      "path": "/blog/payroll-bank-details-failed-payments",
+      "status": 200
+    },
+    {
+      "path": "/blog/salary-commuting-costs-kenya",
+      "status": 200
+    },
+    {
+      "path": "/blog/salary-overpayments-payroll-reconciliation",
+      "status": 200
+    },
+    {
+      "path": "/blog/salary-vs-benefits-comparing-job-offers",
+      "status": 200
+    },
+    {
+      "path": "/guides/employment-situations",
+      "status": 200
+    },
+    {
+      "path": "/guides/salary-breakdowns",
+      "status": 200
+    },
+    {
+      "path": "/net-gross-calculator",
+      "status": 200
+    },
+    {
+      "path": "/salary-comparison",
+      "status": 200
+    }
+  ],
+  "liveReleaseGate": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-06",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What a KSh 10,000 Monthly Saving Could Mean for Your Future",
+        "url": "https://www.payecalculator.co.ke/blog/saving-10000-monthly-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/saving-10000-monthly-kenya-featured.jpg"
+      },
+      {
+        "title": "How to Compare a Permanent Job With a Twelve-Month Contract",
+        "url": "https://www.payecalculator.co.ke/blog/permanent-job-twelve-month-contract-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/permanent-job-twelve-month-contract-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens if Your Employer Pays Part of Your Salary Through M-Pesa?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-part-paid-mpesa-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-part-paid-mpesa-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Should You Earn Before Moving Out of Your Parents' Home in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-before-moving-out-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-before-moving-out-kenya-featured.jpg"
+      },
+      {
+        "title": "Why Your Bank May Offer You a Bigger Loan Than You Can Comfortably Afford",
+        "url": "https://www.payecalculator.co.ke/blog/bank-loan-offer-personal-budget-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/bank-loan-offer-personal-budget-kenya-featured.jpg"
+      }
+    ]
+  }
 }

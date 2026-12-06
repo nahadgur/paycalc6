@@ -1099,7 +1099,11 @@
         }
       ],
       "selectionNote": "Rotate saving, contract duration, split payment reconciliation, first-home transition and lender limit versus household budget. Compared neighbouring full articles; retain original owner numbers. No professional salary surveys or speculative research headlines.",
-      "verificationStatus": "Prepared; production verification pending."
+      "verificationStatus": "COMPLETE: five distinct new articles live. Build, blog audit, payroll regression, built and production daily gates PASS. Complete deployed article bodies match reviewed content; all 14 contextual destinations return HTTP 200. Exact featured-image bytes, metadata, indexability, sitemap and reciprocal calculator links verified. All five article heroes and exact blog cards visually reviewed at 340, 390 and 1440 CSS pixels.",
+      "releaseCommit": "bc90c0c168ce2119df862a1a0dd3f5e570911259",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/CgzzoFMTwkeTTqaxuiQqvNpZ6frs",
+      "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified live results reported in the run response.",
+      "searchConsole": "No connected-site evidence available in latest weekly check on 5 December. No performance or keyword-volume claims made."
     }
   ],
   "nextBatch": [
