@@ -1058,6 +1058,48 @@
       "visualReview": "Playwright Chromium measured document width equal to viewport at 340, 390 and 1440 CSS pixels for every article. All 15 article views had one H1 and a decoded 1200x630 hero. All 15 exact blog cards loaded and were visually inspected; existing promotions dismissed through their visible buttons. Direct Chromium networking failed, so the owner-authorised fallback served only this public site through normal curl HTTPS responses. Responsive-layout review, not a physical-device test.",
       "automationStatus": "Existing daily 08:00 Europe/London publisher confirmed enabled and active on 5 December; no new publisher or schedule changes.",
       "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified live results reported in the run response."
+    },
+    {
+      "date": "2026-12-06",
+      "articles": [
+        {
+          "ownerTitleNumber": 15,
+          "title": "What a KSh 10,000 Monthly Saving Could Mean for Your Future",
+          "slug": "saving-10000-monthly-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 28,
+          "title": "How to Compare a Permanent Job With a Twelve-Month Contract",
+          "slug": "permanent-job-twelve-month-contract-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 57,
+          "title": "What Happens if Your Employer Pays Part of Your Salary Through M-Pesa?",
+          "slug": "salary-part-paid-mpesa-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 61,
+          "title": "How Much Should You Earn Before Moving Out of Your Parents' Home in Kenya?",
+          "slug": "salary-before-moving-out-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 78,
+          "title": "Why Your Bank May Offer You a Bigger Loan Than You Can Comfortably Afford",
+          "slug": "bank-loan-offer-personal-budget-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "selectionNote": "Rotate saving, contract duration, split payment reconciliation, first-home transition and lender limit versus household budget. Compared neighbouring full articles; retain original owner numbers. No professional salary surveys or speculative research headlines.",
+      "verificationStatus": "Prepared; production verification pending."
     }
   ],
   "nextBatch": [

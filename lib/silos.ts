@@ -114,6 +114,10 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'saving-10000-monthly-kenya',
+      'permanent-job-twelve-month-contract-kenya',
+      'salary-before-moving-out-kenya',
+      'bank-loan-offer-personal-budget-kenya',
       'family-support-salary-budget-kenya',
       'extra-week-annual-leave-value-kenya',
       'salary-commuting-costs-kenya',
@@ -147,6 +151,7 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/employment-situations',
     blurb: 'How PAYE behaves in real working life: bonuses, freelancing, HELB, changing jobs, employer errors, second jobs and terminal dues.',
     spokes: [
+      'salary-part-paid-mpesa-kenya',
       'keep-payslips-every-job-kenya',
       'annual-bonus-clear-loans-kenya',
       'paid-cash-without-payslip-kenya',
@@ -263,6 +268,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'bank-loan-offer-personal-budget-kenya': { href: '/', label: 'Check your salary calculation' },
+  'salary-before-moving-out-kenya': { href: '/net-gross-calculator', label: 'Check your salary calculation' },
+  'salary-part-paid-mpesa-kenya': { href: '/', label: 'Check your salary calculation' },
+  'permanent-job-twelve-month-contract-kenya': { href: '/salary-comparison', label: 'Check your salary calculation' },
+  'saving-10000-monthly-kenya': { href: '/', label: 'Check your salary calculation' },
   'family-support-salary-budget-kenya': { href: '/', label: 'Check your take-home pay' },
   'extra-week-annual-leave-value-kenya': { href: '/salary-comparison', label: 'Compare the salary offers' },
   'keep-payslips-every-job-kenya': { href: '/', label: 'Check your take-home pay' },
