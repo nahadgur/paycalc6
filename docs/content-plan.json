@@ -1104,6 +1104,47 @@
       "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/CgzzoFMTwkeTTqaxuiQqvNpZ6frs",
       "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified live results reported in the run response.",
       "searchConsole": "No connected-site evidence available in latest weekly check on 5 December. No performance or keyword-volume claims made."
+    },
+    {
+      "date": "2026-12-07",
+      "articles": [
+        {
+          "ownerTitleNumber": 4,
+          "title": "Why Your Salary Might Be Increasing but Your Lifestyle Isn't Improving",
+          "slug": "salary-rising-lifestyle-not-improving-kenya",
+          "hub": "/raise-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 29,
+          "title": "Is a Commission-Based Job Worth Giving Up a Guaranteed Salary?",
+          "slug": "commission-job-versus-guaranteed-salary-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 60,
+          "title": "My Employer Has Suddenly Changed My Salary Structure. What Should I Check?",
+          "slug": "salary-structure-changed-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 70,
+          "title": "How Much Should You Earn Before Buying Your First Car in Kenya?",
+          "slug": "salary-before-first-car-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 81,
+          "title": "What I'd Check Before Agreeing to a Salary Check-Off Loan",
+          "slug": "salary-check-off-loan-checklist-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; production verification pending."
     }
   ],
   "nextBatch": [

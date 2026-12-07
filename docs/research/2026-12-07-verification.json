@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "status": "prepared",
+  "built": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-07",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why Your Salary Might Be Increasing but Your Lifestyle Isn't Improving",
+        "url": "https://www.payecalculator.co.ke/blog/salary-rising-lifestyle-not-improving-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-rising-lifestyle-not-improving-kenya-featured.jpg"
+      },
+      {
+        "title": "Is a Commission-Based Job Worth Giving Up a Guaranteed Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/commission-job-versus-guaranteed-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/commission-job-versus-guaranteed-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "My Employer Has Suddenly Changed My Salary Structure. What Should I Check?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-structure-changed-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-structure-changed-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Should You Earn Before Buying Your First Car in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-before-first-car-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-before-first-car-kenya-featured.jpg"
+      },
+      {
+        "title": "What I'd Check Before Agreeing to a Salary Check-Off Loan",
+        "url": "https://www.payecalculator.co.ke/blog/salary-check-off-loan-checklist-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-check-off-loan-checklist-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localVisual": [
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    }
+  ]
+}
