@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "status": "prepared",
+  "status": "COMPLETE",
   "built": {
     "status": "PASS",
     "mode": "built",
@@ -190,5 +190,345 @@
         630
       ]
     }
-  ]
+  ],
+  "releaseCommit": "cbab401b784e9c086463f8278d0b13707e1ba7f3",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/873DRvnUq2xRBVpgPEoMnSPTrqaX",
+  "production": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-07",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why Your Salary Might Be Increasing but Your Lifestyle Isn't Improving",
+        "url": "https://www.payecalculator.co.ke/blog/salary-rising-lifestyle-not-improving-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-rising-lifestyle-not-improving-kenya-featured.jpg"
+      },
+      {
+        "title": "Is a Commission-Based Job Worth Giving Up a Guaranteed Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/commission-job-versus-guaranteed-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/commission-job-versus-guaranteed-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "My Employer Has Suddenly Changed My Salary Structure. What Should I Check?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-structure-changed-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-structure-changed-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Should You Earn Before Buying Your First Car in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-before-first-car-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-before-first-car-kenya-featured.jpg"
+      },
+      {
+        "title": "What I'd Check Before Agreeing to a Salary Check-Off Loan",
+        "url": "https://www.payecalculator.co.ke/blog/salary-check-off-loan-checklist-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-check-off-loan-checklist-kenya-featured.jpg"
+      }
+    ]
+  },
+  "deployedContentAndImages": {
+    "articles": [
+      {
+        "slug": "salary-rising-lifestyle-not-improving-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 135801,
+        "imageSha256": "0f5f19f6c53d57d9c33df466dddc7a28a06d513d65351a91d8aed583e8e05c36"
+      },
+      {
+        "slug": "commission-job-versus-guaranteed-salary-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 106985,
+        "imageSha256": "0ff56c2609bd301175d1a7fede5f0061c34ed9974222de41c4e9e7d50b5071d9"
+      },
+      {
+        "slug": "salary-structure-changed-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 108112,
+        "imageSha256": "e202308bb0ed5a36f1809d0215113df7c2c9b9cbe9493df4d5b4667a5468b1d4"
+      },
+      {
+        "slug": "salary-before-first-car-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 133481,
+        "imageSha256": "f57b9a8e30bc71287ee238530699b6effbeee0aca9bdbf8304f8e283500c8496"
+      },
+      {
+        "slug": "salary-check-off-loan-checklist-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 111199,
+        "imageSha256": "50c725da11288dc7193f1658dd429aed8904bd1f865afa0577c98652e8e32a61"
+      }
+    ],
+    "contextualDestinations": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/blog/are-salary-allowances-taxable-in-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/bank-loan-offer-personal-budget-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/can-your-employer-deduct-your-salary",
+        "status": 200
+      },
+      {
+        "path": "/blog/emergency-fund-kenya-employees",
+        "status": 200
+      },
+      {
+        "path": "/blog/family-support-salary-budget-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/how-much-of-a-pay-rise-do-you-keep",
+        "status": 200
+      },
+      {
+        "path": "/blog/paye-on-commission-in-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/payroll-loan-balance-before-leaving",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-commuting-costs-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-sacrifice-proposal-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/saving-10000-monthly-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/taxable-pay-vs-gross-pay-in-kenya",
+        "status": 200
+      },
+      {
+        "path": "/guides/employment-situations",
+        "status": 200
+      },
+      {
+        "path": "/guides/salary-breakdowns",
+        "status": 200
+      },
+      {
+        "path": "/net-gross-calculator",
+        "status": 200
+      },
+      {
+        "path": "/raise-calculator",
+        "status": 200
+      },
+      {
+        "path": "/salary-comparison",
+        "status": 200
+      }
+    ]
+  },
+  "authoritativeSourceResponses": [
+    {
+      "url": "https://nea.go.ke/storage/uploads/2021/05/kenya_employment_act_2007.pdf",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://repository.knbs.or.ke/entities/publication/ce8d1cf6-ed42-4b4d-8a44-9189f86a8491",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.costofcredit.co.ke/site/faq",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.epra.go.ke/press-releases",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "status": "200",
+      "exit": 0
+    }
+  ],
+  "productionVisual": [
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-rising-lifestyle-not-improving-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "commission-job-versus-guaranteed-salary-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-structure-changed-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-before-first-car-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-check-off-loan-checklist-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    }
+  ],
+  "publicCalculatorBenchmarks": {
+    "homepageGross100000Net": 70442,
+    "salaryComparisonGross100000Net": 70442,
+    "raiseGross100000To110000MonthlyNetIncrease": 6367,
+    "netToGrossTarget75000Gross": 107256,
+    "purpose": "Actual rendered public calculator sanity checks with default resident personal relief and standard contributions. Articles use labelled hypothetical net-budget arithmetic, not these figures as invented gross-to-net examples."
+  },
+  "publisher": {
+    "id": "6ad892d512b88191a11afca387e591f2",
+    "enabled": true,
+    "changed": false
+  },
+  "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified results reported in the run response."
 }

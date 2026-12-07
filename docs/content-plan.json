@@ -1144,7 +1144,12 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "Prepared; production verification pending."
+      "verificationStatus": "COMPLETE: five distinct new articles live. Build, blog audit, payroll regression, built and production daily gates PASS. Full deployed article bodies match reviewed content; all 18 contextual destinations return HTTP 200. Featured-image bytes, metadata, indexability, sitemap and reciprocal calculator links verified. All five loaded article heroes and exact blog cards visually reviewed at 340, 390 and 1440 CSS pixels.",
+      "releaseCommit": "cbab401b784e9c086463f8278d0b13707e1ba7f3",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/873DRvnUq2xRBVpgPEoMnSPTrqaX",
+      "selectionNote": "Owner #4, #29, #60, #70 and #81 rotate purchasing power, commission-job risk, salary-component changes, car ownership and check-off origination; existing neighbouring intents inspected.",
+      "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified results reported in the run response.",
+      "searchConsole": "No connected-site evidence available in the latest weekly check on 5 December. No keyword-volume or performance claims made."
     }
   ],
   "nextBatch": [
