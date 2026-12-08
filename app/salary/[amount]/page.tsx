@@ -70,7 +70,8 @@ const fmtCompact = (n: number) => {
 }
 
 // ── Metadata ───────────────────────────────────────────────────────────────
-export async function generateMetadata({ params }: { params: { amount: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: { params: Promise<{ amount: string }> }): Promise<Metadata> {
+  const params = await paramsPromise;
   const { amount } = params
   const gross = parseInt(amount, 10)
   if (!SALARY_AMOUNTS.includes(gross)) return { title: 'Salary Not Found' }
@@ -106,7 +107,8 @@ function budgetSplit(net: number) {
 }
 
 // ── Page ───────────────────────────────────────────────────────────────────
-export default async function SalaryPage({ params }: { params: { amount: string } }) {
+export default async function SalaryPage({ params: paramsPromise }: { params: Promise<{ amount: string }> }) {
+  const params = await paramsPromise;
   const { amount } = params
   const gross = parseInt(amount, 10)
   if (!SALARY_AMOUNTS.includes(gross)) notFound()

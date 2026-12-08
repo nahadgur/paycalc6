@@ -6,7 +6,7 @@ import { calculatorHubForSpoke, ctaForSpoke, ctaCard } from '@/lib/silos'
 import { ChevronRight } from 'lucide-react'
 import KitBanner from '@/components/KitBanner'
 
-type Props = { params: { slug: string } }
+type Props = { params: Promise<{ slug: string }> }
 type FeaturedArticle = (typeof articles)[number] & {
   featuredImage?: string
   featuredImageAlt?: string
@@ -36,7 +36,8 @@ export async function generateStaticParams() {
   return articleList.filter((article) => !('draft' in article && article.draft)).map((article) => ({ slug: article.slug }))
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const article = articleList.find((a) => a.slug === params.slug)
   if (!article || ('draft' in article && article.draft)) notFound()
   const featuredImage = featuredImageFor(article)
@@ -69,7 +70,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-export default function BlogArticle({ params }: Props) {
+export default async function BlogArticle({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const article = articleList.find((a) => a.slug === params.slug)
   // Draft articles 404 in both dev and prod until the `draft` flag is removed.
   if (!article || ('draft' in article && article.draft)) notFound()
