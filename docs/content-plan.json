@@ -1150,6 +1150,47 @@
       "selectionNote": "Owner #4, #29, #60, #70 and #81 rotate purchasing power, commission-job risk, salary-component changes, car ownership and check-off origination; existing neighbouring intents inspected.",
       "privateDotDelivery": "Not sent: no private Dot messaging capability exposed for chat 6af4286cd6b88192bac7e3d9111e9b64. Verified results reported in the run response.",
       "searchConsole": "No connected-site evidence available in the latest weekly check on 5 December. No keyword-volume or performance claims made."
+    },
+    {
+      "date": "2026-12-08",
+      "articles": [
+        {
+          "ownerTitleNumber": 5,
+          "title": "How Much of Your Kenyan Salary Should You Be Saving?",
+          "slug": "salary-saving-percentage-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 10,
+          "title": "Can a Couple Earning KSh 100,000 Combined Live Comfortably in Kenya?",
+          "slug": "couple-combined-salary-100000-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 22,
+          "title": "Is Free Lunch at Work Worth Accepting a Slightly Lower Salary?",
+          "slug": "free-work-lunch-lower-salary-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 30,
+          "title": "What I'd Check Before Accepting a Job Paid in US Dollars",
+          "slug": "job-offer-us-dollars-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 69,
+          "title": "What Salary Would You Need to Send Two Children to Private School in Kenya?",
+          "slug": "salary-two-children-private-school-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; production verification pending."
     }
   ],
   "nextBatch": [

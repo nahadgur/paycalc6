@@ -114,6 +114,11 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'salary-saving-percentage-kenya',
+      'couple-combined-salary-100000-kenya',
+      'free-work-lunch-lower-salary-kenya',
+      'job-offer-us-dollars-kenya',
+      'salary-two-children-private-school-kenya',
       'salary-rising-lifestyle-not-improving-kenya',
       'commission-job-versus-guaranteed-salary-kenya',
       'salary-before-first-car-kenya',
@@ -273,6 +278,12 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'salary-saving-percentage-kenya': { href: '/', label: 'Check your salary calculation' },
+  'couple-combined-salary-100000-kenya': { href: '/', label: 'Check your salary calculation' },
+  'free-work-lunch-lower-salary-kenya': { href: '/salary-comparison', label: 'Check your salary calculation' },
+  'job-offer-us-dollars-kenya': { href: '/salary-comparison', label: 'Check your salary calculation' },
+  'salary-two-children-private-school-kenya': { href: '/net-gross-calculator', label: 'Check your salary calculation' },
+
   'salary-check-off-loan-checklist-kenya': { href: '/', label: 'Check your salary calculation' },
   'salary-before-first-car-kenya': { href: '/net-gross-calculator', label: 'Check your salary calculation' },
   'salary-structure-changed-kenya': { href: '/', label: 'Check your salary calculation' },

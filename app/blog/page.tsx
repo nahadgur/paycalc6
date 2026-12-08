@@ -104,7 +104,7 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
-    'salary-rising-lifestyle-not-improving-kenya', 'commission-job-versus-guaranteed-salary-kenya', 'salary-before-first-car-kenya', 'salary-check-off-loan-checklist-kenya', 'saving-10000-monthly-kenya',
+    'salary-saving-percentage-kenya', 'couple-combined-salary-100000-kenya', 'free-work-lunch-lower-salary-kenya', 'job-offer-us-dollars-kenya', 'salary-two-children-private-school-kenya', 'salary-rising-lifestyle-not-improving-kenya', 'commission-job-versus-guaranteed-salary-kenya', 'salary-before-first-car-kenya', 'salary-check-off-loan-checklist-kenya', 'saving-10000-monthly-kenya',
     'permanent-job-twelve-month-contract-kenya',
     'salary-before-moving-out-kenya',
     'bank-loan-offer-personal-budget-kenya',
