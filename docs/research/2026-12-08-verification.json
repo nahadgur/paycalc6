@@ -1,6 +1,84 @@
 {
   "date": "2026-12-08",
-  "status": "prepared",
+  "status": "COMPLETE",
+  "releaseCommit": "7b93ff55cfc4859be417fa5abae4b39567503f96",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/Go7dDizPPURdALdm8cWxvcKbkJiC",
+  "built": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-08",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How Much of Your Kenyan Salary Should You Be Saving?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-saving-percentage-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-saving-percentage-kenya-featured.jpg"
+      },
+      {
+        "title": "Can a Couple Earning KSh 100,000 Combined Live Comfortably in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/couple-combined-salary-100000-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/couple-combined-salary-100000-kenya-featured.jpg"
+      },
+      {
+        "title": "Is Free Lunch at Work Worth Accepting a Slightly Lower Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/free-work-lunch-lower-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/free-work-lunch-lower-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What I'd Check Before Accepting a Job Paid in US Dollars",
+        "url": "https://www.payecalculator.co.ke/blog/job-offer-us-dollars-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/job-offer-us-dollars-kenya-featured.jpg"
+      },
+      {
+        "title": "What Salary Would You Need to Send Two Children to Private School in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-two-children-private-school-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-two-children-private-school-kenya-featured.jpg"
+      }
+    ]
+  },
+  "production": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-08",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How Much of Your Kenyan Salary Should You Be Saving?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-saving-percentage-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-saving-percentage-kenya-featured.jpg"
+      },
+      {
+        "title": "Can a Couple Earning KSh 100,000 Combined Live Comfortably in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/couple-combined-salary-100000-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/couple-combined-salary-100000-kenya-featured.jpg"
+      },
+      {
+        "title": "Is Free Lunch at Work Worth Accepting a Slightly Lower Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/free-work-lunch-lower-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/free-work-lunch-lower-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What I'd Check Before Accepting a Job Paid in US Dollars",
+        "url": "https://www.payecalculator.co.ke/blog/job-offer-us-dollars-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/job-offer-us-dollars-kenya-featured.jpg"
+      },
+      {
+        "title": "What Salary Would You Need to Send Two Children to Private School in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-two-children-private-school-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-two-children-private-school-kenya-featured.jpg"
+      }
+    ]
+  },
   "localVisual": [
     {
       "slug": "salary-saving-percentage-kenya",
@@ -152,5 +230,269 @@
         630
       ]
     }
-  ]
+  ],
+  "productionVisual": [
+    {
+      "slug": "salary-saving-percentage-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "couple-combined-salary-100000-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "free-work-lunch-lower-salary-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "job-offer-us-dollars-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-two-children-private-school-kenya",
+      "width": 340,
+      "document": 340,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-saving-percentage-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "couple-combined-salary-100000-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "free-work-lunch-lower-salary-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "job-offer-us-dollars-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-two-children-private-school-kenya",
+      "width": 390,
+      "document": 390,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-saving-percentage-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "couple-combined-salary-100000-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "free-work-lunch-lower-salary-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "job-offer-us-dollars-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "salary-two-children-private-school-kenya",
+      "width": 1440,
+      "document": 1440,
+      "h1": 1,
+      "hero": [
+        1200,
+        630
+      ]
+    }
+  ],
+  "deployedContentAndImages": {
+    "articles": [
+      {
+        "slug": "salary-saving-percentage-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 150363,
+        "imageSha256": "3f6a6df53b829a4b858827753fa86bcc80530045a9166696ce1608e8e9aaf8d1"
+      },
+      {
+        "slug": "couple-combined-salary-100000-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 153742,
+        "imageSha256": "7654c2b052bfd95de15ecc587bfc836f58e12e058d8336a51c1fd9ab243fa900"
+      },
+      {
+        "slug": "free-work-lunch-lower-salary-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 128313,
+        "imageSha256": "3c5abac6890a262efcabd2b44b0421efcf0212c4826fafa915f427d2c3fc8ed5"
+      },
+      {
+        "slug": "job-offer-us-dollars-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 122364,
+        "imageSha256": "5e335da40a5969d9717c39023a136f81daab73465a6bb68b35eb6a0273cb5a8a"
+      },
+      {
+        "slug": "salary-two-children-private-school-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 156516,
+        "imageSha256": "1ccca8742eccc37acce062507429bfe44895d685587386198dbf0814ab99149b"
+      }
+    ],
+    "contextualDestinations": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/blog/emergency-fund-kenya-employees",
+        "status": 200
+      },
+      {
+        "path": "/blog/employer-paid-school-fees-paye",
+        "status": 200
+      },
+      {
+        "path": "/blog/family-support-salary-budget-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/how-to-compare-two-salary-offers",
+        "status": 200
+      },
+      {
+        "path": "/blog/returning-to-kenya-payroll-checks",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-before-moving-out-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-vs-benefits-comparing-job-offers",
+        "status": 200
+      },
+      {
+        "path": "/blog/saving-10000-monthly-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/staff-meals-and-paye-kenya",
+        "status": 200
+      },
+      {
+        "path": "/guides/salary-breakdowns",
+        "status": 200
+      },
+      {
+        "path": "/net-gross-calculator",
+        "status": 200
+      },
+      {
+        "path": "/salary-comparison",
+        "status": 200
+      }
+    ]
+  },
+  "sourceResponses": [
+    {
+      "url": "https://nea.go.ke/storage/uploads/2021/05/kenya_employment_act_2007.pdf",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kdic.go.ke/index.php/deposit-insurance",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/helping-tax-payers/faqs/taxation-of-foreign-income",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "status": "200",
+      "exit": 0
+    }
+  ],
+  "publisherEnabled": true,
+  "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed. Results delivered in run response."
 }

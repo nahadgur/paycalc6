@@ -1190,7 +1190,11 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "Prepared; production verification pending."
+      "verificationStatus": "COMPLETE: five new articles live. Build, blog audit, payroll regression, built and production gates pass. Full deployed bodies and image bytes match; sitemap, metadata and reciprocal hubs checked. All five loaded heroes and exact cards reviewed at340,390,1440px.",
+      "releaseCommit": "7b93ff55cfc4859be417fa5abae4b39567503f96",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/Go7dDizPPURdALdm8cWxvcKbkJiC",
+      "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed. Results delivered in run response.",
+      "searchConsole": "Latest weekly check on5December had no connected-site evidence. No invented performance data."
     }
   ],
   "nextBatch": [
