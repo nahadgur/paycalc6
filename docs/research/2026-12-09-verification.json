@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-09",
+  "status": "COMPLETE",
+  "releaseCommit": "1b560efdb0baa79ccce3a409483bf1c4cbdbb2b3",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/5biXGFKmJjFTGSAAcLryWnwRYJh9",
+  "built": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-09",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How to Survive a Month When Your Employer Pays You Late",
+        "url": "https://www.payecalculator.co.ke/blog/employer-pays-late-month-budget-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/employer-pays-late-month-budget-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Accept a Higher Salary Without Medical Insurance?",
+        "url": "https://www.payecalculator.co.ke/blog/higher-salary-without-medical-cover-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/higher-salary-without-medical-cover-kenya-featured.jpg"
+      },
+      {
+        "title": "My Salary Has Gone Down but My Gross Pay Hasn't Changed",
+        "url": "https://www.payecalculator.co.ke/blog/net-pay-down-gross-unchanged-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/net-pay-down-gross-unchanged-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford a KSh 30,000 Monthly Rent on Your Current Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/afford-30000-rent-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/afford-30000-rent-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Increase Your SACCO Contributions After a Salary Increase?",
+        "url": "https://www.payecalculator.co.ke/blog/increase-sacco-saving-after-raise-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/increase-sacco-saving-after-raise-kenya-featured.jpg"
+      }
+    ]
+  },
+  "production": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-09",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How to Survive a Month When Your Employer Pays You Late",
+        "url": "https://www.payecalculator.co.ke/blog/employer-pays-late-month-budget-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/employer-pays-late-month-budget-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Accept a Higher Salary Without Medical Insurance?",
+        "url": "https://www.payecalculator.co.ke/blog/higher-salary-without-medical-cover-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/higher-salary-without-medical-cover-kenya-featured.jpg"
+      },
+      {
+        "title": "My Salary Has Gone Down but My Gross Pay Hasn't Changed",
+        "url": "https://www.payecalculator.co.ke/blog/net-pay-down-gross-unchanged-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/net-pay-down-gross-unchanged-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford a KSh 30,000 Monthly Rent on Your Current Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/afford-30000-rent-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/afford-30000-rent-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Increase Your SACCO Contributions After a Salary Increase?",
+        "url": "https://www.payecalculator.co.ke/blog/increase-sacco-saving-after-raise-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/increase-sacco-saving-after-raise-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localVisual": [
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    }
+  ],
+  "productionVisual": [
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "employer-pays-late-month-budget-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "higher-salary-without-medical-cover-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "net-pay-down-gross-unchanged-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "afford-30000-rent-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "increase-sacco-saving-after-raise-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    }
+  ],
+  "deployedContentAndImages": {
+    "articles": [
+      {
+        "slug": "employer-pays-late-month-budget-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 147085,
+        "imageSha256": "a1e1bb12d956c7078d96464c12c63806596d2cff4a4ff67726e3e59dcb72cc1c"
+      },
+      {
+        "slug": "higher-salary-without-medical-cover-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 145190,
+        "imageSha256": "982e17d6e5129c215a9d79a66a1135c4ff4e4927b815a6061c5324cd6e101479"
+      },
+      {
+        "slug": "net-pay-down-gross-unchanged-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 131214,
+        "imageSha256": "7af6f2606534788d50c2c744323a6b5d2e18a75746af5245a236917af1306f8f"
+      },
+      {
+        "slug": "afford-30000-rent-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 117489,
+        "imageSha256": "4c06c8a1e4471816f000c1d4ec87d2132e8294aca27a167f414e0b0547877167"
+      },
+      {
+        "slug": "increase-sacco-saving-after-raise-kenya",
+        "fullBodyMatches": true,
+        "imageBytes": 139532,
+        "imageSha256": "ead7f3902cd39d44ea6fc81cb8198f7a042963fa5b3e26d0cbaa21ce173252b1"
+      }
+    ],
+    "contextualDestinations": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/blog/can-my-salary-support-another-commitment-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/can-your-employer-deduct-your-salary",
+        "status": 200
+      },
+      {
+        "path": "/blog/emergency-fund-kenya-employees",
+        "status": 200
+      },
+      {
+        "path": "/blog/employer-medical-cover-payslip",
+        "status": 200
+      },
+      {
+        "path": "/blog/how-insurance-relief-works-for-kenyan-taxpayers",
+        "status": 200
+      },
+      {
+        "path": "/blog/payroll-bank-details-failed-payments",
+        "status": 200
+      },
+      {
+        "path": "/blog/rent-increase-5000-budget-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-advances-and-paye-in-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-commuting-costs-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/salary-saving-percentage-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/taxable-pay-vs-gross-pay-in-kenya",
+        "status": 200
+      },
+      {
+        "path": "/blog/what-to-do-if-your-kenyan-employer-is-deducting-wrong-paye",
+        "status": 200
+      },
+      {
+        "path": "/guides/salary-breakdowns",
+        "status": 200
+      },
+      {
+        "path": "/net-gross-calculator",
+        "status": 200
+      },
+      {
+        "path": "/raise-calculator",
+        "status": 200
+      },
+      {
+        "path": "/salary-comparison",
+        "status": 200
+      }
+    ]
+  },
+  "sourceResponses": [
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "status": "200"
+    },
+    {
+      "url": "https://www.sasra.go.ke/frequently-asked-questions/",
+      "status": "200"
+    },
+    {
+      "url": "https://www.kdic.go.ke/index.php/deposit-insurance",
+      "status": "200",
+      "note": "503 first attempt; ordinary retry 200"
+    },
+    {
+      "url": "https://nea.go.ke/storage/uploads/2021/05/kenya_employment_act_2007.pdf",
+      "status": "200"
+    }
+  ],
+  "publisherEnabled": true,
+  "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed. Results delivered in run response."
+}
