@@ -1195,6 +1195,47 @@
       "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/Go7dDizPPURdALdm8cWxvcKbkJiC",
       "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed. Results delivered in run response.",
       "searchConsole": "Latest weekly check on5December had no connected-site evidence. No invented performance data."
+    },
+    {
+      "date": "2026-12-09",
+      "articles": [
+        {
+          "ownerTitleNumber": 13,
+          "title": "How to Survive a Month When Your Employer Pays You Late",
+          "slug": "employer-pays-late-month-budget-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 23,
+          "title": "Should You Accept a Higher Salary Without Medical Insurance?",
+          "slug": "higher-salary-without-medical-cover-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 46,
+          "title": "My Salary Has Gone Down but My Gross Pay Hasn't Changed",
+          "slug": "net-pay-down-gross-unchanged-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 62,
+          "title": "Can You Afford a KSh 30,000 Monthly Rent on Your Current Salary?",
+          "slug": "afford-30000-rent-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 82,
+          "title": "Should You Increase Your SACCO Contributions After a Salary Increase?",
+          "slug": "increase-sacco-saving-after-raise-kenya",
+          "hub": "/raise-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; publication checks pending"
     }
   ],
   "nextBatch": [
