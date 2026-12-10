@@ -1239,6 +1239,47 @@
       "releaseCommit": "1b560efdb0baa79ccce3a409483bf1c4cbdbb2b3",
       "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/5biXGFKmJjFTGSAAcLryWnwRYJh9",
       "verificationEvidence": "docs/research/2026-12-09-verification.json"
+    },
+    {
+      "date": "2026-12-10",
+      "articles": [
+        {
+          "ownerTitleNumber": 14,
+          "title": "Why Your First Salary Can Be Such a Financial Disappointment",
+          "slug": "first-salary-disappointment-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 19,
+          "title": "How Much More Should a New Employer Pay You to Make Changing Jobs Worthwhile?",
+          "slug": "changing-jobs-required-pay-increase-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 55,
+          "title": "Can Your Employer Deduct Money for Damaged Company Equipment?",
+          "slug": "damaged-equipment-salary-deduction-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 73,
+          "title": "How Much Could Working From Home Save a Kenyan Employee Every Year?",
+          "slug": "annual-working-from-home-savings-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 79,
+          "title": "What Happens to Your Salary Loan When You Lose Your Job?",
+          "slug": "salary-loan-after-job-loss-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; production verification pending"
     }
   ],
   "nextBatch": [
