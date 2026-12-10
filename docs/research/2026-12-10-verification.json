@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-10",
+  "status": "COMPLETE",
+  "releaseCommit": "8127dee849153bdbf986e45a3502cdfeda279f55",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/F3RhS9EtAw4cKf84jKwQ6AgJdfA9",
+  "built": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-10",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why Your First Salary Can Be Such a Financial Disappointment",
+        "url": "https://www.payecalculator.co.ke/blog/first-salary-disappointment-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/first-salary-disappointment-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much More Should a New Employer Pay You to Make Changing Jobs Worthwhile?",
+        "url": "https://www.payecalculator.co.ke/blog/changing-jobs-required-pay-increase-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/changing-jobs-required-pay-increase-kenya-featured.jpg"
+      },
+      {
+        "title": "Can Your Employer Deduct Money for Damaged Company Equipment?",
+        "url": "https://www.payecalculator.co.ke/blog/damaged-equipment-salary-deduction-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/damaged-equipment-salary-deduction-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Could Working From Home Save a Kenyan Employee Every Year?",
+        "url": "https://www.payecalculator.co.ke/blog/annual-working-from-home-savings-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/annual-working-from-home-savings-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens to Your Salary Loan When You Lose Your Job?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-loan-after-job-loss-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-loan-after-job-loss-kenya-featured.jpg"
+      }
+    ]
+  },
+  "production": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-10",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why Your First Salary Can Be Such a Financial Disappointment",
+        "url": "https://www.payecalculator.co.ke/blog/first-salary-disappointment-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/first-salary-disappointment-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much More Should a New Employer Pay You to Make Changing Jobs Worthwhile?",
+        "url": "https://www.payecalculator.co.ke/blog/changing-jobs-required-pay-increase-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/changing-jobs-required-pay-increase-kenya-featured.jpg"
+      },
+      {
+        "title": "Can Your Employer Deduct Money for Damaged Company Equipment?",
+        "url": "https://www.payecalculator.co.ke/blog/damaged-equipment-salary-deduction-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/damaged-equipment-salary-deduction-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Could Working From Home Save a Kenyan Employee Every Year?",
+        "url": "https://www.payecalculator.co.ke/blog/annual-working-from-home-savings-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/annual-working-from-home-savings-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens to Your Salary Loan When You Lose Your Job?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-loan-after-job-loss-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-loan-after-job-loss-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localVisual": [
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    }
+  ],
+  "productionVisual": [
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "hero": true,
+      "card": true
+    }
+  ],
+  "deployedContentAndImages": [
+    {
+      "slug": "first-salary-disappointment-kenya",
+      "fullBodyMatches": true,
+      "imageSha256": "567d651a1e8f74b53b721f2114494d08e2b90d0703e8d8b57b7842dc4d389098"
+    },
+    {
+      "slug": "changing-jobs-required-pay-increase-kenya",
+      "fullBodyMatches": true,
+      "imageSha256": "da2ab6e4546c487ba4c4d28cbf0ab9b23d3b6099cf44ecd3f99a7f92fc6a6bb7"
+    },
+    {
+      "slug": "damaged-equipment-salary-deduction-kenya",
+      "fullBodyMatches": true,
+      "imageSha256": "faca44c9a6b7b1b27c4695da53d08ebf73f682328a23b43640ee300024320ab5"
+    },
+    {
+      "slug": "annual-working-from-home-savings-kenya",
+      "fullBodyMatches": true,
+      "imageSha256": "5b8296123d3fc53fe9b677e665c4cb34171f7238b338462973b8d04383ea49e1"
+    },
+    {
+      "slug": "salary-loan-after-job-loss-kenya",
+      "fullBodyMatches": true,
+      "imageSha256": "dee1f63004b4b03d7d6735513ceba205b7e5a5386ce159606c83872757ad5b2c"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.payecalculator.co.ke/",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/can-your-employer-deduct-your-salary",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/emergency-fund-kenya-employees",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/family-support-salary-budget-kenya",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/how-to-compare-two-salary-offers",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/how-to-read-your-kenyan-payslip",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/lower-salary-fully-remote-job-kenya",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/paye-on-a-partial-month-of-salary",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/payroll-loan-balance-before-leaving",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/salary-commuting-costs-kenya",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog/salary-vs-benefits-comparing-job-offers",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/guides/salary-breakdowns",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/salary-comparison",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/news-center/public-notices/2307-guidance-on-employer-obligations-in-applying-income-tax-deductions,-reliefs-and-exemptions",
+      "status": "200",
+      "exit": 0
+    },
+    {
+      "url": "https://www.labourmarket.go.ke/datalake/download/37/",
+      "status": "200",
+      "exit": 0
+    }
+  ]
+}

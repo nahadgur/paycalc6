@@ -1279,7 +1279,10 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "Prepared; production verification pending"
+      "verificationStatus": "COMPLETE: five live articles; production gate and all mobile/desktop hero/card checks passed",
+      "releaseCommit": "8127dee849153bdbf986e45a3502cdfeda279f55",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/F3RhS9EtAw4cKf84jKwQ6AgJdfA9",
+      "verificationEvidence": "docs/research/2026-12-10-verification.json"
     }
   ],
   "nextBatch": [
