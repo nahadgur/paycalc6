@@ -23,11 +23,10 @@ export default function PrivacyPage() {
 
         <h2>What we collect</h2>
         <p>
-          The calculators themselves run entirely in your browser. The salary figures you type are not sent to us or
-          stored on our servers.
+          Calculator figures for the payslip and P9 worksheet now stay in your browser, and printing or saving either PDF does not send the figures or require contact details. Before this change on 11 December 2026, those tools were configured to include a gross salary figure and pay-period or year label when sending contact-form submissions. If you used the earlier form, contact us below to ask about your data.
         </p>
         <p>
-          We only collect personal data when you choose to submit a form, such as the payslip generator. In that case we
+          We collect contact details when you choose to submit a contact form. Depending on the form, we
           collect the name, email address and phone number you enter, plus the tool you used. We also collect anonymous,
           aggregated analytics (pages visited) once you accept analytics cookies.
         </p>
