@@ -83,18 +83,18 @@ const FAQS: FAQ[] = [
   {
     category: 'P9 Form',
     q: 'What happens if my employer does not issue my P9 form?',
-    a: 'Employers are legally required to issue P9 forms to all employees by January 31 each year. Failure is a violation of the Income Tax Act. If your employer fails to provide it, write to them formally demanding the P9. If they do not comply, report to KRA via itax.kra.go.ke or call 0800 722 226. KRA can penalise employers for non-issuance.',
+    a: 'If your employer filed PAYE returns through iTax and employment is your only income, KRA says you can use the prefilled employment-only return. Check the figures before submitting. If the information is missing or incorrect, ask your employer for the official P9 or contact KRA for help.',
   },
   {
     category: 'P9 Form',
     q: 'What information should a P9 form contain?',
-    a: 'A P9 must show: employer name and PIN, employee name and PIN, tax year, each month\'s gross pay, PAYE deducted each month, NSSF deducted, SHIF deducted, Housing Levy deducted, any reliefs applied, and annual totals. Our P9 Generator creates a compliant form for any salary.',
+    a: 'An official employer-issued P9 summarises your taxable employment pay, PAYE withheld and applicable deductions and reliefs for the tax year. Our P9 calculator produces an independent payroll estimate for 2026, not an official P9. Request the original from payroll and do not use our estimate as a substitute for filing.',
   },
   // iTax Filing
   {
     category: 'iTax Filing',
     q: 'Do I need to file an iTax return if my employer deducts PAYE?',
-    a: 'Yes — every Kenyan with a KRA PIN must file an annual income tax return by June 30, even if you only earn PAYE income. In 2026, this is easier than ever: salaried employees can file a simplified pre-filled return in under 5 minutes using just their PIN and national ID. Filing a nil return is also required if you have zero income.',
+    a: 'Yes. PAYE withheld by your employer does not replace an individual return where you have an active income tax obligation. Under the Finance Act 2026, the deadline for 2026 calendar-year income is 30 April 2027. The 30 June 2026 deadline applied to 2025 income. Check your obligations in iTax if you had no income.',
   },
   {
     category: 'iTax Filing',
@@ -110,12 +110,12 @@ const FAQS: FAQ[] = [
   {
     category: 'Freelancers & Side Hustles',
     q: 'I have a salary and do freelance work on the side — how am I taxed?',
-    a: 'Your salaried income continues to be taxed via PAYE. Your freelance/self-employment income must be declared on your annual iTax return as business income and taxed at the applicable PAYE rates. If your total freelance income exceeds KES 1 million per year, you may be required to register for VAT. Alternatively, if turnover is below KES 5 million, Turnover Tax (TOT) at 3% may apply instead of regular PAYE on the business income.',
+    a: 'PAYE still applies to your salary. Declare your business income under the appropriate income tax rules. Turnover Tax only applies to eligible business sales; professional, management and training fees are excluded. VAT is a separate obligation, so check the rules for your supplies with KRA.',
   },
   {
     category: 'Freelancers & Side Hustles',
     q: 'What is the difference between Turnover Tax (TOT) and regular PAYE for freelancers?',
-    a: 'Turnover Tax (TOT) at 3% applies to business income between KES 500,000 and KES 5 million per year and is simpler to calculate and file. Regular income tax (using PAYE rates) applies above KES 5 million or if you opt out of TOT. TOT is paid quarterly while regular income tax has a June 30 annual deadline.',
+    a: 'PAYE is withheld on employment income. Turnover Tax (TOT) is 1.5% of eligible gross business sales for resident taxpayers whose annual turnover exceeds KES 1 million but does not exceed KES 25 million. It is filed and paid by the 20th of the following month, not quarterly. Professional, management and training fees are excluded. Check KRA guidance for your situation.',
   },
   // Employer
   {
@@ -156,6 +156,8 @@ export default function FAQPage() {
           </p>
         </div>
 
+        <p className="mb-6 text-sm text-stone-400">Official guidance: <a className="underline" href="https://www.kra.go.ke/finance-act-2026-what-it-means-for-you">individual filing deadlines</a>, <a className="underline" href="https://www.kra.go.ke/helping-tax-payers/faqs?start=320">filing without a P9</a> and <a className="underline" href="https://www.kra.go.ke/individual/filing-paying/types-of-taxes/turnover-tax-tot">Turnover Tax</a>.</p>
+
         {/* Category navigation */}
         <div className="flex flex-wrap gap-2 mb-10">
           {CATEGORIES.map(cat => (
@@ -194,7 +196,7 @@ export default function FAQPage() {
         <div className="mt-12 grid sm:grid-cols-2 gap-4">
           {[
             { href: '/',                label: 'PAYE Calculator',         desc: 'Calculate your exact take-home pay' },
-            { href: '/p9-generator',    label: 'P9 Form Generator',       desc: 'Create your annual tax certificate' },
+            { href: '/p9-generator',    label: 'P9 Payroll Estimate',      desc: 'Check your 2026 figures; request the official P9 from payroll' },
             { href: '/tax-calendar',    label: 'Tax Deadlines',           desc: 'All KRA filing dates for 2026' },
             { href: '/tax-relief',      label: 'Tax Relief Guide',        desc: 'How to reduce your PAYE legally' },
             { href: '/statutory-changes', label: 'SHIF & NSSF Changes',  desc: 'Full guide to 2026 rate changes' },
