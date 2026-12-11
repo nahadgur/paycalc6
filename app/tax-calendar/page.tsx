@@ -76,10 +76,10 @@ const ANNUAL_DEADLINES = [
   { date: 'January 31', label: 'P9 Forms Due to Employees', type: 'employer' as const, description: 'Employers must issue P9 tax deduction certificates to all employees by January 31 for the previous tax year. Failure is a violation of the Income Tax Act.' },
   { date: 'February 28', label: 'NSSF Annual Return', type: 'employer' as const, description: 'Annual NSSF return submission for the previous year. Employers with 5+ employees must submit audited contribution schedules.' },
   { date: 'March 31', label: 'Employer Annual Return (IT2C)', type: 'employer' as const, description: 'Annual return of income for employers showing aggregate PAYE collected. Filed via iTax portal.' },
-  { date: 'April 30', label: 'Instalment Tax (1st Quarter)', type: 'both' as const, description: 'First instalment tax payment for individuals and companies with business income outside PAYE. 25% of estimated annual tax liability.' },
-  { date: 'June 30', label: 'Individual Income Tax Return', type: 'employee' as const, description: 'Annual iTax income tax return deadline for all resident individuals. Salaried employees with only PAYE income may qualify for a simplified return using just their KRA PIN and national ID.' },
-  { date: 'June 30', label: 'Capital Gains Tax (2nd Quarter)', type: 'both' as const, description: 'Second instalment tax payment (50% cumulative). Also the deadline for capital gains tax on property disposals.' },
-  { date: 'September 30', label: 'Instalment Tax (3rd Quarter)', type: 'both' as const, description: 'Third instalment tax payment (75% cumulative of estimated annual liability).' },
+  { date: 'April 20', label: 'Instalment Tax (1st Quarter)', type: 'both' as const, description: 'First instalment tax payment for individuals and companies with business income outside PAYE. 25% of estimated annual tax liability.' },
+  { date: 'June 20', label: 'Instalment Tax (2nd Quarter)', type: 'both' as const, description: 'Second instalment for taxpayers on the standard schedule and a calendar year. Capital gains tax is transaction-based; it is not an instalment.' },
+  { date: 'June 30, 2026', label: 'Individual Return for 2025 Income (historical)', type: 'employee' as const, description: 'This was the deadline for 2025 income. From January 2027 the annual individual filing deadline changes to 30 April for calendar-year taxpayers.' },
+  { date: 'September 20', label: 'Instalment Tax (3rd Quarter)', type: 'both' as const, description: 'Third instalment tax payment (75% cumulative of estimated annual liability).' },
   { date: 'November 30', label: 'PAYE Annual Reconciliation', type: 'employer' as const, description: 'Employers must reconcile total PAYE remitted against the sum of all P9 certificates issued. Discrepancies must be resolved before year-end.' },
   { date: 'December 20', label: 'Final Instalment Tax', type: 'both' as const, description: 'Fourth and final instalment tax payment (100% of estimated annual liability). No penalties for minor underpayments if within threshold.' },
 ]
@@ -202,7 +202,7 @@ export default function TaxCalendarPage() {
                     )}
                     {i === 5 && (
                       <div className="mt-2 pt-2 border-t border-white/10 text-emerald-400/80">
-                        🔴 iTax return Jun 30
+                        2025 income return: 30 June 2026 (historical)
                       </div>
                     )}
                   </div>
@@ -251,15 +251,16 @@ export default function TaxCalendarPage() {
                 <Calendar className="w-6 h-6 text-emerald-400" />
               </div>
               <div>
-                <h2 className="text-lg font-bold text-white mb-2">June 30 — The Most Important Date for Employees</h2>
+                <h2 className="text-lg font-bold text-white mb-2">30 April 2027 — individual return for 2026 income</h2>
                 <p className="text-stone-400 text-sm leading-relaxed mb-4">
-                  Every Kenyan with a KRA PIN must file an income tax return by June 30 each year. In 2026,
-                  salaried employees can file in minutes — the iTax system now pulls payroll data automatically
-                  from employer submissions. You will need your KRA PIN and national ID.
+                  <a className="underline" href="https://www.kra.go.ke/finance-act-2026-what-it-means-for-you">KRA’s Finance Act 2026 guidance</a> says the annual individual filing deadline is the last day of the fourth month after year-end from 1 January 2027. For 2026 calendar-year income that is 30 April 2027. The old 30 June 2026 deadline applied to 2025 income.
+                </p>
+                <p className="text-stone-400 text-sm leading-relaxed mb-4">
+                  <a className="underline" href="https://www.kra.go.ke/individual/filing-paying/types-of-taxes/capital-gains-tax">Capital gains tax</a> follows the transaction rather than a universal calendar deadline. The <a className="underline" href="https://www.kra.go.ke/individual/filing-paying/types-of-taxes/installment-tax">instalment tax</a> dates above are for the standard calendar-year schedule; check exceptions and your accounting period.
                 </p>
                 <div className="grid sm:grid-cols-3 gap-3 text-sm">
                   {[
-                    { title: 'Nil return', desc: 'If you earned below the tax threshold — file a nil return to avoid penalties' },
+                    { title: 'Nil return', desc: 'File a nil return only if you had no reportable income and have an active filing obligation.' },
                     { title: 'PAYE only', desc: 'Salaried employees can use simplified pre-filled return from 2026' },
                     { title: 'Other income', desc: 'Business income, rental, or dividends require a full self-assessment return' },
                   ].map(item => (
@@ -335,7 +336,7 @@ export default function TaxCalendarPage() {
             <Link href="/p9-generator" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-red-500/40 rounded-xl p-4 transition-all group">
               <span className="text-xl">📄</span>
               <span className="font-semibold text-white text-sm group-hover:text-red-400 transition-colors">P9 Form Generator</span>
-              <span className="text-stone-500 text-xs">Create certificates before Jan 31</span>
+              <span className="text-stone-500 text-xs">Check a 2026 payroll estimate</span>
             </Link>
             <Link href="/itax-2026" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-emerald-500/40 rounded-xl p-4 transition-all group">
               <span className="text-xl">🖥️</span>
@@ -367,15 +368,15 @@ export default function TaxCalendarPage() {
             <Link href="/p9-generator" className="flex items-start gap-3 bg-white/5 border border-white/10 hover:border-amber-500/30 rounded-xl p-4 transition-all group">
               <span className="text-xl shrink-0">📄</span>
               <div>
-                <p className="font-semibold text-white text-sm group-hover:text-amber-400 transition-colors">Generate P9 Forms</p>
-                <p className="text-stone-500 text-xs mt-0.5">Due to employees by 31 January</p>
+                <p className="font-semibold text-white text-sm group-hover:text-amber-400 transition-colors">Check a P9 payroll estimate</p>
+                <p className="text-stone-500 text-xs mt-0.5">Request the official P9 from payroll</p>
               </div>
             </Link>
             <Link href="/itax-2026" className="flex items-start gap-3 bg-white/5 border border-white/10 hover:border-amber-500/30 rounded-xl p-4 transition-all group">
               <span className="text-xl shrink-0">💻</span>
               <div>
                 <p className="font-semibold text-white text-sm group-hover:text-amber-400 transition-colors">iTax 2026 Guide</p>
-                <p className="text-stone-500 text-xs mt-0.5">How to file your June 30 return</p>
+                <p className="text-stone-500 text-xs mt-0.5">Filing for 2026 income by 30 April 2027</p>
               </div>
             </Link>
             <Link href="/guides/employer-guide" className="flex items-start gap-3 bg-white/5 border border-white/10 hover:border-amber-500/30 rounded-xl p-4 transition-all group">
