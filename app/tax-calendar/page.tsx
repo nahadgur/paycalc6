@@ -73,7 +73,6 @@ const MONTHLY_DEADLINES: Deadline[] = [
 ]
 
 const ANNUAL_DEADLINES = [
-  { date: 'January 31', label: 'P9 Forms Due to Employees', type: 'employer' as const, description: 'Employers must issue P9 tax deduction certificates to all employees by January 31 for the previous tax year. Failure is a violation of the Income Tax Act.' },
   { date: 'February 28', label: 'NSSF Annual Return', type: 'employer' as const, description: 'Annual NSSF return submission for the previous year. Employers with 5+ employees must submit audited contribution schedules.' },
   { date: 'March 31', label: 'Employer Annual Return (IT2C)', type: 'employer' as const, description: 'Annual return of income for employers showing aggregate PAYE collected. Filed via iTax portal.' },
   { date: 'April 20', label: 'Instalment Tax (1st Quarter)', type: 'both' as const, description: 'First instalment tax payment for individuals and companies with business income outside PAYE. 25% of estimated annual tax liability.' },
@@ -190,11 +189,6 @@ export default function TaxCalendarPage() {
                       <span className="text-stone-400">Housing Levy</span>
                       <span className="text-amber-400 font-semibold">{housingDate}</span>
                     </div>
-                    {i === 0 && (
-                      <div className="mt-2 pt-2 border-t border-white/10 text-amber-400/80">
-                        ⚡ P9 forms due Jan 31
-                      </div>
-                    )}
                     {i === 1 && (
                       <div className="mt-2 pt-2 border-t border-white/10 text-amber-400/80">
                         ⚡ NSSF annual return Feb 28
@@ -243,7 +237,7 @@ export default function TaxCalendarPage() {
           </div>
         </section>
 
-        {/* iTax June 30 spotlight */}
+        {/* Individual filing spotlight */}
         <section className="mb-10">
           <div className="bg-gradient-to-r from-emerald-600/20 to-emerald-900/20 border border-emerald-500/30 rounded-2xl p-6">
             <div className="flex items-start gap-4">
@@ -335,7 +329,7 @@ export default function TaxCalendarPage() {
           <div className="grid sm:grid-cols-3 gap-3">
             <Link href="/p9-generator" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-red-500/40 rounded-xl p-4 transition-all group">
               <span className="text-xl">📄</span>
-              <span className="font-semibold text-white text-sm group-hover:text-red-400 transition-colors">P9 Form Generator</span>
+              <span className="font-semibold text-white text-sm group-hover:text-red-400 transition-colors">P9 Payroll Estimate</span>
               <span className="text-stone-500 text-xs">Check a 2026 payroll estimate</span>
             </Link>
             <Link href="/itax-2026" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-emerald-500/40 rounded-xl p-4 transition-all group">
