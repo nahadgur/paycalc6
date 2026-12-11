@@ -3,50 +3,19 @@
 import { useState, useMemo, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import Link from 'next/link'
-import { FileText, Printer, ChevronDown, ChevronUp, Info, Lock } from 'lucide-react'
+import { FileText, Printer, ChevronDown, ChevronUp, Info } from 'lucide-react'
 import Hero from '@/components/Hero'
-import LeadGate from '@/components/LeadGate'
-
-// 2026 Tax constants
-const TAX_BANDS = [
-  { min: 0,      max: 24000,   rate: 0.10 },
-  { min: 24000,  max: 32333,   rate: 0.25 },
-  { min: 32333,  max: 500000,  rate: 0.30 },
-  { min: 500000, max: 800000,  rate: 0.325 },
-  { min: 800000, max: Infinity, rate: 0.35 },
-]
-const PERSONAL_RELIEF  = 2400
-const NSSF_RATE        = 0.06
-const NSSF_UPPER_LIMIT = 108000
-const SHIF_RATE        = 0.0275
-const SHIF_MIN         = 300
-const HOUSING_LEVY     = 0.015
+import { calculateKenyaPayroll2026 } from '@/lib/payroll2026'
 
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
 
 const fmt = (n: number) =>
   new Intl.NumberFormat('en-KE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(n)
 
-function calcPAYE(taxable: number): number {
-  let tax = 0, rem = taxable
-  for (const b of TAX_BANDS) {
-    if (rem <= 0) break
-    const amt = Math.min(rem, b.max - b.min)
-    tax += amt * b.rate
-    rem -= amt
-  }
-  return Math.max(0, tax - PERSONAL_RELIEF)
-}
-
-function calcMonth(gross: number, pension: number, insurance: number) {
-  const nssf     = Math.min(gross, NSSF_UPPER_LIMIT) * NSSF_RATE
-  const shif     = Math.max(gross * SHIF_RATE, SHIF_MIN)
-  const housing  = gross * HOUSING_LEVY
-  const pensionDeduction = Math.min(pension, 30000)
-  const taxable  = Math.max(0, gross - nssf - pensionDeduction)
-  const paye     = Math.max(0, calcPAYE(taxable) - Math.min(insurance * 0.15, 5000))
-  const net      = gross - paye - nssf - shif - housing - pensionDeduction
-  return { gross, nssf, shif, housing, paye, pension: pensionDeduction, insurance, taxable, net }
+function calcMonth(gross: number, pension: number, insurance: number, periodMonth: number) {
+  const c = calculateKenyaPayroll2026(gross, { periodMonth, pensionContribution: pension, insurancePremium: insurance })
+  const net = c.gross - c.paye - c.nssf - c.shif - c.housing - pension
+  return { ...c, pension, insurance, net }
 }
 
 type MonthData = {
@@ -77,9 +46,9 @@ function P9Sheet({
     <div className="bg-white text-black rounded-2xl p-6 sm:p-8 border border-stone-200">
       {/* KRA Header */}
       <div className="text-center border-b-2 border-black pb-4 mb-6">
-        <h2 className="text-xl font-black uppercase tracking-widest">Kenya Revenue Authority</h2>
-        <h3 className="text-base font-bold mt-1">P9 TAX DEDUCTION CARD</h3>
-        <p className="text-sm mt-0.5">Employee&apos;s Certificate of Pay and Tax Deducted</p>
+        <h2 className="text-xl font-black uppercase tracking-widest">12-month payroll estimate</h2>
+        <h3 className="text-base font-bold mt-1">2026 EMPLOYEE PAYROLL WORKSHEET</h3>
+        <p className="text-sm mt-0.5">Independent estimate, not a KRA or employer-issued certificate</p>
         <p className="text-sm font-semibold">Year of Income: {taxYear}</p>
       </div>
 
@@ -93,7 +62,7 @@ function P9Sheet({
         </div>
         <div className="space-y-2">
           <div><span className="font-semibold">Personal Relief:</span> KES 2,400 per month</div>
-          <div><span className="font-semibold">NSSF Rate:</span> 6% (max pensionable KES 108,000)</div>
+          <div><span className="font-semibold">NSSF Rate:</span> 6% (pensionable cap KES 72,000 Jan; KES 108,000 Feb–Dec)</div>
           <div><span className="font-semibold">SHIF Rate:</span> 2.75% (min KES 300)</div>
           <div><span className="font-semibold">Housing Levy:</span> 1.5% of gross</div>
         </div>
@@ -186,17 +155,15 @@ export default function P9GeneratorPage() {
   const [employeePin,     setEmployeePin]     = useState('')
   const [employer,        setEmployer]        = useState('')
   const [employerPin,     setEmployerPin]     = useState('')
-  const [taxYear,         setTaxYear]         = useState('2026')
+  const taxYear = '2026'
   const [monthsData,      setMonthsData]      = useState<MonthData[]>(MONTHS.map(defaultMonth))
   const [showForm,        setShowForm]        = useState(true)
   const [showAdvanced,    setShowAdvanced]    = useState(false)
   const [mounted,         setMounted]         = useState(false)
-  const [unlocked,        setUnlocked]        = useState(false)
-  const [gateOpen,        setGateOpen]        = useState(false)
 
   useEffect(() => setMounted(true), [])
 
-  const rows = useMemo(() => monthsData.map(m => calcMonth(m.gross, m.pension, m.insurance)), [monthsData])
+  const rows = useMemo(() => monthsData.map((m, i) => calcMonth(m.gross, m.pension, m.insurance, i + 1)), [monthsData])
 
   const totals = useMemo(() => ({
     gross:    rows.reduce((s, r) => s + r.gross, 0),
@@ -218,28 +185,18 @@ export default function P9GeneratorPage() {
   }
 
   function handlePrint() {
-    if (unlocked) {
-      window.print()
-      return
-    }
-    setGateOpen(true)
-  }
-
-  function onUnlocked() {
-    setUnlocked(true)
-    setGateOpen(false)
-    setTimeout(() => window.print(), 350)
+    window.print()
   }
 
   return (
     <>
       <Hero
         active="p9"
-        h1="Annual P9 Tax Deduction Certificate Generator"
+        h1="Kenya P9 Payroll Estimate 2026"
         pre="Generate a "
         em="P9"
         post=" in seconds."
-        desc="Create a P9 certificate for any employee. Enter monthly gross salary and all PAYE, NSSF, SHIF and Housing Levy figures are computed automatically using 2026 KRA rates, then print or save as PDF."
+        desc="Estimate ordinary 2026 payroll by month, then print or save a worksheet. This is not an employer-issued P9 or a substitute for actual payroll records. No sign-up required."
       />
 
       {/* Portaled print copy — hidden on screen, the only thing that prints.
@@ -249,16 +206,6 @@ export default function P9GeneratorPage() {
           <P9Sheet taxYear={taxYear} employeeName={employeeName} employeePin={employeePin} employer={employer} employerPin={employerPin} rows={rows} totals={totals} />
         </div>,
         document.body
-      )}
-
-      {/* Lead gate — the P9 PDF unlocks after the form */}
-      {gateOpen && (
-        <LeadGate
-          source="p9-generator"
-          notes={`P9 ${taxYear} · annual gross KES ${totals.gross.toFixed(0)}`}
-          onSuccess={onUnlocked}
-          onClose={() => setGateOpen(false)}
-        />
       )}
 
       <div className="paye-calc-body min-h-screen pt-8 pb-8 px-4">
@@ -291,10 +238,7 @@ export default function P9GeneratorPage() {
               ))}
               <div>
                 <label className="block text-sm text-stone-400 mb-1.5">Tax Year</label>
-                <select value={taxYear} onChange={e => setTaxYear(e.target.value)}
-                  className="w-full bg-stone-800/50 border border-stone-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-amber-500">
-                  {['2024','2025','2026'].map(y => <option key={y}>{y}</option>)}
-                </select>
+                <p className="text-sm text-white">2026 income year only</p>
               </div>
             </div>
           )}
@@ -404,7 +348,7 @@ export default function P9GeneratorPage() {
         <div className="no-print flex flex-wrap gap-3 mb-10">
           <button onClick={handlePrint}
             className="flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-red-500 to-amber-500 text-white font-semibold rounded-xl text-sm transition-all hover:opacity-90">
-            {unlocked ? <Printer className="w-4 h-4" /> : <Lock className="w-4 h-4" />} {unlocked ? 'Print / Save as PDF' : 'Download P9 (PDF) — free'}
+            <Printer className="w-4 h-4" /> Print / Save as PDF (free)
           </button>
           <div className="flex items-start gap-2 text-xs text-stone-500 items-center">
             <Info className="w-3.5 h-3.5 shrink-0" />
@@ -422,7 +366,7 @@ export default function P9GeneratorPage() {
             A P9 Tax Deduction Card is an official annual certificate that every Kenyan employer must issue to each employee. It summarises the entire year&apos;s payroll data in one document: monthly gross pay, PAYE tax deducted each month, NSSF contributions, SHIF deductions, Housing Levy, and any tax reliefs applied. It is the employee&apos;s proof that their employer deducted and remitted the correct statutory amounts to KRA.
           </p>
           <p className="text-stone-400 leading-relaxed mb-4">
-            The P9 is not optional. Under the <strong className="text-white">Income Tax Act Cap 470</strong>, employers are legally required to issue P9 forms to all employees by <strong className="text-white">31 January</strong> each year covering the previous tax year. Failure to issue a P9 on time is a violation of Kenyan tax law and can be reported to KRA.
+            Ask your employer for the official P9 covering the right income year. The worksheet above is for checking numbers, not issuing a P9.
           </p>
         </section>
 
@@ -431,7 +375,7 @@ export default function P9GeneratorPage() {
           <h2 className="text-2xl font-bold text-white mb-5">When You Need a P9 Form</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
-              { icon: '🧾', title: 'Annual iTax Return Filing', desc: 'Every Kenyan with a KRA PIN must file an annual income tax return by 30 June. Your P9 provides the gross pay and PAYE figures you declare. Without it, filing accurately is nearly impossible.' },
+              { icon: '🧾', title: 'Annual iTax Return Filing', desc: 'KRA gives 30 April 2027 as the individual return deadline for calendar-year 2026 income. Your employer-issued P9 records actual pay and PAYE deducted.' },
               { icon: '🏠', title: 'Mortgage Applications', desc: 'Banks and building societies routinely request P9 forms from the last 1–3 years as proof of income and tax compliance. A missing P9 can delay or block a mortgage application.' },
               { icon: '🏦', title: 'Bank Loans & Credit', desc: 'Personal loan applications, especially for amounts above KES 500,000, often require P9 forms alongside bank statements. The P9 confirms your net income more reliably than payslips alone.' },
               { icon: '💼', title: 'Government Job Applications', desc: 'Public service and county government job applications frequently require P9 certificates as part of the compliance documentation. Some private sector employers also request them.' },
@@ -454,11 +398,11 @@ export default function P9GeneratorPage() {
           <h2 className="text-2xl font-bold text-white mb-5">How to Use This P9 Generator</h2>
           <div className="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
             {[
-              { step: '1', title: 'Enter employee and employer details', desc: 'Fill in the employee\'s full name and KRA PIN, and your company\'s name and PIN. These appear on the printed certificate and must match official KRA records exactly.' },
-              { step: '2', title: 'Select the tax year', desc: 'Choose the tax year you are generating the P9 for. For the annual return due June 2026, select "2025" (covering January–December 2025). For returns filed in early 2026 about 2025 income, select 2025.' },
+              { step: '1', title: 'Enter employee and employer details', desc: 'Fill in the employee\'s full name and KRA PIN, and your company\'s name and PIN. These are optional labels in the local worksheet. Do not enter details you do not need.' },
+              { step: '2', title: 'Select the tax year', desc: 'This worksheet only supports the 2026 income year. January uses NSSF Year 3 and February onwards uses Year 4. Use employer records for other periods.' },
               { step: '3', title: 'Quick-fill or enter monthly salaries', desc: 'Use the quick-fill bar to set the same gross salary for all 12 months at once — ideal for employees on a fixed monthly salary. For employees with variable pay, click each month\'s input and enter the specific amount. Toggle "pension/insurance reliefs" if the employee benefits from additional deductions.' },
               { step: '4', title: 'Review the auto-calculated figures', desc: 'PAYE, NSSF, SHIF, and Housing Levy are calculated automatically using 2026 KRA rates. Review the monthly figures and annual totals in the table below the input section. Check that the figures are reasonable by comparing to the employee\'s payslips.' },
-              { step: '5', title: 'Print or save as PDF', desc: 'Click "Print / Save as PDF" to open your browser\'s print dialogue. Select "Save as PDF" as the destination (available in Chrome, Edge, and Safari). The printable P9 form appears automatically — your input section and this guide are excluded from the print output.' },
+              { step: '5', title: 'Print or save as PDF', desc: 'Click "Print / Save as PDF" to open your browser\'s print dialogue. Select "Save as PDF" as the destination (available in Chrome, Edge, and Safari). The printable payroll estimate appears automatically — your input section and this guide are excluded from the print output.' },
             ].map(s => (
               <div key={s.step} className="flex items-start gap-4">
                 <span className="w-8 h-8 bg-gradient-to-br from-red-500 to-amber-500 text-white rounded-full text-sm font-bold flex items-center justify-center shrink-0">{s.step}</span>
@@ -479,7 +423,7 @@ export default function P9GeneratorPage() {
               <h3 className="font-bold text-white text-sm mb-3">Deduction Rates</h3>
               <div className="space-y-2 text-sm">
                 {[
-                  { label: 'NSSF', rate: '6% of pensionable pay (capped at KES 108,000)', color: 'text-blue-400' },
+                  { label: 'NSSF', rate: '6% of pensionable pay (KES 72,000 cap in January; KES 108,000 from February)', color: 'text-blue-400' },
                   { label: 'SHIF', rate: '2.75% of gross salary (min KES 300/month)', color: 'text-purple-400' },
                   { label: 'Housing Levy', rate: '1.5% of gross salary', color: 'text-amber-400' },
                   { label: 'Personal Relief', rate: 'KES 2,400 per month (automatic)', color: 'text-emerald-400' },
@@ -516,11 +460,11 @@ export default function P9GeneratorPage() {
           <h2 className="text-2xl font-bold text-white mb-5">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'My employer has not given me a P9 — what can I do?', a: 'Employers are legally required to issue P9 forms by 31 January each year. Write to your HR department formally requesting the P9. If they refuse or ignore the request, report the employer to KRA at 0800 722 226 or via itax.kra.go.ke. You can also use this generator to create an estimated P9 based on your payslips and file your iTax return — noting that the figures are estimates pending the official P9.' },
-              { q: 'Can I use this P9 form for my iTax return?', a: 'Yes — you can use the figures generated here to file your annual iTax return. The calculations are based on standard 2026 KRA rates. However, if your employer applies non-standard reliefs, benefits in kind, or has a different salary structure, the figures may differ from your official payroll. Always cross-check against your payslips.' },
-              { q: 'Does the P9 cover pension and insurance reliefs?', a: 'Yes — toggle the "Add pension/insurance reliefs" option in the quick-fill bar to enter monthly pension contribution and insurance premium amounts. The generator will apply the correct tax relief calculations: pension contributions reduce taxable income (up to KES 30,000/month) and insurance premiums generate a 15% tax credit (up to KES 5,000/month).' },
+              { q: 'My employer has not given me a P9 — what can I do?', a: 'Ask your payroll or HR team for your official P9. If the actual payroll figures are missing, see KRA guidance or ask KRA for assistance; do not substitute estimates.' },
+              { q: 'Can I use this P9 form for my iTax return?', a: 'No. The worksheet is an estimate. Use actual payroll and deductions from your employer-issued P9 and verify pre-filled data against your records.' },
+              { q: 'Does the P9 cover pension and insurance reliefs?', a: 'Yes — toggle the "Add pension/insurance reliefs" option in the quick-fill bar to enter monthly pension contribution and insurance premium amounts. The generator will apply the correct tax relief calculations: eligible pension contributions are subject to the combined limit, including NSSF and insurance premiums generate a 15% tax credit (up to KES 5,000/month).' },
               { q: 'What if the employee had different salaries each month?', a: 'Enter each month individually in the monthly salary table. Click on any month\'s gross salary input and type the correct amount. The generator recalculates that month\'s deductions instantly. This is useful for employees who received increments, bonuses, or had unpaid leave during the year.' },
-              { q: 'Is this P9 accepted by banks and embassies?', a: 'This generator creates a standard P9 format following KRA requirements. For bank and mortgage applications, banks typically want the P9 to carry the employer\'s official stamp and authorised signature — which you add after printing. The generator creates the form content; the employer\'s stamp and signature make it official.' },
+              { q: 'Is this P9 accepted by banks and embassies?', a: 'Check what the institution requires and obtain any official document directly from your employer. This printable worksheet is not a certificate.' },
             ].map((faq, i) => (
               <details key={i} className="group bg-white/5 border border-white/10 rounded-xl overflow-hidden">
                 <summary className="flex items-start justify-between gap-4 p-5 cursor-pointer list-none hover:bg-white/5 transition-colors">
@@ -540,7 +484,7 @@ export default function P9GeneratorPage() {
           <h2 className="text-lg font-semibold text-stone-800 mb-4">Related tools and guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
-              { href: '/tax-calendar',   icon: '📅', label: 'KRA Tax Calendar',        desc: 'P9 due January 31 — see all 2026 deadlines' },
+              { href: '/tax-calendar',   icon: '📅', label: 'KRA Tax Calendar',        desc: 'See current filing deadlines' },
               { href: '/itax-2026',      icon: '💻', label: 'iTax 2026 Filing Guide',  desc: 'How to use your P9 to file your annual return' },
               { href: '/tax-relief',     icon: '💰', label: 'Tax Relief Guide',         desc: 'Check what reliefs should appear on your P9' },
               { href: '/employer-guide', icon: '🏢', label: 'Employer Compliance',      desc: 'P10 filing obligations and payroll deadlines' },
@@ -568,7 +512,7 @@ export default function P9GeneratorPage() {
             <Link href="/tax-calendar" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-amber-500/40 rounded-xl p-4 transition-all group">
               <span className="text-xl">📅</span>
               <span className="font-semibold text-white text-sm group-hover:text-amber-400 transition-colors">Tax Calendar</span>
-              <span className="text-stone-500 text-xs">P9 deadline: January 31</span>
+              <span className="text-stone-500 text-xs">Individual filing dates</span>
             </Link>
             <Link href="/itax-2026" className="flex flex-col gap-1 bg-white/5 border border-white/10 hover:border-emerald-500/40 rounded-xl p-4 transition-all group">
               <span className="text-xl">🖥️</span>
