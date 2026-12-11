@@ -26,3 +26,5 @@ Five original built-in generated editorial photos: budget envelopes; HR offer di
 Sources are linked alongside material claims. Headlines retain exact owner wording, SEO titles are shorter. Publication/review dates are 11 December 2026. Latest weekly Search Console check (5 December) had no connected-site evidence; no keyword volume or ranking claims made. Private Dot sending capability is not available; report in this run's response.
 
 Build and production verification results are recorded separately after completion. Missing gates must not be described as passed.
+
+Final verification: build PASS; blog audit PASS (178 rendered, five redirects, four drafts); payroll regression PASS; built and production daily gates PASS5. Deployed full bodies and exact image bytes match. All article heroes and exact cards inspected at 340, 390 and 1440 CSS pixels with decoded images and no document overflow. Existing promotion dismissed using its visible button for unobstructed card review. Evidence: 2026-12-11-verification.json.

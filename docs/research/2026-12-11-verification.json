@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-11",
+  "status": "COMPLETE",
+  "releaseCommit": "d219a66f99ed5e6191457e6769c3d6ca12c8a8f3",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/D4T2HwdXwWCCwK3A2FmKzJAevcLt",
+  "built": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-11",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What Salary Would You Need to Stop Living From Payday to Payday?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-stop-payday-to-payday-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-stop-payday-to-payday-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Negotiate Your Salary in Gross or Net Figures?",
+        "url": "https://www.payecalculator.co.ke/blog/negotiate-gross-or-net-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/negotiate-gross-or-net-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What a Company Car Could Be Worth When Negotiating Your Salary",
+        "url": "https://www.payecalculator.co.ke/blog/company-car-salary-negotiation-value-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/company-car-salary-negotiation-value-kenya-featured.jpg"
+      },
+      {
+        "title": "Can Your Employer Deduct Money From Your Salary for Being Late?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-deduction-lateness-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-deduction-lateness-kenya-featured.jpg"
+      },
+      {
+        "title": "Why Borrowing Against Next Month's Salary Can Become an Expensive Habit",
+        "url": "https://www.payecalculator.co.ke/blog/repeated-salary-advance-borrowing-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/repeated-salary-advance-borrowing-kenya-featured.jpg"
+      }
+    ]
+  },
+  "production": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-11",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What Salary Would You Need to Stop Living From Payday to Payday?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-stop-payday-to-payday-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-stop-payday-to-payday-kenya-featured.jpg"
+      },
+      {
+        "title": "Should You Negotiate Your Salary in Gross or Net Figures?",
+        "url": "https://www.payecalculator.co.ke/blog/negotiate-gross-or-net-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/negotiate-gross-or-net-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What a Company Car Could Be Worth When Negotiating Your Salary",
+        "url": "https://www.payecalculator.co.ke/blog/company-car-salary-negotiation-value-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/company-car-salary-negotiation-value-kenya-featured.jpg"
+      },
+      {
+        "title": "Can Your Employer Deduct Money From Your Salary for Being Late?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-deduction-lateness-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-deduction-lateness-kenya-featured.jpg"
+      },
+      {
+        "title": "Why Borrowing Against Next Month's Salary Can Become an Expensive Habit",
+        "url": "https://www.payecalculator.co.ke/blog/repeated-salary-advance-borrowing-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/repeated-salary-advance-borrowing-kenya-featured.jpg"
+      }
+    ]
+  },
+  "deployedBodyAndImages": [
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "fullBodyMatch": true,
+      "imageSHA256": "1d46479af94219f9c55791d54baf20ff8d459bccdf97fab11c8d0f9123915706"
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "fullBodyMatch": true,
+      "imageSHA256": "3fa73613e06d70eb42b4a66f8ab87dce01fd6fdcc1552c062fd26f41835a9931"
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "fullBodyMatch": true,
+      "imageSHA256": "56871d6e88f215ebb5a5aa76686c17ef9ec1311ebe3285318da3793b3c73f71a"
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "fullBodyMatch": true,
+      "imageSHA256": "a542bb6ec102c484303a89ab1b53d14a50938f5e858fda2a7d64dbed9dd9732e"
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "fullBodyMatch": true,
+      "imageSHA256": "96e993655e269dda61cd4c7b7111e880b0a287330a0202af8ae03d2a9c880d07"
+    }
+  ],
+  "localVisual": [
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    }
+  ],
+  "productionVisual": [
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1
+    },
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1
+    },
+    {
+      "slug": "salary-stop-payday-to-payday-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "negotiate-gross-or-net-salary-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "company-car-salary-negotiation-value-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "salary-deduction-lateness-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    },
+    {
+      "slug": "repeated-salary-advance-borrowing-kenya",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1
+    }
+  ]
+}
