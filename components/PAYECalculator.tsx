@@ -5,31 +5,9 @@ import Hero from './Hero';
 import EditorialHero from './EditorialHero';
 import EditorialGuides from './EditorialGuides';
 import SalaryStory from './SalaryStory';
+import { calculateKenyaPayroll2026, TAX_BANDS, PERSONAL_RELIEF, DISABILITY_RELIEF, NSSF_UPPER_LIMIT, SHIF_RATE, SHIF_MIN, HOUSING_LEVY_RATE, MAX_MORTGAGE_DEDUCTION, MAX_INSURANCE_RELIEF } from '@/lib/payroll2026';
 import { PieChart, Pie, Cell, ResponsiveContainer, Bar, XAxis, YAxis, Tooltip, Legend, Line, ComposedChart } from 'recharts';
 import { Calculator, TrendingUp, Wallet, Heart, Shield, ChevronDown, ChevronUp, Info, Minus, PiggyBank, Home, Briefcase, GraduationCap, Gift, Building, BarChart3, RefreshCw, Download } from 'lucide-react';
-
-// 2026 Kenya Tax Constants
-const TAX_BANDS = [
-  { min: 0, max: 24000, rate: 0.10, label: '10%', color: '#FFD9D3' },
-  { min: 24000, max: 32333, rate: 0.25, label: '25%', color: '#F5B9B2' },
-  { min: 32333, max: 500000, rate: 0.30, label: '30%', color: '#F04C40' },
-  { min: 500000, max: 800000, rate: 0.325, label: '32.5%', color: '#C73B2F' },
-  { min: 800000, max: Infinity, rate: 0.35, label: '35%', color: '#8A2820' }
-];
-
-const PERSONAL_RELIEF = 2400;
-const DISABILITY_RELIEF = 150000;
-const NSSF_RATE = 0.06;
-// Upper Earnings Limit raised to KES 108,000 from 1 Feb 2026 (NSSF Phase 4).
-// Max employee NSSF = 6% x 108,000 = KES 6,480/month (Tier I 540 + Tier II 5,940).
-const NSSF_UPPER_LIMIT = 108000;
-const SHIF_RATE = 0.0275;
-const SHIF_MIN = 300;
-const HOUSING_LEVY_RATE = 0.015;
-const MAX_PENSION_DEDUCTION = 30000;
-const MAX_MORTGAGE_DEDUCTION = 30000; // raised to KES 30,000/mo (360,000/yr) by Tax Laws (Amendment) Act 2024
-const MAX_INSURANCE_RELIEF = 5000;
-
 
 // Helper functions
 const formatCurrency = (amount) => {
@@ -45,40 +23,6 @@ const formatCompact = (amount) => {
   if (amount >= 1000000) return `${(amount / 1000000).toFixed(1)}M`;
   if (amount >= 1000) return `${(amount / 1000).toFixed(0)}K`;
   return amount.toString();
-};
-
-const calculateNSSF = (grossSalary) => {
-  const pensionableEarnings = Math.min(grossSalary, NSSF_UPPER_LIMIT);
-  return pensionableEarnings * NSSF_RATE;
-};
-
-const calculateSHIF = (grossSalary) => {
-  if (grossSalary <= 0) return 0;
-  const shif = grossSalary * SHIF_RATE;
-  return Math.max(shif, SHIF_MIN);
-};
-
-const calculateHousingLevy = (grossSalary) => {
-  return grossSalary * HOUSING_LEVY_RATE;
-};
-
-const calculatePAYE = (taxableIncome, hasDisability = false) => {
-  let tax = 0;
-  let remainingIncome = Math.max(0, taxableIncome - (hasDisability ? DISABILITY_RELIEF : 0));
-
-  for (const band of TAX_BANDS) {
-    if (remainingIncome <= 0) break;
-    const taxableInBand = Math.min(remainingIncome, band.max - band.min);
-    tax += taxableInBand * band.rate;
-    remainingIncome -= taxableInBand;
-  }
-
-  // Apply personal relief
-  let relief = PERSONAL_RELIEF;
-  // Disability exemption reduces income before bands, not the tax bill.
-  tax = Math.max(0, tax - relief);
-
-  return tax;
 };
 
 const getTaxBandBreakdown = (taxableIncome) => {
@@ -145,20 +89,10 @@ const fullCalculation = (grossSalary, options: any = {}) => {
   // Adjusted gross for tax purposes
   const adjustedGross = grossSalary + totalBenefits;
 
-  const nssf = calculateNSSF(grossSalary);
-  const shif = calculateSHIF(grossSalary);
-  const housingLevy = calculateHousingLevy(grossSalary);
-
-  // Calculate allowable deductions
-  const pensionLimit = Math.min(grossSalary * 0.30, MAX_PENSION_DEDUCTION);
-  const maxPension = Math.min(Math.max(0, pensionContribution), Math.max(0, pensionLimit - nssf));
-  const maxMortgage = Math.min(mortgageInterest, MAX_MORTGAGE_DEDUCTION);
-  const insuranceRelief = Math.min(insurancePremium * 0.15, MAX_INSURANCE_RELIEF);
-
-  // Taxable income
-  const taxableIncome = adjustedGross - nssf - shif - housingLevy - maxPension - maxMortgage;
-  const paye = calculatePAYE(Math.max(0, taxableIncome), hasDisability);
-  const finalPAYE = Math.max(0, paye - insuranceRelief);
+  const { nssf, shif, housing: housingLevy, taxable: taxableIncome, paye: finalPAYE,
+    allowablePension: maxPension, allowableMortgage: maxMortgage, insuranceRelief } =
+    calculateKenyaPayroll2026(grossSalary, { pensionContribution, mortgageInterest,
+      insurancePremium, hasDisability, taxableBenefits: totalBenefits });
 
   // Statutory deductions
   const statutoryDeductions = finalPAYE + nssf + shif + housingLevy;
