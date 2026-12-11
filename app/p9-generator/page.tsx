@@ -352,7 +352,7 @@ export default function P9GeneratorPage() {
           </button>
           <div className="flex items-start gap-2 text-xs text-stone-500 items-center">
             <Info className="w-3.5 h-3.5 shrink-0" />
-            Use your browser&apos;s Print → Save as PDF to download
+            Use your browser&apos;s Print → Save as PDF to download. For help, <a className="underline" href="mailto:hello@payecalculator.co.ke">email us</a> without salary figures or tax PINs.
           </div>
         </div>
 
