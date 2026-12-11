@@ -203,6 +203,7 @@ export default function PayslipGenerator() {
             Print / save payslip PDF (free)
           </button>
           <p className="text-center text-xs text-emerald-700">Save as PDF from the print dialog. No sign-up or contact details required to download.</p>
+          <p className="text-center text-xs">Need help? <a className="underline" href="mailto:hello@payecalculator.co.ke">Email us</a>. Please leave salary figures and tax PINs out of your email.</p>
         </div>
       </div>
 
