@@ -20,11 +20,11 @@ const FAQ = [
   },
   {
     q: 'Is the payslip generator free?',
-    a: 'Yes. Building and previewing the payslip is free. To download the PDF you enter your name, email and phone once, then it unlocks instantly and stays unlocked for the rest of your visit.',
+    a: 'Yes. Preview it and use Print / Save as PDF without registering or giving contact details. Employer or employee names are optional labels on the local PDF.',
   },
   {
     q: 'Is this an official payslip?',
-    a: 'It is an accurate estimate based on 2026 KRA tax bands, NSSF (max KES 6,480), SHIF (2.75%) and the Housing Levy (1.5%). For an official payroll payslip your employer must issue it from their payroll system, but the figures here will match a standard salary closely.',
+    a: 'It is an accurate estimate based on 2026 KRA tax bands, month-specific NSSF, SHIF (2.75%) and the Housing Levy (1.5%). For an official payroll payslip your employer must issue it from their payroll system, but the figures here will match a standard salary closely.',
   },
   {
     q: 'What deductions are shown on the payslip?',
@@ -78,7 +78,7 @@ export default function PayslipGeneratorPage() {
             <p className="text-[14px] text-[#444] leading-relaxed mb-3">
               A payslip shows what an employee earned and what was deducted in a pay period. This tool builds one for any
               Kenyan salary: enter the basic pay and allowances, and it applies the 2026 statutory deductions, PAYE income
-              tax on the KRA bands, NSSF at 6% (capped at KES 108,000), SHIF at 2.75% and the Housing Levy at 1.5%, then
+              tax on the KRA bands, NSSF at 6% (the pensionable pay cap is KES 72,000 in January and KES 108,000 from February), SHIF at 2.75% and the Housing Levy at 1.5%, then
               shows the net take-home.
             </p>
             <p className="text-[14px] text-[#444] leading-relaxed">
