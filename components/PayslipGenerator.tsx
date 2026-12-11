@@ -2,49 +2,18 @@
 
 import React, { useState, useMemo, useEffect } from 'react'
 import { createPortal } from 'react-dom'
-import { Download, Lock, CheckCircle2 } from 'lucide-react'
-import LeadGate from './LeadGate'
-
-// 2026 Kenya statutory constants
-const TAX_BANDS = [
-  { min: 0, max: 24000, rate: 0.1 },
-  { min: 24000, max: 32333, rate: 0.25 },
-  { min: 32333, max: 500000, rate: 0.3 },
-  { min: 500000, max: 800000, rate: 0.325 },
-  { min: 800000, max: Infinity, rate: 0.35 },
-]
-const PERSONAL_RELIEF = 2400
-const NSSF_RATE = 0.06
-const NSSF_CAP = 108000
-const SHIF_RATE = 0.0275
-const SHIF_MIN = 300
-const HOUSING = 0.015
+import { Download } from 'lucide-react'
+import { calculateKenyaPayroll2026 } from '@/lib/payroll2026'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
 const fmt = (n: number) =>
   new Intl.NumberFormat('en-KE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(Math.max(0, n))
 
-function calcPayslip(basic: number, allowances: number, helb: number, sacco: number) {
-  const gross = basic + allowances
-  const nssf = Math.min(gross, NSSF_CAP) * NSSF_RATE
-  const shif = Math.max(gross * SHIF_RATE, SHIF_MIN)
-  const housing = gross * HOUSING
-  const taxable = Math.max(0, gross - nssf)
-
-  let paye = 0
-  let rem = taxable
-  for (const b of TAX_BANDS) {
-    if (rem <= 0) break
-    const amt = Math.min(rem, b.max - b.min)
-    paye += amt * b.rate
-    rem -= amt
-  }
-  paye = Math.max(0, paye - PERSONAL_RELIEF)
-
-  const totalDeductions = paye + nssf + shif + housing + helb + sacco
-  const net = gross - totalDeductions
-  return { gross, nssf, shif, housing, paye, taxable, helb, sacco, totalDeductions, net }
+function calcPayslip(basic: number, allowances: number, helb: number, sacco: number, periodMonth: number) {
+  const c = calculateKenyaPayroll2026(basic + allowances, { periodMonth })
+  const totalDeductions = c.paye + c.nssf + c.shif + c.housing + helb + sacco
+  return { ...c, helb, sacco, totalDeductions, net: c.gross - totalDeductions }
 }
 
 type Calc = ReturnType<typeof calcPayslip>
@@ -132,7 +101,7 @@ function PayslipSheet({
 
       {/* Footer */}
       <p style={{ fontSize: '10.5px', color: '#999', marginTop: '18px', lineHeight: 1.5 }}>
-        Generated on payecalculator.co.ke using 2026 KRA tax bands, NSSF (max KES 6,480), SHIF (2.75%) and the Housing Levy (1.5%). This is an estimate, not an official payslip; figures depend on your exact payroll setup.
+        Generated on payecalculator.co.ke using 2026 KRA bands and NSSF rates for the selected month, plus SHIF and Housing Levy. This is an estimate, not an official payslip; figures depend on your exact payroll setup.
       </p>
       <div style={{ height: '2px', background: '#FFD9D3', borderRadius: '2px', marginTop: '10px', ...printColor }} />
     </div>
@@ -146,36 +115,24 @@ export default function PayslipGenerator() {
   const [employer, setEmployer] = useState('')
   const [employee, setEmployee] = useState('')
   const [kraPin, setKraPin] = useState('')
-  const [month, setMonth] = useState(0)
-  const [year, setYear] = useState('2026')
+  const [month, setMonth] = useState(11)
+  const year = '2026'
   const [basic, setBasic] = useState(100000)
   const [allowances, setAllowances] = useState(0)
   const [helb, setHelb] = useState(0)
   const [sacco, setSacco] = useState(0)
 
-  const [unlocked, setUnlocked] = useState(false)
-  const [gateOpen, setGateOpen] = useState(false)
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
     setMounted(true)
   }, [])
 
-  const c = useMemo(() => calcPayslip(basic, allowances, helb, sacco), [basic, allowances, helb, sacco])
+  const c = useMemo(() => calcPayslip(basic, allowances, helb, sacco, month + 1), [basic, allowances, helb, sacco, month])
   const period = `${MONTHS[month]} ${year}`
 
   function onDownload() {
-    if (unlocked) {
-      window.print()
-      return
-    }
-    setGateOpen(true)
-  }
-
-  function onUnlocked() {
-    setUnlocked(true)
-    setGateOpen(false)
-    setTimeout(() => window.print(), 350)
+    window.print()
   }
 
   return (
@@ -208,9 +165,7 @@ export default function PayslipGenerator() {
               </div>
               <div>
                 <label className={label}>Year</label>
-                <select className={input} value={year} onChange={(e) => setYear(e.target.value)}>
-                  {['2024', '2025', '2026'].map((y) => <option key={y}>{y}</option>)}
-                </select>
+                <p className={input}>2026</p>
               </div>
             </div>
           </div>
@@ -244,26 +199,12 @@ export default function PayslipGenerator() {
             onClick={onDownload}
             className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-brand text-white text-sm font-semibold hover:opacity-90 transition-all"
           >
-            {unlocked ? <Download className="w-4 h-4" /> : <Lock className="w-4 h-4" />}
-            {unlocked ? 'Download payslip (PDF)' : 'Download payslip (PDF) — free'}
+            <Download className="w-4 h-4" />
+            Print / save payslip PDF (free)
           </button>
-          {unlocked && (
-            <p className="text-center text-[12px] text-emerald-600 inline-flex items-center justify-center gap-1.5 w-full">
-              <CheckCircle2 className="w-3.5 h-3.5" /> Unlocked. Use “Save as PDF” in the print dialog.
-            </p>
-          )}
+          <p className="text-center text-xs text-emerald-700">Save as PDF from the print dialog. No sign-up or contact details required to download.</p>
         </div>
       </div>
-
-      {/* ── Lead gate ── */}
-      {gateOpen && (
-        <LeadGate
-          source="payslip-generator"
-          notes={`Gross KES ${c.gross.toFixed(0)} · ${period}`}
-          onSuccess={onUnlocked}
-          onClose={() => setGateOpen(false)}
-        />
-      )}
 
       {/* ── Portaled print copy (single page) ── */}
       {mounted && createPortal(
