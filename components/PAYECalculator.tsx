@@ -386,7 +386,16 @@ export default function PAYECalculatorV2({ defaultTab = 'calculator', single = f
                   <a href="#payroll-details">See your deductions <span aria-hidden="true">↓</span></a>
                 </div>
               </section>
-              {!single && <EditorialGuides />}
+              {!single && (
+                <>
+                  <nav className="paye-quick-links" aria-label="Related calculator tools">
+                    <a href="/payslip-generator">Make a payslip</a>
+                    <a href="/net-gross-calculator">Calculate gross pay from take-home pay</a>
+                    <a href="/blog/how-to-calculate-your-paye-tax-in-kenya#paye-rates">Check the 2026 PAYE bands</a>
+                  </nav>
+                  <EditorialGuides />
+                </>
+              )}
               <div id="payroll-details" className="payroll-detail-heading"><span className="editorial-kicker">The numbers behind your salary</span><h2>Your pay. Broken down.</h2></div>
 
               {/* Payslip — the polished, gated PDF lives on its own page */}

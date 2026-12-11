@@ -4,13 +4,13 @@ export default function EditorialHero() {
   return (
     <header className="editorial-hero">
       <div className="editorial-hero-copy">
-        <p className="editorial-kicker">Kenya PAYE calculator · 2026</p>
-        <h1>Big salary.<br /><span>Real take-home.</span></h1>
-        <p className="editorial-deck">Know what lands in your account.</p>
-        <a className="editorial-jump" href="#salary-calculator">Work out your pay <span aria-hidden="true">↘</span></a>
+        <p className="editorial-kicker">2026 KRA tax bands</p>
+        <h1>Kenya PAYE &amp; Net Salary Calculator</h1>
+        <p className="editorial-deck">Enter your gross monthly pay to see what you take home after PAYE, NSSF, SHIF and Housing Levy.</p>
+        <a className="editorial-jump" href="#salary-calculator">Go to salary calculator <span aria-hidden="true">↘</span></a>
       </div>
       <div className="editorial-art">
-        <Image src="/brand/paye-nairobi-collage.webp" alt="" width={1024} height={1024} sizes="(max-width: 640px) 100vw, 55vw" priority />
+        <Image src="/brand/paye-nairobi-collage.webp" alt="" width={1024} height={1024} sizes="(max-width: 767px) 1px, 50vw" />
       </div>
     </header>
   )
