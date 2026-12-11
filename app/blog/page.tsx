@@ -104,6 +104,12 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
+    'salary-stop-payday-to-payday-kenya',
+    'negotiate-gross-or-net-salary-kenya',
+    'company-car-salary-negotiation-value-kenya',
+    'salary-deduction-lateness-kenya',
+    'repeated-salary-advance-borrowing-kenya',
+
     'first-salary-disappointment-kenya',
     'changing-jobs-required-pay-increase-kenya',
     'damaged-equipment-salary-deduction-kenya',

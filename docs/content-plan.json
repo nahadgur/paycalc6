@@ -1283,6 +1283,47 @@
       "releaseCommit": "8127dee849153bdbf986e45a3502cdfeda279f55",
       "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/F3RhS9EtAw4cKf84jKwQ6AgJdfA9",
       "verificationEvidence": "docs/research/2026-12-10-verification.json"
+    },
+    {
+      "date": "2026-12-11",
+      "articles": [
+        {
+          "ownerTitleNumber": 8,
+          "title": "What Salary Would You Need to Stop Living From Payday to Payday?",
+          "slug": "salary-stop-payday-to-payday-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 26,
+          "title": "Should You Negotiate Your Salary in Gross or Net Figures?",
+          "slug": "negotiate-gross-or-net-salary-kenya",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 21,
+          "title": "What a Company Car Could Be Worth When Negotiating Your Salary",
+          "slug": "company-car-salary-negotiation-value-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 58,
+          "title": "Can Your Employer Deduct Money From Your Salary for Being Late?",
+          "slug": "salary-deduction-lateness-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 84,
+          "title": "Why Borrowing Against Next Month's Salary Can Become an Expensive Habit",
+          "slug": "repeated-salary-advance-borrowing-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; production verification pending"
     }
   ],
   "nextBatch": [
