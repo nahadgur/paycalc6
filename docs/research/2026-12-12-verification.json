@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-12",
+  "status": "pre-deployment checks passed; production pending",
+  "build": "PASS",
+  "blogAudit": "PASS: 183 rendered articles, 5 redirects, 4 excluded drafts, metadata dates, internal links and salary examples",
+  "payroll": "PASS: actual UI/shared module and salary-page regressions",
+  "builtDaily": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-12",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What to Ask HR Before Agreeing to Your Employment Package",
+        "url": "https://www.payecalculator.co.ke/blog/questions-hr-employment-package-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/questions-hr-employment-package-kenya-featured.jpg"
+      },
+      {
+        "title": "Why Your Employment Contract and Payslip Might Show Different Salaries",
+        "url": "https://www.payecalculator.co.ke/blog/contract-payslip-different-salaries-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/contract-payslip-different-salaries-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens to Your Take-Home Pay When You Guarantee Someone's SACCO Loan?",
+        "url": "https://www.payecalculator.co.ke/blog/guaranteeing-sacco-loan-take-home-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/guaranteeing-sacco-loan-take-home-pay-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much Does a Salary Advance Really Cost a Kenyan Employee?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-advance-cost-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-advance-cost-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford a Mortgage While Repaying a HELB Loan?",
+        "url": "https://www.payecalculator.co.ke/blog/mortgage-while-repaying-helb-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/mortgage-relief",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/mortgage-while-repaying-helb-kenya-featured.jpg"
+      }
+    ]
+  },
+  "responsiveMethod": "Playwright Chromium, real 340/390/1440 CSS-pixel viewports; loaded hero and exact blog card visually reviewed; authorised-site-only response routing",
+  "localViewports": [
+    {
+      "slug": "questions-hr-employment-package-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "contract-payslip-different-salaries-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "guaranteeing-sacco-loan-take-home-pay-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "salary-advance-cost-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "mortgage-while-repaying-helb-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "questions-hr-employment-package-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "contract-payslip-different-salaries-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "guaranteeing-sacco-loan-take-home-pay-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "salary-advance-cost-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "mortgage-while-repaying-helb-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "questions-hr-employment-package-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "contract-payslip-different-salaries-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "guaranteeing-sacco-loan-take-home-pay-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "salary-advance-cost-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "mortgage-while-repaying-helb-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    }
+  ],
+  "images": [
+    {
+      "path": "public/blog-images/questions-hr-employment-package-kenya-featured.jpg",
+      "bytes": 120679,
+      "sha256": "be527d289911507946b5fc7bb4ea8b4ae2bce542c7d9b0f908dfe40a9a3ff1b9",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalGenerated": true
+    },
+    {
+      "path": "public/blog-images/contract-payslip-different-salaries-kenya-featured.jpg",
+      "bytes": 127392,
+      "sha256": "10a4eb99932c5f7a101168861e5e110e9c94eed8ca95c27130ae58cfa0d1e5ec",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalGenerated": true
+    },
+    {
+      "path": "public/blog-images/guaranteeing-sacco-loan-take-home-pay-kenya-featured.jpg",
+      "bytes": 112859,
+      "sha256": "1d9169a9425cbca3f05e7677428ebe32d92f0d52f46a27f041ecbd1322942f16",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalGenerated": true
+    },
+    {
+      "path": "public/blog-images/salary-advance-cost-kenya-featured.jpg",
+      "bytes": 149622,
+      "sha256": "4c7b1c185a9e89bd2c939f0d7974872b7cc53c5f619ce36ae966d24645870742",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalGenerated": true
+    },
+    {
+      "path": "public/blog-images/mortgage-while-repaying-helb-kenya-featured.jpg",
+      "bytes": 143303,
+      "sha256": "90b6c60141fc56e9446e1e6762c7df3a5e4bf113edb916078c049dfd7634e8bb",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalGenerated": true
+    }
+  ],
+  "publicCalculatorBenchmarks": {
+    "method": "Actual public calculator pages rendered in Chromium with authorised-site HTTPS curl routing; UI gross input set to 100000. No generator outputs or copied calculator implementation used as evidence.",
+    "residentMonthlyRegularGross": 100000,
+    "period": "December 2026; NSSF limits from February 2026",
+    "assumptions": "Resident employee, pensionable earnings equal gross, standard personal relief, no extra benefits, pension, insurance or personal deductions",
+    "payeDisplayedRounded": 19308,
+    "netDisplayedRounded": 70442,
+    "taxablePayDisplayed": 89750,
+    "nssf": 6000,
+    "shif": 2750,
+    "housingLevy": 1500,
+    "salaryComparison100000Row": "PAYE 19,308; net 70,442",
+    "mortgageTable30000Interest": "30,000 allowed; 9,000 illustrative saving at 30%",
+    "mortgageTable40000Interest": "30,000 allowed; 9,000 illustrative saving at 30%",
+    "scope": "Article cash-flow examples are separately labelled hypothetical and are not salary-conversion claims."
+  }
+}

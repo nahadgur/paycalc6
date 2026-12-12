@@ -114,6 +114,11 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'questions-hr-employment-package-kenya',
+      'contract-payslip-different-salaries-kenya',
+      'guaranteeing-sacco-loan-take-home-pay-kenya',
+      'salary-advance-cost-kenya',
+      'mortgage-while-repaying-helb-kenya',
       'salary-stop-payday-to-payday-kenya',
       'negotiate-gross-or-net-salary-kenya',
       'company-car-salary-negotiation-value-kenya',
@@ -293,6 +298,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'questions-hr-employment-package-kenya': { href: '/salary-comparison', label: 'Open calculator' },
+  'contract-payslip-different-salaries-kenya': { href: '/', label: 'Open calculator' },
+  'guaranteeing-sacco-loan-take-home-pay-kenya': { href: '/', label: 'Open calculator' },
+  'salary-advance-cost-kenya': { href: '/', label: 'Open calculator' },
+  'mortgage-while-repaying-helb-kenya': { href: '/mortgage-relief', label: 'Open calculator' },
   'salary-stop-payday-to-payday-kenya': { href: '/net-gross-calculator', label: 'Check your salary' },
   'negotiate-gross-or-net-salary-kenya': { href: '/net-gross-calculator', label: 'Check your salary' },
   'company-car-salary-negotiation-value-kenya': { href: '/salary-comparison', label: 'Check your salary' },

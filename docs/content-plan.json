@@ -1329,6 +1329,47 @@
       "verificationEvidence": "docs/research/2026-12-11-verification.json",
       "liveCount": 5,
       "fullyVerifiedCount": 5
+    },
+    {
+      "date": "2026-12-12",
+      "articles": [
+        {
+          "ownerTitleNumber": 25,
+          "title": "What to Ask HR Before Agreeing to Your Employment Package",
+          "slug": "questions-hr-employment-package-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 49,
+          "title": "Why Your Employment Contract and Payslip Might Show Different Salaries",
+          "slug": "contract-payslip-different-salaries-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 83,
+          "title": "What Happens to Your Take-Home Pay When You Guarantee Someone's SACCO Loan?",
+          "slug": "guaranteeing-sacco-loan-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 85,
+          "title": "How Much Does a Salary Advance Really Cost a Kenyan Employee?",
+          "slug": "salary-advance-cost-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 86,
+          "title": "Can You Afford a Mortgage While Repaying a HELB Loan?",
+          "slug": "mortgage-while-repaying-helb-kenya",
+          "hub": "/mortgage-relief",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "Prepared; production verification pending"
     }
   ],
   "nextBatch": [
