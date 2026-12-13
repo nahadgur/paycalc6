@@ -104,6 +104,12 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
+    'lower-paying-job-nakuru-budget',
+    'county-government-payslip-checks',
+    'salary-five-million-home-kenya',
+    'borrow-one-million-salary-kenya',
+    'commission-doubles-take-home-pay-kenya',
+
     'questions-hr-employment-package-kenya',
     'contract-payslip-different-salaries-kenya',
     'guaranteeing-sacco-loan-take-home-pay-kenya',

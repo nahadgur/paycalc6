@@ -1375,6 +1375,47 @@
       "verificationEvidence": "docs/research/2026-12-12-verification.json",
       "liveCount": 5,
       "fullyVerifiedCount": 5
+    },
+    {
+      "date": "2026-12-13",
+      "articles": [
+        {
+          "ownerTitleNumber": 27,
+          "title": "Can You Afford to Leave Nairobi for a Lower-Paying Job in Nakuru?",
+          "slug": "lower-paying-job-nakuru-budget",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 45,
+          "title": "What a County Government Employee Should Check on Their Payslip",
+          "slug": "county-government-payslip-checks",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 72,
+          "title": "What Salary Would You Need to Buy a KSh 5 Million Home in Kenya?",
+          "slug": "salary-five-million-home-kenya",
+          "hub": "/mortgage-relief",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 80,
+          "title": "Can You Afford to Borrow KSh 1 Million on Your Current Salary?",
+          "slug": "borrow-one-million-salary-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 41,
+          "title": "What Happens to a Salesperson's Take-Home Pay When Their Commission Doubles?",
+          "slug": "commission-doubles-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "PREPARED: awaiting build, responsive and production gates"
     }
   ],
   "nextBatch": [

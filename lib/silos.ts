@@ -114,6 +114,12 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'lower-paying-job-nakuru-budget',
+      'county-government-payslip-checks',
+      'salary-five-million-home-kenya',
+      'borrow-one-million-salary-kenya',
+      'commission-doubles-take-home-pay-kenya',
+
       'questions-hr-employment-package-kenya',
       'contract-payslip-different-salaries-kenya',
       'guaranteeing-sacco-loan-take-home-pay-kenya',
@@ -298,6 +304,12 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'lower-paying-job-nakuru-budget': { href: '/salary-comparison', label: 'Open calculator' },
+  'county-government-payslip-checks': { href: '/', label: 'Open calculator' },
+  'salary-five-million-home-kenya': { href: '/mortgage-relief', label: 'Open calculator' },
+  'borrow-one-million-salary-kenya': { href: '/', label: 'Open calculator' },
+  'commission-doubles-take-home-pay-kenya': { href: '/', label: 'Open calculator' },
+
   'questions-hr-employment-package-kenya': { href: '/salary-comparison', label: 'Open calculator' },
   'contract-payslip-different-salaries-kenya': { href: '/', label: 'Open calculator' },
   'guaranteeing-sacco-loan-take-home-pay-kenya': { href: '/', label: 'Open calculator' },
