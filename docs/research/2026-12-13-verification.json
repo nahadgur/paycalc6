@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-13",
+  "status": "COMPLETE: five fully verified live articles",
+  "build": "PASS",
+  "blogAudit": "PASS: 188 rendered articles, 5 redirects, 4 excluded drafts, metadata dates, internal links and salary examples.",
+  "payroll": "PASS: actual UI/shared module and salary-page regressions",
+  "builtDaily": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-13",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Can You Afford to Leave Nairobi for a Lower-Paying Job in Nakuru?",
+        "url": "https://www.payecalculator.co.ke/blog/lower-paying-job-nakuru-budget",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/lower-paying-job-nakuru-budget-featured.jpg"
+      },
+      {
+        "title": "What a County Government Employee Should Check on Their Payslip",
+        "url": "https://www.payecalculator.co.ke/blog/county-government-payslip-checks",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/county-government-payslip-checks-featured.jpg"
+      },
+      {
+        "title": "What Salary Would You Need to Buy a KSh 5 Million Home in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-five-million-home-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/mortgage-relief",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-five-million-home-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford to Borrow KSh 1 Million on Your Current Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/borrow-one-million-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/borrow-one-million-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens to a Salesperson's Take-Home Pay When Their Commission Doubles?",
+        "url": "https://www.payecalculator.co.ke/blog/commission-doubles-take-home-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/commission-doubles-take-home-pay-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localViewports": [
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    }
+  ],
+  "images": [
+    {
+      "path": "public/blog-images/lower-paying-job-nakuru-budget-featured.jpg",
+      "sha256": "0e6e157811c2b51d2b4758beff7a4ef22968768bf986e5b87879eae2d86d7f02",
+      "bytes": 152640,
+      "dimensions": [
+        1200,
+        630
+      ],
+      "generatorSource": "exec-bacfd005-0076-4f70-8bce-fed68c933eec.png"
+    },
+    {
+      "path": "public/blog-images/county-government-payslip-checks-featured.jpg",
+      "sha256": "d7294783a7a2ca6250e7b8c904fe60bb06f1a4828e07f29f326db71c4ed1a577",
+      "bytes": 118199,
+      "dimensions": [
+        1200,
+        630
+      ],
+      "generatorSource": "exec-94981e1b-5d53-41c9-9987-13200e0aeac6.png"
+    },
+    {
+      "path": "public/blog-images/salary-five-million-home-kenya-featured.jpg",
+      "sha256": "0d563f9d0b17a26374d7ccea5d7c92a2c304a54c89c26eedda70bfe91ea2fc9c",
+      "bytes": 155727,
+      "dimensions": [
+        1200,
+        630
+      ],
+      "generatorSource": "exec-11f54d8c-54f6-4126-a1b6-910b2de904ff.png"
+    },
+    {
+      "path": "public/blog-images/borrow-one-million-salary-kenya-featured.jpg",
+      "sha256": "bbf6fc93d3fff7717016faa596e04d8b9f9860c36afc872be8029bab96abbf63",
+      "bytes": 120091,
+      "dimensions": [
+        1200,
+        630
+      ],
+      "generatorSource": "exec-7c6abebf-8b18-4ffc-ab50-12e007aa1b4c.png"
+    },
+    {
+      "path": "public/blog-images/commission-doubles-take-home-pay-kenya-featured.jpg",
+      "sha256": "964ec663782f36982f092da3bea4b9594a027194e27e619514a5a3a345a1a1ed",
+      "bytes": 112108,
+      "dimensions": [
+        1200,
+        630
+      ],
+      "generatorSource": "exec-050f7d97-bef4-4514-a32a-4cced69380bd.png"
+    }
+  ],
+  "externalSourceHTTP": [
+    {
+      "url": "https://ecitizen.kra.go.ke/calculators/nhif-shif-calculators",
+      "httpStatus": "200",
+      "exitCode": 0
+    },
+    {
+      "url": "https://src.go.ke/resource-centre/gazette-notices/",
+      "httpStatus": "200",
+      "exitCode": 0
+    },
+    {
+      "url": "https://www.costofcredit.co.ke/site/faq",
+      "httpStatus": "200",
+      "exitCode": 0
+    },
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "httpStatus": "200",
+      "exitCode": 0
+    },
+    {
+      "url": "https://www.nssf.or.ke/notice-to-employers-year-4-2026-nssf-contribution-rates",
+      "httpStatus": "200",
+      "exitCode": 0
+    }
+  ],
+  "publicCalculatorBenchmarks": {
+    "method": "Actual public pages rendered in Chromium; homepage gross input 80000 and100000; no generator outputs used",
+    "period": "December2026, NSSF Year4 fromFebruary2026",
+    "assumptions": "Resident, standard2400personal relief, regular monthlycommission pensionable/included in gross contribution bases, no additional reliefs/benefits/personal deductions",
+    "gross80000": {
+      "nssf": 4800,
+      "shif": 2200,
+      "housingLevy": 1200,
+      "taxable": 71800,
+      "payeRounded": 13923,
+      "netRounded": 57877
+    },
+    "gross100000": {
+      "nssf": 6000,
+      "shif": 2750,
+      "housingLevy": 1500,
+      "taxable": 89750,
+      "payeRounded": 19308,
+      "netRounded": 70442
+    },
+    "salaryComparison100000Row": "PAYE19308; net70442",
+    "mortgage30000InterestRow": "Deduction30000; illustrative saving9000 at30%",
+    "netIncrease": 12565
+  },
+  "releaseCommit": "79afcea113f84a66e06450d663e59a54c90ca1ea",
+  "responsiveMethod": "Playwright Chromium real340/390/1440 CSSpx viewports; loaded heroes and exact blog cards inspected, no horizontal overflow. Fresh page per article after transient reused-page navigation failures; popup dismissed through UI before card capture.",
+  "programme": "Existing publisher confirmed enabled; current13December run in_progress, no second publisher or extra release created",
+  "privateDotDelivery": "Unavailable: no Dot private-chat messaging capability exposed; visible run report will be returned",
+  "productionDaily": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-13",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Can You Afford to Leave Nairobi for a Lower-Paying Job in Nakuru?",
+        "url": "https://www.payecalculator.co.ke/blog/lower-paying-job-nakuru-budget",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/lower-paying-job-nakuru-budget-featured.jpg"
+      },
+      {
+        "title": "What a County Government Employee Should Check on Their Payslip",
+        "url": "https://www.payecalculator.co.ke/blog/county-government-payslip-checks",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/county-government-payslip-checks-featured.jpg"
+      },
+      {
+        "title": "What Salary Would You Need to Buy a KSh 5 Million Home in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-five-million-home-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/mortgage-relief",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-five-million-home-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford to Borrow KSh 1 Million on Your Current Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/borrow-one-million-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/borrow-one-million-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens to a Salesperson's Take-Home Pay When Their Commission Doubles?",
+        "url": "https://www.payecalculator.co.ke/blog/commission-doubles-take-home-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/commission-doubles-take-home-pay-kenya-featured.jpg"
+      }
+    ]
+  },
+  "productionFullTextAndImages": [
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "allArticleParagraphsHeadingsTableCellsMatch": true,
+      "h1Count": 1,
+      "deployedImageBytesMatch": true,
+      "imageSha256": "0e6e157811c2b51d2b4758beff7a4ef22968768bf986e5b87879eae2d86d7f02"
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "allArticleParagraphsHeadingsTableCellsMatch": true,
+      "h1Count": 1,
+      "deployedImageBytesMatch": true,
+      "imageSha256": "d7294783a7a2ca6250e7b8c904fe60bb06f1a4828e07f29f326db71c4ed1a577"
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "allArticleParagraphsHeadingsTableCellsMatch": true,
+      "h1Count": 1,
+      "deployedImageBytesMatch": true,
+      "imageSha256": "0d563f9d0b17a26374d7ccea5d7c92a2c304a54c89c26eedda70bfe91ea2fc9c"
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "allArticleParagraphsHeadingsTableCellsMatch": true,
+      "h1Count": 1,
+      "deployedImageBytesMatch": true,
+      "imageSha256": "bbf6fc93d3fff7717016faa596e04d8b9f9860c36afc872be8029bab96abbf63"
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "allArticleParagraphsHeadingsTableCellsMatch": true,
+      "h1Count": 1,
+      "deployedImageBytesMatch": true,
+      "imageSha256": "964ec663782f36982f092da3bea4b9594a027194e27e619514a5a3a345a1a1ed"
+    }
+  ],
+  "vercel": {
+    "context": "Vercel",
+    "state": "success",
+    "target_url": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/BYFtgBYvZ5YAEouj9QDCTpXbhWFi"
+  },
+  "productionViewports": [
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 340,
+      "viewport": 340,
+      "document": 340
+    },
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 390,
+      "viewport": 390,
+      "document": 390
+    },
+    {
+      "slug": "lower-paying-job-nakuru-budget",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "county-government-payslip-checks",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "salary-five-million-home-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "borrow-one-million-salary-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    },
+    {
+      "slug": "commission-doubles-take-home-pay-kenya",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440
+    }
+  ],
+  "visualReview": "PASS: all five loaded article heroes and exact blog cards visually inspected at340,390,1440 CSSpx; no horizontal overflow, titles and images intact, relevant calculator CTAs. Commission table also reviewed at mobile width.",
+  "editorialReview": "PASS: headline promise, reader benefit, original intent, hypothetical labels, verified arithmetic, primary evidence, natural language and useful next steps reviewed; deployed content matches reviewed source.",
+  "visualCaptureSha256": {
+    "d13-live-1440-card.jpg": "dedd7bf7f44cec9bb46a4202b08fd9b844195b7dfd6694a8426bc2af2872bd44",
+    "d13-live-1440-hero.jpg": "4104962344fa2d8385dd3c8c9cd31d266f32ae7b5da477f512412c1be0cdadbc",
+    "d13-live-390-card.jpg": "983972010821093d831b05ba39c46c15a42309b8357360a1791db45294a88303",
+    "d13-live-390-hero.jpg": "f4eb246a1c9d13748965193b1f49e6b7cca0bcae03cad6fe2aae979a35eb02e0",
+    "d13-live-340-card.jpg": "68533f7bf8b6dfd893d48b673d038837abd33e2be8d13fb1c7f2e25c550db209",
+    "d13-live-340-hero.jpg": "1c099213dbf7640464604a0b5a65f9c28b25a7704dee0183095590144c5d892a"
+  }
+}

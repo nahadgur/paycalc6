@@ -1415,7 +1415,12 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "PREPARED: awaiting build, responsive and production gates"
+      "verificationStatus": "COMPLETE: five live articles; build, payroll regression, audit, built/production gates PASS; desktop and340/390px heroes and exact cards visually reviewed",
+      "releaseCommit": "79afcea113f84a66e06450d663e59a54c90ca1ea",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/BYFtgBYvZ5YAEouj9QDCTpXbhWFi",
+      "verificationEvidence": "docs/research/2026-12-13-verification.json",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5
     }
   ],
   "nextBatch": [
