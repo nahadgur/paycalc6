@@ -1461,10 +1461,15 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "Prepared: build, payroll regression, blog audit, built daily gate and340/390/1440px hero/card review PASS; awaiting production verification",
+      "verificationStatus": "COMPLETE: five live articles; build, payroll regression, blog audit, built/production gates PASS; all loaded heroes and exact cards visually reviewed at340,390,1440px",
       "selectionNote": "Owner #51, #68, #43, #87 and #97. Held #71 and #17 because existing car-affordability and job-change threshold guides already answer their intents. Lecturer example uses a dated primary advert, not a national average. #97 is an explicitly transparent model, not a survey.",
       "searchConsole": "Latest weekly check recorded on12December; no connected-site evidence available. No invented volume or performance claims.",
-      "privateDotDelivery": "No private Dot messaging capability exposed; results will be reported in the run response."
+      "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed for requested chat. Verified results delivered in run response.",
+      "releaseCommit": "3e8029ff8bc9dc92c48d503a8ea7277e31504f14",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/HPXv8d2yxyXeBF7XSEBDTNyY2Ksu",
+      "verificationEvidence": "docs/research/2026-12-14-verification.json",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5
     }
   ],
   "nextBatch": [
