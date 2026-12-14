@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-14",
+  "build": "PASS",
+  "payroll": "PASS: actual UI and salary functions, standard examples, pension cap/cash, HELB, disability, benefits, zero and reverse salary.",
+  "blogAudit": "PASS: 193 rendered articles, 5 redirects, 4 excluded drafts, metadata dates, internal links and salary examples.",
+  "builtDaily": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-14",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Can Your Employer Reduce Your Salary Without Your Permission?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-reduction-without-agreement-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-reduction-without-agreement-kenya-featured.jpg"
+      },
+      {
+        "title": "Can You Afford a Housekeeper on a KSh 80,000 Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/housekeeper-on-80000-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/employer-cost-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/housekeeper-on-80000-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What a Kenyan University Lecturer's Payslip Could Look Like",
+        "url": "https://www.payecalculator.co.ke/blog/university-lecturer-payslip-example-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/university-lecturer-payslip-example-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens When Your Monthly Loan Repayments Leave You With Almost No Salary?",
+        "url": "https://www.payecalculator.co.ke/blog/loan-repayments-almost-no-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/loan-repayments-almost-no-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "What It Costs a Kenyan Employer to Employ Five People at Different Salary Levels",
+        "url": "https://www.payecalculator.co.ke/blog/five-employees-payroll-cost-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/employer-cost-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/five-employees-payroll-cost-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localVisualReview": [
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "hero",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "hero",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "hero",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "hero",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "hero",
+      "width": 340,
+      "documentWidth": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "card",
+      "width": 340,
+      "documentWidth": 340,
+      "loaded": true
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "card",
+      "width": 340,
+      "documentWidth": 340,
+      "loaded": true
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "card",
+      "width": 340,
+      "documentWidth": 340,
+      "loaded": true
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "card",
+      "width": 340,
+      "documentWidth": 340,
+      "loaded": true
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "card",
+      "width": 340,
+      "documentWidth": 340,
+      "loaded": true
+    },
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "hero",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "hero",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "hero",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "hero",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "hero",
+      "width": 390,
+      "documentWidth": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "card",
+      "width": 390,
+      "documentWidth": 390,
+      "loaded": true
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "card",
+      "width": 390,
+      "documentWidth": 390,
+      "loaded": true
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "card",
+      "width": 390,
+      "documentWidth": 390,
+      "loaded": true
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "card",
+      "width": 390,
+      "documentWidth": 390,
+      "loaded": true
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "card",
+      "width": 390,
+      "documentWidth": 390,
+      "loaded": true
+    },
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "hero",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "hero",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "hero",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "hero",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "hero",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630
+    },
+    {
+      "slug": "salary-reduction-without-agreement-kenya",
+      "kind": "card",
+      "width": 1440,
+      "documentWidth": 1440,
+      "loaded": true
+    },
+    {
+      "slug": "housekeeper-on-80000-salary-kenya",
+      "kind": "card",
+      "width": 1440,
+      "documentWidth": 1440,
+      "loaded": true
+    },
+    {
+      "slug": "university-lecturer-payslip-example-kenya",
+      "kind": "card",
+      "width": 1440,
+      "documentWidth": 1440,
+      "loaded": true
+    },
+    {
+      "slug": "loan-repayments-almost-no-salary-kenya",
+      "kind": "card",
+      "width": 1440,
+      "documentWidth": 1440,
+      "loaded": true
+    },
+    {
+      "slug": "five-employees-payroll-cost-kenya",
+      "kind": "card",
+      "width": 1440,
+      "documentWidth": 1440,
+      "loaded": true
+    }
+  ],
+  "sourceHttpChecks": [
+    [
+      "https://mksu.ac.ke/wp-content/uploads/2026/12/ADVERT-LECTURER-12.pdf",
+      "200",
+      0
+    ],
+    [
+      "https://nea.go.ke/storage/uploads/2021/05/kenya_employment_act_2007.pdf",
+      "200",
+      0
+    ],
+    [
+      "https://www.costofcredit.co.ke/site/faq",
+      "200",
+      0
+    ],
+    [
+      "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye",
+      "200",
+      0
+    ],
+    [
+      "https://www.nssf.or.ke/notice-to-employers-year-4-2026-nssf-contribution-rates",
+      "200",
+      0
+    ],
+    [
+      "https://www.parliament.go.ke/sites/default/files/2025-03/Annextures%20to%20the%20Report%20on%20Social%20Health%20%28%20General%29%20Regulations.pdf",
+      "200",
+      0
+    ]
+  ],
+  "visualInspection": "All five loaded heroes and exact blog cards inspected at340,390,1440 CSSpx; document width equals viewport; no clipping or broken assets.",
+  "publication": "Not yet deployed"
+}

@@ -90,6 +90,7 @@ export default function EmployerCostCalculatorPage() {
           </div>
 
           <SpokeGrid siloKey="for-employers" light heading="Employer payroll guides" />
+          <SpokeGrid hubHref="/employer-cost-calculator" light heading="Employer cost examples" />
 
           <ToolNav current="/employer-cost-calculator" />
         </div>

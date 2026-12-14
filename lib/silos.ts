@@ -114,6 +114,12 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'salary-reduction-without-agreement-kenya',
+      'housekeeper-on-80000-salary-kenya',
+      'university-lecturer-payslip-example-kenya',
+      'loan-repayments-almost-no-salary-kenya',
+      'five-employees-payroll-cost-kenya',
+
       'lower-paying-job-nakuru-budget',
       'county-government-payslip-checks',
       'salary-five-million-home-kenya',
@@ -304,6 +310,12 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'salary-reduction-without-agreement-kenya': { href: '/', label: 'Check your take-home pay' },
+  'housekeeper-on-80000-salary-kenya': { href: '/employer-cost-calculator', label: 'Calculate employer cost' },
+  'university-lecturer-payslip-example-kenya': { href: '/', label: 'Check your take-home pay' },
+  'loan-repayments-almost-no-salary-kenya': { href: '/', label: 'Check your take-home pay' },
+  'five-employees-payroll-cost-kenya': { href: '/employer-cost-calculator', label: 'Calculate employer cost' },
+
   'lower-paying-job-nakuru-budget': { href: '/salary-comparison', label: 'Open calculator' },
   'county-government-payslip-checks': { href: '/', label: 'Open calculator' },
   'salary-five-million-home-kenya': { href: '/mortgage-relief', label: 'Open calculator' },
