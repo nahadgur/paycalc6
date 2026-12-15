@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-15",
+  "status": "COMPLETE",
+  "contentCommit": "eb7e98af7e3e601dbf9a06f4427367632e504e94",
+  "vercel": {
+    "state": "success",
+    "url": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/DFh7X345cANjY17U4b7kmVMHVXnS"
+  },
+  "checks": {
+    "build": "PASS",
+    "payrollRegression": "PASS",
+    "blogAudit": "PASS: 198 published; five redirects; four excluded drafts",
+    "localDailyPublishing": "PASS: five",
+    "productionDailyPublishing": {
+      "status": "PASS",
+      "mode": "production",
+      "date": "2026-12-15",
+      "count": 5,
+      "articles": [
+        {
+          "title": "My Employer Says They've Paid My Tax. How Can I Verify It?",
+          "url": "https://www.payecalculator.co.ke/blog/verify-employer-paye-payment-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/verify-employer-paye-payment-kenya-featured.jpg"
+        },
+        {
+          "title": "How Much of a Kenyan Nurse's Salary Actually Reaches Their Bank Account?",
+          "url": "https://www.payecalculator.co.ke/blog/kenyan-nurse-take-home-pay",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenyan-nurse-take-home-pay-featured.jpg"
+        },
+        {
+          "title": "What Does a Kenyan Accountant Actually Earn After Tax?",
+          "url": "https://www.payecalculator.co.ke/blog/kenyan-accountant-pay-after-tax",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenyan-accountant-pay-after-tax-featured.jpg"
+        },
+        {
+          "title": "How Much Does a Civil Engineer Take Home in Kenya?",
+          "url": "https://www.payecalculator.co.ke/blog/civil-engineer-take-home-pay-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/civil-engineer-take-home-pay-kenya-featured.jpg"
+        },
+        {
+          "title": "How Inflation Has Changed the Real Value of Kenyan Salaries",
+          "url": "https://www.payecalculator.co.ke/blog/inflation-real-value-salary-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/inflation-real-value-salary-kenya-featured.jpg"
+        }
+      ]
+    }
+  },
+  "liveContentAndImages": {
+    "articles": [
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/verify-employer-paye-payment-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 110939,
+        "imageSHA256": "1cc8ff2cdc56902d3ef7e15ed2faf0a4c69dc8caed0820a2a6c8742c615225f9",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "url": "https://www.payecalculator.co.ke/blog/kenyan-nurse-take-home-pay",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 97497,
+        "imageSHA256": "fc44ea5986dd6eae66d782b0b3832db0aaa31ddd73bd2bfc798144a55ab64db7",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "url": "https://www.payecalculator.co.ke/blog/kenyan-accountant-pay-after-tax",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 112846,
+        "imageSHA256": "97e6c9fb58ef6612a08b18f087abb1052ed73b6683714b816f224af5dae5e9ff",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/civil-engineer-take-home-pay-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 129005,
+        "imageSHA256": "33f91642866604cb615068e6cbcb3dc9bced9232b7086afab0b42ea42dfa2805",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/inflation-real-value-salary-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 176948,
+        "imageSHA256": "d6ba419d80b235760fc4c8d50ef28af62ef7e47ae18e6acc90cde22dd1f17a2a",
+        "imageMatchesLocal": true
+      }
+    ],
+    "internalDestinations": [
+      {
+        "path": "/",
+        "http": 200
+      },
+      {
+        "path": "/blog/are-salary-allowances-taxable-in-kenya",
+        "http": 200
+      },
+      {
+        "path": "/blog/check-p9-against-payslips",
+        "http": 200
+      },
+      {
+        "path": "/blog/check-workplace-pension-contributions",
+        "http": 200
+      },
+      {
+        "path": "/blog/how-much-of-a-pay-rise-do-you-keep",
+        "http": 200
+      },
+      {
+        "path": "/blog/how-to-compare-two-salary-offers",
+        "http": 200
+      },
+      {
+        "path": "/blog/is-overtime-taxable-in-kenya",
+        "http": 200
+      },
+      {
+        "path": "/blog/keep-payslips-every-job-kenya",
+        "http": 200
+      },
+      {
+        "path": "/blog/salary-rising-lifestyle-not-improving-kenya",
+        "http": 200
+      },
+      {
+        "path": "/guides/salary-breakdowns",
+        "http": 200
+      },
+      {
+        "path": "/raise-calculator",
+        "http": 200
+      }
+    ]
+  },
+  "visualReview": {
+    "method": "Playwright with launchable Chromium at real 340, 390 and 1440 CSS-pixel viewports. Authorised public-site requests fulfilled from normal HTTPS curl responses; no sign-in or site writes. Every loaded article hero and exact blog card visually inspected. Existing dismissible popup dismissed for card inspection.",
+    "result": "PASS: relevant loaded images, readable titles, correct calculator CTA and no document-width overflow.",
+    "measurements": [
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "1440-32-card.png",
+        "sha256": "065d122c0938149524ddbc86ac9bac9721645f500ab60d0195258cd67bd95712"
+      },
+      {
+        "file": "1440-32-hero.png",
+        "sha256": "41d85a3c33143dfa1a86e75411ad1e52e1557a5a6ef42d0072a35a888072205b"
+      },
+      {
+        "file": "1440-32-top.png",
+        "sha256": "3944906df8843aa302f74489a8f11ea6d60d63e4d569fea0baf63da9b6eef807"
+      },
+      {
+        "file": "1440-35-card.png",
+        "sha256": "fae6c4ea71927e9271fd717dadd4fdbb1e4beecd5006af5c07715e7e4631e2a3"
+      },
+      {
+        "file": "1440-35-hero.png",
+        "sha256": "0a8647dbf21baa51865c0fc172830d222299ebd70c767827739f11a7fd64d7a3"
+      },
+      {
+        "file": "1440-35-top.png",
+        "sha256": "6088b81612e3cbd7c92cc65cbf97ba174bcf5667ca552e4111277a8db805a85b"
+      },
+      {
+        "file": "1440-40-card.png",
+        "sha256": "9bc201915dea54dd3a5cb25765b2bf5f6802ddc8eab8799f67c3732493d9f163"
+      },
+      {
+        "file": "1440-40-hero.png",
+        "sha256": "a30077c60a11b2dc794c95f787570299ec535751e493d7637af5b54ea9928a8f"
+      },
+      {
+        "file": "1440-40-top.png",
+        "sha256": "2a3b980891e1622d3189afb69fa716305a376e1501806eedd46680095eece7db"
+      },
+      {
+        "file": "1440-47-card.png",
+        "sha256": "86a418a84a49d2e466247f11619ec4cc36f2a621f2fc2ff79d3819c3ea9808f3"
+      },
+      {
+        "file": "1440-47-hero.png",
+        "sha256": "9a8140aa6252478f7e9b309fefc5d7299dcb10f8fde56be1b28cc0e8f8184f84"
+      },
+      {
+        "file": "1440-47-top.png",
+        "sha256": "ac8eb9e1cbd99632c4de04f7f6635df06f4c950e13016dc5237a50754b7f50ba"
+      },
+      {
+        "file": "1440-98-card.png",
+        "sha256": "298d6651d2875e4d16e13dd2a6de0b978477155c6c49bcbcef7bc43af2c33a85"
+      },
+      {
+        "file": "1440-98-hero.png",
+        "sha256": "ffb55917aba0938af70950ed3aa0284736f0fe2f7dcb4e07b5295866676ebd07"
+      },
+      {
+        "file": "1440-98-top.png",
+        "sha256": "fc9181ac028f7a57b9442a439f82914d9d57e3f3e11e1c62beaead8bc0825046"
+      },
+      {
+        "file": "340-32-card.png",
+        "sha256": "dfa5e8371d233a52046078eb07dc557b97bfc196ef56ec9d8870a64d64f54ced"
+      },
+      {
+        "file": "340-32-hero.png",
+        "sha256": "3e625028c89cfce9b5dbbd2a03eac87951f7abe36679ee27d96ed0702d72321c"
+      },
+      {
+        "file": "340-32-top.png",
+        "sha256": "d2023f867e6cd6a03b6624dac26a410f5c766485ca5b24921d71ea6523bebccd"
+      },
+      {
+        "file": "340-35-card.png",
+        "sha256": "5c5e8b41433e9134b79b53e1c0fa925ee1b3500c4d782377afec7ee50cf936c0"
+      },
+      {
+        "file": "340-35-hero.png",
+        "sha256": "939cb17f0901bb937be550b0931243141edbc7442a0f5eda6257f412c3fab0dc"
+      },
+      {
+        "file": "340-35-top.png",
+        "sha256": "2ab4a9898068b19ed76502f92e1092cbf7590b2a3d289b242859050fa7796dfc"
+      },
+      {
+        "file": "340-40-card.png",
+        "sha256": "8f652321f786b8506636515d7816101b389fb47ef15b07f1370a0f39befddbe3"
+      },
+      {
+        "file": "340-40-hero.png",
+        "sha256": "57f1b1052682f4c6f2a3f52b878aec53dd523f8b8a167a3e5e078e401019749c"
+      },
+      {
+        "file": "340-40-top.png",
+        "sha256": "6fdd93313159d4d884aba12ee52dcf5c3cccfc7f8169e72a124e3a2f3ea1dea3"
+      },
+      {
+        "file": "340-47-card.png",
+        "sha256": "ba4e9a6d171558e553b3697afb649a0d88ac3310b8d699022556f32b9921721d"
+      },
+      {
+        "file": "340-47-hero.png",
+        "sha256": "843c016d4fdd9d1fb1747decae7b69c216ca983d480f20560d62266587ba41c9"
+      },
+      {
+        "file": "340-47-top.png",
+        "sha256": "eb109044bdd39434daf9a448262114e6c50e2d071e644ea3a61bbc6defa3dd73"
+      },
+      {
+        "file": "340-98-card.png",
+        "sha256": "1d8e12d23f586644c39f4065988edccb93248b3d43ec74e5a90f92abc36270fb"
+      },
+      {
+        "file": "340-98-hero.png",
+        "sha256": "eb5af103b6dce2dbf2ec8940b3df7617ee68757ebaf36454b4bdee12b1ce8158"
+      },
+      {
+        "file": "340-98-top.png",
+        "sha256": "de77f9f9ba5103c3c1af625948c7c88d2a14abfe66dce2d98c14142dc09dbd00"
+      },
+      {
+        "file": "390-32-card.png",
+        "sha256": "b0714f70d127fdfcb6097f356c151c19089154a828f97b53cb9d1ccfbceefddb"
+      },
+      {
+        "file": "390-32-hero.png",
+        "sha256": "d7e3574b9bedb44a3729c2d57872b0760f3dab73da02beecf1c5f4c64d9abe9b"
+      },
+      {
+        "file": "390-32-top.png",
+        "sha256": "297ccdbebd0d495c09268d4d39b63bf5786fb17177f684846a2dc8185e74a356"
+      },
+      {
+        "file": "390-35-card.png",
+        "sha256": "eec88bcfbf4495e7a27587f4d80fcfe54fb911dad24a6f739729f552a6f9c28e"
+      },
+      {
+        "file": "390-35-hero.png",
+        "sha256": "c2186d3e8f1cc1c738a63f42655a3a43da2a59b8b4e822169f4263f1c730090d"
+      },
+      {
+        "file": "390-35-top.png",
+        "sha256": "8d9f11a3777f6ad9c07acc1c2b1f4ff7f53466c7fd5562c37e04645027120b37"
+      },
+      {
+        "file": "390-40-card.png",
+        "sha256": "30ec9272417aa1c63d98d68ee365eaf3c03b2db33c1f1b5862e8b4a53e31e46f"
+      },
+      {
+        "file": "390-40-hero.png",
+        "sha256": "87269a937d9d6adcbae15859d39a8241f7236d3634e2b8f41c0dd97a1b582a9d"
+      },
+      {
+        "file": "390-40-top.png",
+        "sha256": "936e2f58a93448c42df1857daaa599eac6f2ada7ad3313dca82b0b1db58f08cd"
+      },
+      {
+        "file": "390-47-card.png",
+        "sha256": "5c9ac8162d69381284808006fce5e96af1c0a546627a40df0645ee2866fc6598"
+      },
+      {
+        "file": "390-47-hero.png",
+        "sha256": "053f1409c04de2a547f0ac5937547fba725b1172605a8eba68b4de0dae35f501"
+      },
+      {
+        "file": "390-47-top.png",
+        "sha256": "b4905e72090b33745f1d48b73ca293542994601c99145a97d46efedc326c8b9e"
+      },
+      {
+        "file": "390-98-card.png",
+        "sha256": "2c250486d7f5d2a52d8095f77913ef79e95dfb7e3eb9afc6423551d4bd37cc50"
+      },
+      {
+        "file": "390-98-hero.png",
+        "sha256": "09ebd5894a03d0924a5087f6cbabf23da37b81ad292e92d16f7d24f01356c310"
+      },
+      {
+        "file": "390-98-top.png",
+        "sha256": "14694c09cbe762f283e5185c8d01eb7477ae16c6c99bbfad8f9a773c6658dbad"
+      }
+    ]
+  },
+  "limitations": {
+    "privateDot": "No private Dot messaging tool exposed for requested chat; report delivered in run response.",
+    "searchConsole": "No connected-site evidence at latest weekly attempt on 12 December; next weekly review 19 December."
+  },
+  "publisher": "Existing daily publisher remains enabled; no second publisher created."
+}

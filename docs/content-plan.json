@@ -1510,10 +1510,15 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "PREFLIGHT PASS: build, payroll regression, blog audit, built daily gate and all article/card visual checks at340,390,1440px. Production pending.",
+      "verificationStatus": "COMPLETE: five new articles live. Build, payroll regression, blog audit, built and production daily gates pass. Every live hero and exact blog card inspected at 340, 390 and 1440 CSS pixels; no document overflow. Deployed content and image bytes match the reviewed release.",
       "selectionNote": "Owner47,32,35,40,98. Distinct tax-remittance verification, dated profession-specific offers and reproducible CPI adjustment. No national salary averages inferred; engineering gross scenarios explicit hypotheticals. Held56 because existing sick-pay article already answers it. Teacher salary held without verified current primary scale.",
       "searchConsole": "Latest weekly attempt12December recorded no connected-site evidence; next weekly review19December. No invented volumes or performance.",
-      "privateDotDelivery": "Unavailable: no private Dot messaging tool exposed for requested chat. Results will be delivered in run response."
+      "privateDotDelivery": "Unavailable: no private Dot messaging tool exposed for requested chat. Results will be delivered in run response.",
+      "releaseCommit": "eb7e98af7e3e601dbf9a06f4427367632e504e94",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/DFh7X345cANjY17U4b7kmVMHVXnS",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "verificationEvidence": "docs/research/2026-12-15-verification.json"
     }
   ],
   "nextBatch": [
