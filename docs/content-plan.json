@@ -1470,6 +1470,50 @@
       "verificationEvidence": "docs/research/2026-12-14-verification.json",
       "liveCount": 5,
       "fullyVerifiedCount": 5
+    },
+    {
+      "date": "2026-12-15",
+      "articles": [
+        {
+          "ownerTitleNumber": 47,
+          "title": "My Employer Says They've Paid My Tax. How Can I Verify It?",
+          "slug": "verify-employer-paye-payment-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 32,
+          "title": "How Much of a Kenyan Nurse's Salary Actually Reaches Their Bank Account?",
+          "slug": "kenyan-nurse-take-home-pay",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 35,
+          "title": "What Does a Kenyan Accountant Actually Earn After Tax?",
+          "slug": "kenyan-accountant-pay-after-tax",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 40,
+          "title": "How Much Does a Civil Engineer Take Home in Kenya?",
+          "slug": "civil-engineer-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 98,
+          "title": "How Inflation Has Changed the Real Value of Kenyan Salaries",
+          "slug": "inflation-real-value-salary-kenya",
+          "hub": "/raise-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "PREFLIGHT PASS: build, payroll regression, blog audit, built daily gate and all article/card visual checks at340,390,1440px. Production pending.",
+      "selectionNote": "Owner47,32,35,40,98. Distinct tax-remittance verification, dated profession-specific offers and reproducible CPI adjustment. No national salary averages inferred; engineering gross scenarios explicit hypotheticals. Held56 because existing sick-pay article already answers it. Teacher salary held without verified current primary scale.",
+      "searchConsole": "Latest weekly attempt12December recorded no connected-site evidence; next weekly review19December. No invented volumes or performance.",
+      "privateDotDelivery": "Unavailable: no private Dot messaging tool exposed for requested chat. Results will be delivered in run response."
     }
   ],
   "nextBatch": [

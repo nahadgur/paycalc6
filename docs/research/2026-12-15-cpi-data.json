@@ -1,0 +1,846 @@
+{
+  "source": "https://cpiexplorer.knbs.or.ke/api/v1/dashboard/homepage/",
+  "retrievedAt": "2026-12-15",
+  "data": {
+    "latest_period": "2026-11-01",
+    "headline_cpi": {
+      "index": 158.298,
+      "monthlyChange": 0.44416807319889845,
+      "annualChange": 7.62714169159641,
+      "period": "2026-11-01"
+    },
+    "headline_inflation": {
+      "annual": 7.62714169159641,
+      "monthly": 0.44416807319889845,
+      "previousAnnual": 7.326341596295287,
+      "previousMonthly": 0.7209049658081421,
+      "period": "2026-11-01"
+    },
+    "cpi_time_series": [
+      {
+        "period": "2025-11-01",
+        "index": 147.08
+      },
+      {
+        "period": "2025-12-01",
+        "index": 148.02
+      },
+      {
+        "period": "2026-01-01",
+        "index": 148.96
+      },
+      {
+        "period": "2026-02-01",
+        "index": 149.2
+      },
+      {
+        "period": "2026-03-01",
+        "index": 150.0
+      },
+      {
+        "period": "2026-04-01",
+        "index": 152.15
+      },
+      {
+        "period": "2026-05-01",
+        "index": 154.56
+      },
+      {
+        "period": "2026-06-01",
+        "index": 154.91
+      },
+      {
+        "period": "2026-07-01",
+        "index": 155.2
+      },
+      {
+        "period": "2026-08-01",
+        "index": 155.85
+      },
+      {
+        "period": "2026-09-01",
+        "index": 156.47
+      },
+      {
+        "period": "2026-10-01",
+        "index": 157.598
+      },
+      {
+        "period": "2026-11-01",
+        "index": 158.298
+      }
+    ],
+    "inflation_time_series": [
+      {
+        "period": "2025-12-01",
+        "annual": 4.489623041084286,
+        "monthly": 0.6391079684525428
+      },
+      {
+        "period": "2026-01-01",
+        "annual": 4.401457807681525,
+        "monthly": 0.6350493176597757
+      },
+      {
+        "period": "2026-02-01",
+        "annual": 4.248183342649525,
+        "monthly": 0.1611170784103115
+      },
+      {
+        "period": "2026-03-01",
+        "annual": 4.39139814879254,
+        "monthly": 0.5361930294906166
+      },
+      {
+        "period": "2026-04-01",
+        "annual": 5.593726143382608,
+        "monthly": 1.4333333333333333
+      },
+      {
+        "period": "2026-05-01",
+        "annual": 6.681391496410822,
+        "monthly": 1.583963194216234
+      },
+      {
+        "period": "2026-06-01",
+        "annual": 6.408847369144113,
+        "monthly": 0.22644927536231885
+      },
+      {
+        "period": "2026-07-01",
+        "annual": 6.491011390146837,
+        "monthly": 0.18720547414627847
+      },
+      {
+        "period": "2026-08-01",
+        "annual": 6.593256275220573,
+        "monthly": 0.41881443298969073
+      },
+      {
+        "period": "2026-09-01",
+        "annual": 6.761735807860262,
+        "monthly": 0.3978184151427655
+      },
+      {
+        "period": "2026-10-01",
+        "annual": 7.326341596295287,
+        "monthly": 0.7209049658081421
+      },
+      {
+        "period": "2026-11-01",
+        "annual": 7.62714169159641,
+        "monthly": 0.44416807319889845
+      }
+    ],
+    "divisional_inflation": [
+      {
+        "division": {
+          "code": "01",
+          "name": "FOOD AND NON-ALCOHOLIC BEVERAGES"
+        },
+        "index": 200.838,
+        "monthlyChange": 0.8227952951571043,
+        "annualChange": 10.813286250275878,
+        "weight": 32.91
+      },
+      {
+        "division": {
+          "code": "02",
+          "name": "ALCOHOLIC BEVERAGES AND TOBACCO"
+        },
+        "index": 151.148,
+        "monthlyChange": 0.16169220166463447,
+        "annualChange": 2.870754781188321,
+        "weight": 3.33
+      },
+      {
+        "division": {
+          "code": "03",
+          "name": "CLOTHING AND FOOTWEAR"
+        },
+        "index": 122.79,
+        "monthlyChange": 0.27684543205037115,
+        "annualChange": 2.3079486752207967,
+        "weight": 2.99
+      },
+      {
+        "division": {
+          "code": "04",
+          "name": "HOUSING, WATER, ELECTRICITY, GAS AND OTHER FUELS"
+        },
+        "index": 135.752,
+        "monthlyChange": 0.1800631697021578,
+        "annualChange": 4.016550455903762,
+        "weight": 14.61
+      },
+      {
+        "division": {
+          "code": "05",
+          "name": "FURNISHINGS, HOUSEHOLD EQUIPMENT AND ROUTINE HOUSEHOLD MAINTENANCE"
+        },
+        "index": 135.615,
+        "monthlyChange": 0.13290508361944844,
+        "annualChange": 3.113594890510949,
+        "weight": 3.74
+      },
+      {
+        "division": {
+          "code": "06",
+          "name": "HEALTH"
+        },
+        "index": 120.799,
+        "monthlyChange": 0.1317970822281167,
+        "annualChange": 2.790163376446562,
+        "weight": 2.91
+      },
+      {
+        "division": {
+          "code": "07",
+          "name": "TRANSPORT"
+        },
+        "index": 195.11,
+        "monthlyChange": 0.29506106838837026,
+        "annualChange": 16.923353508719362,
+        "weight": 9.65
+      },
+      {
+        "division": {
+          "code": "08",
+          "name": "INFORMATION AND COMMUNICATION"
+        },
+        "index": 108.755,
+        "monthlyChange": -0.6240976626034832,
+        "annualChange": 0.1888530631045601,
+        "weight": 7.78
+      },
+      {
+        "division": {
+          "code": "09",
+          "name": "RECREATION, SPORT AND CULTURE"
+        },
+        "index": 128.134,
+        "monthlyChange": 0.4428975691586514,
+        "annualChange": 3.9289480087598347,
+        "weight": 1.72
+      },
+      {
+        "division": {
+          "code": "10",
+          "name": "EDUCATION SERVICES"
+        },
+        "index": 116.326,
+        "monthlyChange": 0.0464428237236824,
+        "annualChange": 3.098466719844013,
+        "weight": 5.56
+      },
+      {
+        "division": {
+          "code": "11",
+          "name": "RESTAURANTS AND ACCOMODATION SERVICES"
+        },
+        "index": 131.033,
+        "monthlyChange": 0.38073788073788073,
+        "annualChange": 3.2894529402490935,
+        "weight": 8.1
+      },
+      {
+        "division": {
+          "code": "12",
+          "name": "INSURANCE AND FINANCIAL SERVICES"
+        },
+        "index": 107.468,
+        "monthlyChange": 0.0009305182055886923,
+        "annualChange": 1.089267237324805,
+        "weight": 2.24
+      },
+      {
+        "division": {
+          "code": "13",
+          "name": "PERSONAL CARE, SOCIAL PROTECTION AND MISCELLANEOUS GOODS AND SERVICES"
+        },
+        "index": 134.349,
+        "monthlyChange": 0.22379876015486874,
+        "annualChange": 2.8784746152079026,
+        "weight": 4.45
+      }
+    ],
+    "divisional_contributions": [
+      {
+        "division": {
+          "code": "01",
+          "name": "FOOD AND NON-ALCOHOLIC BEVERAGES"
+        },
+        "core": 1.5,
+        "nonCore": 1.9,
+        "total": 3.4
+      },
+      {
+        "division": {
+          "code": "02",
+          "name": "ALCOHOLIC BEVERAGES AND TOBACCO"
+        },
+        "core": 0.1,
+        "nonCore": 0.0,
+        "total": 0.1
+      },
+      {
+        "division": {
+          "code": "03",
+          "name": "CLOTHING AND FOOTWEAR"
+        },
+        "core": 0.2,
+        "nonCore": 0.0,
+        "total": 0.2
+      },
+      {
+        "division": {
+          "code": "04",
+          "name": "HOUSING, WATER, ELECTRICITY, GAS AND OTHER FUELS"
+        },
+        "core": 0.2,
+        "nonCore": 0.5,
+        "total": 0.6
+      },
+      {
+        "division": {
+          "code": "05",
+          "name": "FURNISHINGS, HOUSEHOLD EQUIPMENT AND ROUTINE HOUSEHOLD MAINTENANCE"
+        },
+        "core": 0.3,
+        "nonCore": 0.0,
+        "total": 0.3
+      },
+      {
+        "division": {
+          "code": "06",
+          "name": "HEALTH"
+        },
+        "core": 0.2,
+        "nonCore": 0.0,
+        "total": 0.2
+      },
+      {
+        "division": {
+          "code": "07",
+          "name": "TRANSPORT"
+        },
+        "core": 1.2,
+        "nonCore": 0.6,
+        "total": 1.7
+      },
+      {
+        "division": {
+          "code": "08",
+          "name": "INFORMATION AND COMMUNICATION"
+        },
+        "core": 0.1,
+        "nonCore": 0.0,
+        "total": 0.1
+      },
+      {
+        "division": {
+          "code": "09",
+          "name": "RECREATION, SPORT AND CULTURE"
+        },
+        "core": 0.1,
+        "nonCore": 0.0,
+        "total": 0.1
+      },
+      {
+        "division": {
+          "code": "10",
+          "name": "EDUCATION SERVICES"
+        },
+        "core": 0.2,
+        "nonCore": 0.0,
+        "total": 0.2
+      },
+      {
+        "division": {
+          "code": "11",
+          "name": "RESTAURANTS AND ACCOMODATION SERVICES"
+        },
+        "core": 0.3,
+        "nonCore": 0.0,
+        "total": 0.3
+      },
+      {
+        "division": {
+          "code": "12",
+          "name": "INSURANCE AND FINANCIAL SERVICES"
+        },
+        "core": 0.1,
+        "nonCore": 0.0,
+        "total": 0.1
+      },
+      {
+        "division": {
+          "code": "13",
+          "name": "PERSONAL CARE, SOCIAL PROTECTION AND MISCELLANEOUS GOODS AND SERVICES"
+        },
+        "core": 0.2,
+        "nonCore": 0.0,
+        "total": 0.2
+      }
+    ],
+    "commodity_prices": [
+      {
+        "id": 1,
+        "quantity": 1,
+        "name": "Maize Flour - Loose",
+        "unit": "Kilogram",
+        "price": 81.74,
+        "prevMonthPrice": 79.54,
+        "prevYearPrice": 74.14,
+        "monthlyChange": 2.765903947699271,
+        "annualChange": 10.25087671971945,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 2,
+        "quantity": 2,
+        "name": "Fortified Maize flour",
+        "unit": "Kilogram",
+        "price": 173.25,
+        "prevMonthPrice": 171.75,
+        "prevYearPrice": 162.11,
+        "monthlyChange": 0.8733624454148472,
+        "annualChange": 6.871877120473752,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 3,
+        "quantity": 2,
+        "name": "Wheat Flour-White",
+        "unit": "Kilogram",
+        "price": 187.22,
+        "prevMonthPrice": 184.88,
+        "prevYearPrice": 171.3,
+        "monthlyChange": 1.2656858502812636,
+        "annualChange": 9.29363689433742,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 4,
+        "quantity": 400,
+        "name": "White bread",
+        "unit": "Gram",
+        "price": 66.89,
+        "prevMonthPrice": 66.89,
+        "prevYearPrice": 66.39,
+        "monthlyChange": 0.0,
+        "annualChange": 0.7531254707034192,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 5,
+        "quantity": 1,
+        "name": "Beef - With Bones",
+        "unit": "Kilogram",
+        "price": 791.94,
+        "prevMonthPrice": 789.29,
+        "prevYearPrice": 712.11,
+        "monthlyChange": 0.3357447832862446,
+        "annualChange": 11.210346716097233,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 6,
+        "quantity": 1,
+        "name": "Fresh unpacketed cow milk / Fresh Cream",
+        "unit": "Litre",
+        "price": 81.31,
+        "prevMonthPrice": 80.58,
+        "prevYearPrice": 72.17,
+        "monthlyChange": 0.9059319930503847,
+        "annualChange": 12.664542053484828,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 7,
+        "quantity": 500,
+        "name": "Fresh packeted cow milk",
+        "unit": "Milliliter",
+        "price": 69.0,
+        "prevMonthPrice": 64.13,
+        "prevYearPrice": 56.13,
+        "monthlyChange": 7.5939497894900985,
+        "annualChange": 22.928915018706576,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 8,
+        "quantity": 1,
+        "name": "Eggs - Exotic/Kienyenji",
+        "unit": "Piece",
+        "price": 21.05,
+        "prevMonthPrice": 20.92,
+        "prevYearPrice": 19.26,
+        "monthlyChange": 0.621414913957935,
+        "annualChange": 9.293873312564902,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 9,
+        "quantity": 500,
+        "name": "Cooking Fat",
+        "unit": "Gram",
+        "price": 182.2,
+        "prevMonthPrice": 182.66,
+        "prevYearPrice": 176.23,
+        "monthlyChange": -0.2518340085404577,
+        "annualChange": 3.3876184531578053,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 10,
+        "quantity": 1,
+        "name": "Cooking Oil (Salad)",
+        "unit": "Litre",
+        "price": 360.69,
+        "prevMonthPrice": 361.04,
+        "prevYearPrice": 345.27,
+        "monthlyChange": -0.09694216707290051,
+        "annualChange": 4.466070032148753,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 11,
+        "quantity": 1,
+        "name": "Kale-Sukuma Wiki",
+        "unit": "Kilogram",
+        "price": 119.28,
+        "prevMonthPrice": 122.29,
+        "prevYearPrice": 94.07,
+        "monthlyChange": -2.4613623354321694,
+        "annualChange": 26.799192090996065,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 12,
+        "quantity": 1,
+        "name": "Cabbages",
+        "unit": "Kilogram",
+        "price": 84.94,
+        "prevMonthPrice": 82.38,
+        "prevYearPrice": 63.95,
+        "monthlyChange": 3.1075503763049284,
+        "annualChange": 32.822517591868646,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 13,
+        "quantity": 1,
+        "name": "Tomatoes",
+        "unit": "Kilogram",
+        "price": 110.58,
+        "prevMonthPrice": 106.4,
+        "prevYearPrice": 86.04,
+        "monthlyChange": 3.9285714285714284,
+        "annualChange": 28.521617852161786,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 14,
+        "quantity": 1,
+        "name": "Cooking bananas",
+        "unit": "Kilogram",
+        "price": 104.61,
+        "prevMonthPrice": 102.7,
+        "prevYearPrice": 92.87,
+        "monthlyChange": 1.8597857838364167,
+        "annualChange": 12.641326585549693,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 15,
+        "quantity": 1,
+        "name": "Beans",
+        "unit": "Kilogram",
+        "price": 190.45,
+        "prevMonthPrice": 185.75,
+        "prevYearPrice": 180.69,
+        "monthlyChange": 2.5302826379542394,
+        "annualChange": 5.40151640931983,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 16,
+        "quantity": 1,
+        "name": "Sugar",
+        "unit": "Kilogram",
+        "price": 162.74,
+        "prevMonthPrice": 163.84,
+        "prevYearPrice": 182.37,
+        "monthlyChange": -0.67138671875,
+        "annualChange": -10.763831770576301,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 17,
+        "quantity": 1,
+        "name": "House rent - single room",
+        "unit": "Per Month",
+        "price": 4242.11,
+        "prevMonthPrice": 4238.37,
+        "prevYearPrice": 4192.66,
+        "monthlyChange": 0.08824147018783164,
+        "annualChange": 1.1794421679792781,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 18,
+        "quantity": 200,
+        "name": "Electricity",
+        "unit": "Kilowatts",
+        "price": 5630.56,
+        "prevMonthPrice": 5529.66,
+        "prevYearPrice": 5676.22,
+        "monthlyChange": 1.824705316420901,
+        "annualChange": -0.8044085676735574,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 19,
+        "quantity": 13,
+        "name": "Gas/LPG",
+        "unit": "Kilogram",
+        "price": 3436.92,
+        "prevMonthPrice": 3429.61,
+        "prevYearPrice": 3132.93,
+        "monthlyChange": 0.2131437685334484,
+        "annualChange": 9.703057521234117,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 20,
+        "quantity": 1,
+        "name": "Kerosene/Paraffin",
+        "unit": "Litre",
+        "price": 220.88,
+        "prevMonthPrice": 220.88,
+        "prevYearPrice": 155.96,
+        "monthlyChange": 0.0,
+        "annualChange": 41.62605796358041,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 21,
+        "quantity": 1,
+        "name": "Petrol",
+        "unit": "Litre",
+        "price": 227.85,
+        "prevMonthPrice": 227.85,
+        "prevYearPrice": 185.59,
+        "monthlyChange": 0.0,
+        "annualChange": 22.77062341720998,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      },
+      {
+        "id": 22,
+        "quantity": 1,
+        "name": "Diesel",
+        "unit": "Litre",
+        "price": 228.77,
+        "prevMonthPrice": 228.77,
+        "prevYearPrice": 172.64,
+        "monthlyChange": 0.0,
+        "annualChange": 32.51274328081557,
+        "period": "2026-11-01",
+        "currentPeriod": "2026-11-01",
+        "prevMonthPeriod": "2026-10-01",
+        "prevYearPeriod": "2025-11-01"
+      }
+    ],
+    "core_cpi": {
+      "category_code": "CORE",
+      "category_name": "Core",
+      "period": "2026-11-01",
+      "cpi_value": 135.65,
+      "monthly_change": 0.34768456872318393,
+      "annual_change": 4.619774795619312
+    },
+    "noncore_cpi": {
+      "category_code": "NONCORE",
+      "category_name": "Non-Core",
+      "period": "2026-11-01",
+      "cpi_value": 251.37,
+      "monthly_change": 0.6688025630756909,
+      "annual_change": 15.551163004504918
+    },
+    "core_noncore_time_series": [
+      {
+        "period": "2025-12-01",
+        "core_index": 130.09,
+        "noncore_index": 220.84,
+        "core_inflation": 2.0313725490196077,
+        "noncore_inflation": 11.248803586721072,
+        "core_monthly_change": 0.331636587999383,
+        "noncore_monthly_change": 1.5169623977199596
+      },
+      {
+        "period": "2026-01-01",
+        "core_index": 130.6,
+        "noncore_index": 223.74,
+        "core_inflation": 2.2149174297565937,
+        "noncore_inflation": 10.287376152215705,
+        "core_monthly_change": 0.3920362825736029,
+        "noncore_monthly_change": 1.3131679043651512
+      },
+      {
+        "period": "2026-02-01",
+        "core_index": 130.72,
+        "noncore_index": 224.68,
+        "core_inflation": 2.11702210764784,
+        "noncore_inflation": 10.131856281554827,
+        "core_monthly_change": 0.09188361408882083,
+        "noncore_monthly_change": 0.42013050862608387
+      },
+      {
+        "period": "2026-03-01",
+        "core_index": 131.07,
+        "noncore_index": 227.82,
+        "core_inflation": 2.119205298013245,
+        "noncore_inflation": 10.834346874239845,
+        "core_monthly_change": 0.26774785801713585,
+        "noncore_monthly_change": 1.397543172512017
+      },
+      {
+        "period": "2026-04-01",
+        "core_index": 132.1,
+        "noncore_index": 234.61,
+        "core_inflation": 2.8175591531755915,
+        "noncore_inflation": 13.414869960359663,
+        "core_monthly_change": 0.7858396276798657,
+        "noncore_monthly_change": 2.9804231410762885
+      },
+      {
+        "period": "2026-05-01",
+        "core_index": 133.16,
+        "noncore_index": 242.75,
+        "core_inflation": 3.248817554470032,
+        "noncore_inflation": 15.954143778361596,
+        "core_monthly_change": 0.8024224072672218,
+        "noncore_monthly_change": 3.4695878266058564
+      },
+      {
+        "period": "2026-06-01",
+        "core_index": 133.52,
+        "noncore_index": 243.17,
+        "core_inflation": 3.128137792538812,
+        "noncore_inflation": 15.115508426434387,
+        "core_monthly_change": 0.27035145689396217,
+        "noncore_monthly_change": 0.17301750772399588
+      },
+      {
+        "period": "2026-07-01",
+        "core_index": 133.8,
+        "noncore_index": 243.34,
+        "core_inflation": 3.2487074619955245,
+        "noncore_inflation": 14.951107751901365,
+        "core_monthly_change": 0.2097064110245656,
+        "noncore_monthly_change": 0.06990993954846404
+      },
+      {
+        "period": "2026-08-01",
+        "core_index": 134.01,
+        "noncore_index": 245.39,
+        "core_inflation": 3.4267191479509145,
+        "noncore_inflation": 14.748655599719429,
+        "core_monthly_change": 0.15695067264573992,
+        "noncore_monthly_change": 0.8424426728034848
+      },
+      {
+        "period": "2026-09-01",
+        "core_index": 134.66,
+        "noncore_index": 246.09,
+        "core_inflation": 3.9684990735021617,
+        "noncore_inflation": 14.046714245991287,
+        "core_monthly_change": 0.48503842996791285,
+        "noncore_monthly_change": 0.28526019805208036
+      },
+      {
+        "period": "2026-10-01",
+        "core_index": 135.18,
+        "noncore_index": 249.7,
+        "core_inflation": 4.337758567459092,
+        "noncore_inflation": 15.138101166597501,
+        "core_monthly_change": 0.38615773058072184,
+        "noncore_monthly_change": 1.4669429883376002
+      },
+      {
+        "period": "2026-11-01",
+        "core_index": 135.65,
+        "noncore_index": 251.37,
+        "core_inflation": 4.619774795619312,
+        "noncore_inflation": 15.551163004504918,
+        "core_monthly_change": 0.34768456872318393,
+        "noncore_monthly_change": 0.6688025630756909
+      }
+    ]
+  },
+  "method": "Use displayed two-decimal CPI147.08 and158.30; real cash=current cash*147.08/158.30. No wage survey; hypothetical salaries only."
+}

@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-15",
+  "baseCommit": "3d68796da386adeb97725e576ccbebc9d46186bb",
+  "build": "PASS",
+  "payrollRegression": "PASS: actual UI and salary functions, standard examples, pension cap/cash, HELB, disability, benefits, zero and reverse salary.",
+  "blogAudit": "PASS: 198 rendered articles, 5 redirects, 4 excluded drafts, metadata dates, internal links and salary examples.",
+  "dailyGate": {
+    "status": "PASS",
+    "mode": "built",
+    "date": "2026-12-15",
+    "count": 5,
+    "articles": [
+      {
+        "title": "My Employer Says They've Paid My Tax. How Can I Verify It?",
+        "url": "https://www.payecalculator.co.ke/blog/verify-employer-paye-payment-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/verify-employer-paye-payment-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much of a Kenyan Nurse's Salary Actually Reaches Their Bank Account?",
+        "url": "https://www.payecalculator.co.ke/blog/kenyan-nurse-take-home-pay",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenyan-nurse-take-home-pay-featured.jpg"
+      },
+      {
+        "title": "What Does a Kenyan Accountant Actually Earn After Tax?",
+        "url": "https://www.payecalculator.co.ke/blog/kenyan-accountant-pay-after-tax",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenyan-accountant-pay-after-tax-featured.jpg"
+      },
+      {
+        "title": "How Much Does a Civil Engineer Take Home in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/civil-engineer-take-home-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/civil-engineer-take-home-pay-kenya-featured.jpg"
+      },
+      {
+        "title": "How Inflation Has Changed the Real Value of Kenyan Salaries",
+        "url": "https://www.payecalculator.co.ke/blog/inflation-real-value-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/inflation-real-value-salary-kenya-featured.jpg"
+      }
+    ]
+  },
+  "visualReview": {
+    "method": "Real Playwright Chromium viewports; built HTML/CSS/images and fonts; loaded heroes and exact cards visually inspected. Dismissed existing promotional popup for unobscured card inspection.",
+    "measurements": [
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 340,
+        "type": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 390,
+        "type": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 1440,
+        "type": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630,
+          "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 340,
+        "type": "card",
+        "viewport": 340,
+        "document": 340,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 390,
+        "type": "card",
+        "viewport": 390,
+        "document": 390,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "verify-employer-paye-payment-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-nurse-take-home-pay",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "kenyan-accountant-pay-after-tax",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "civil-engineer-take-home-pay-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "slug": "inflation-real-value-salary-kenya",
+        "width": 1440,
+        "type": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "image": {
+          "loaded": true,
+          "width": 1200,
+          "height": 630
+        }
+      }
+    ]
+  },
+  "corrections": "Added required source review sections and contained new tables in horizontal overflow wrappers. No checks weakened.",
+  "draftsPreserved": 4,
+  "explicitBlogCategoryChecked": true,
+  "allLinkedPrimarySourcesHTTP200": true
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "verify-employer-paye-payment-kenya",
+    "asset": "public/blog-images/verify-employer-paye-payment-kenya-featured.jpg",
+    "source": "Original built-in image generation, 15 December 2026",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 110939,
+    "sha256": "1cc8ff2cdc56902d3ef7e15ed2faf0a4c69dc8caed0820a2a6c8742c615225f9",
+    "alt": "Employee comparing paperwork beside a laptop, calculator and coral notebook."
+  },
+  {
+    "slug": "kenyan-nurse-take-home-pay",
+    "asset": "public/blog-images/kenyan-nurse-take-home-pay-featured.jpg",
+    "source": "Original built-in image generation, 15 December 2026",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 97497,
+    "sha256": "fc44ea5986dd6eae66d782b0b3832db0aaa31ddd73bd2bfc798144a55ab64db7",
+    "alt": "Nurse in navy scrubs holding a plain envelope beside a calculator and stethoscope."
+  },
+  {
+    "slug": "kenyan-accountant-pay-after-tax",
+    "asset": "public/blog-images/kenyan-accountant-pay-after-tax-featured.jpg",
+    "source": "Original built-in image generation, 15 December 2026",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 112846,
+    "sha256": "97e6c9fb58ef6612a08b18f087abb1052ed73b6683714b816f224af5dae5e9ff",
+    "alt": "Accountant reviewing a folder at an office desk with a calculator and closed laptop."
+  },
+  {
+    "slug": "civil-engineer-take-home-pay-kenya",
+    "asset": "public/blog-images/civil-engineer-take-home-pay-kenya-featured.jpg",
+    "source": "Original built-in image generation, 15 December 2026",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 129005,
+    "sha256": "33f91642866604cb615068e6cbcb3dc9bced9232b7086afab0b42ea42dfa2805",
+    "alt": "Civil engineer at a site-office desk with a hard hat, rolled plans and calculator."
+  },
+  {
+    "slug": "inflation-real-value-salary-kenya",
+    "asset": "public/blog-images/inflation-real-value-salary-kenya-featured.jpg",
+    "source": "Original built-in image generation, 15 December 2026",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "bytes": 176948,
+    "sha256": "d6ba419d80b235760fc4c8d50ef28af62ef7e47ae18e6acc90cde22dd1f17a2a",
+    "alt": "Grocery basket with vegetables and unbranded staple bags beside a calculator and budget notebook."
+  }
+]

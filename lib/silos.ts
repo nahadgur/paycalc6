@@ -114,6 +114,12 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'verify-employer-paye-payment-kenya',
+      'kenyan-nurse-take-home-pay',
+      'kenyan-accountant-pay-after-tax',
+      'civil-engineer-take-home-pay-kenya',
+      'inflation-real-value-salary-kenya',
+
       'salary-reduction-without-agreement-kenya',
       'housekeeper-on-80000-salary-kenya',
       'university-lecturer-payslip-example-kenya',
@@ -310,6 +316,12 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'verify-employer-paye-payment-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'kenyan-nurse-take-home-pay': { href: '/', label: 'Calculate your take-home pay' },
+  'kenyan-accountant-pay-after-tax': { href: '/', label: 'Calculate your take-home pay' },
+  'civil-engineer-take-home-pay-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'inflation-real-value-salary-kenya': { href: '/raise-calculator', label: 'Calculate your net pay rise' },
+
   'salary-reduction-without-agreement-kenya': { href: '/', label: 'Check your take-home pay' },
   'housekeeper-on-80000-salary-kenya': { href: '/employer-cost-calculator', label: 'Calculate employer cost' },
   'university-lecturer-payslip-example-kenya': { href: '/', label: 'Check your take-home pay' },
