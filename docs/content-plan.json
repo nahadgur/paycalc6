@@ -1519,6 +1519,50 @@
       "liveCount": 5,
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-15-verification.json"
+    },
+    {
+      "date": "2026-12-17",
+      "articles": [
+        {
+          "ownerTitleNumber": 34,
+          "title": "How Much Do Junior Software Developers Take Home in Kenya?",
+          "slug": "junior-software-developer-take-home-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 36,
+          "title": "How Much Take-Home Pay Could a Newly Qualified Doctor Expect?",
+          "slug": "newly-qualified-doctor-take-home-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 44,
+          "title": "How Much Do NGO Employees Really Take Home in Kenya?",
+          "slug": "ngo-employee-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 6,
+          "title": "Can You Live Alone in Nairobi on a KSh 40,000 Salary?",
+          "slug": "live-alone-nairobi-40000-salary",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 42,
+          "title": "How Much Do Hotel Employees Take Home After Salary Deductions?",
+          "slug": "hotel-employee-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "PENDING: prepared for build and production verification",
+      "selectionNote": "Owner #34, #36, #44, #6, #42. Distinct developer employment/equipment, post-internship medical-officer allowances, NGO tax/fieldwork funds, fixed-income solo-housing ceiling and hotel variable-pay reconciliation. Held #93 after comparison with published #98: changing the CPI period alone would repeat its purpose. Held #48 because SHA-check already answers remittance failures. No national profession salary averages inferred.",
+      "searchConsole": "Latest weekly attempt 12 December found no connected-site evidence; next weekly review 19 December. No invented volumes or performance.",
+      "privateDotDelivery": "No private Dot messaging capability exposed for requested chat; report through run response."
     }
   ],
   "nextBatch": [

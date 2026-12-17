@@ -114,6 +114,11 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'junior-software-developer-take-home-kenya',
+      'newly-qualified-doctor-take-home-kenya',
+      'ngo-employee-take-home-pay-kenya',
+      'live-alone-nairobi-40000-salary',
+      'hotel-employee-take-home-pay-kenya',
       'verify-employer-paye-payment-kenya',
       'kenyan-nurse-take-home-pay',
       'kenyan-accountant-pay-after-tax',
@@ -316,6 +321,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'junior-software-developer-take-home-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'newly-qualified-doctor-take-home-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'ngo-employee-take-home-pay-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'live-alone-nairobi-40000-salary': { href: '/', label: 'Calculate your take-home pay' },
+  'hotel-employee-take-home-pay-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'verify-employer-paye-payment-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'kenyan-nurse-take-home-pay': { href: '/', label: 'Calculate your take-home pay' },
   'kenyan-accountant-pay-after-tax': { href: '/', label: 'Calculate your take-home pay' },

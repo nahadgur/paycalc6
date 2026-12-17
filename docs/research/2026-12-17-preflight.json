@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-17",
+  "build": "PASS",
+  "blogAudit": "PASS:203 rendered articles,5 redirects,4 excluded drafts,metadata dates,internal links and salary examples",
+  "payrollRegression": "PASS",
+  "dailyPublishing": "PASS:5",
+  "visualInspection": "All five loaded heroes and exact blog cards visually inspected at340,390and1440CSSpixels. No overflow. Temporary static-serving review harness corrected URL-decoding and font routing before final review; no site logic changes.",
+  "measurements": [
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "article",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "article",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "article",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 340,
+      "document": 340,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "card",
+      "viewport": 340,
+      "document": 340,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "card",
+      "viewport": 340,
+      "document": 340,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 340,
+      "document": 340,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "card",
+      "viewport": 340,
+      "document": 340,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 340,
+      "document": 340,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "article",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "article",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "article",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 390,
+      "document": 390,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "card",
+      "viewport": 390,
+      "document": 390,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "card",
+      "viewport": 390,
+      "document": 390,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 390,
+      "document": 390,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "card",
+      "viewport": 390,
+      "document": 390,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 390,
+      "document": 390,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "article",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "article",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "article",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "article",
+      "viewport": 1440,
+      "document": 1440,
+      "h1": 1,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "junior-software-developer-take-home-kenya",
+      "kind": "card",
+      "viewport": 1440,
+      "document": 1440,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "newly-qualified-doctor-take-home-kenya",
+      "kind": "card",
+      "viewport": 1440,
+      "document": 1440,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "ngo-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 1440,
+      "document": 1440,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "live-alone-nairobi-40000-salary",
+      "kind": "card",
+      "viewport": 1440,
+      "document": 1440,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    },
+    {
+      "slug": "hotel-employee-take-home-pay-kenya",
+      "kind": "card",
+      "viewport": 1440,
+      "document": 1440,
+      "naturalWidth": 1200,
+      "naturalHeight": 630,
+      "complete": true
+    }
+  ]
+}
