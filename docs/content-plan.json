@@ -1559,10 +1559,15 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "PENDING: prepared for build and production verification",
+      "verificationStatus": "COMPLETE",
       "selectionNote": "Owner #34, #36, #44, #6, #42. Distinct developer employment/equipment, post-internship medical-officer allowances, NGO tax/fieldwork funds, fixed-income solo-housing ceiling and hotel variable-pay reconciliation. Held #93 after comparison with published #98: changing the CPI period alone would repeat its purpose. Held #48 because SHA-check already answers remittance failures. No national profession salary averages inferred.",
-      "searchConsole": "Latest weekly attempt 12 December found no connected-site evidence; next weekly review 19 December. No invented volumes or performance.",
-      "privateDotDelivery": "No private Dot messaging capability exposed for requested chat; report through run response."
+      "searchConsole": "17 December additional connectivity check succeeded. Query/page data for 17 November–14 December reviewed: generic salary-calculator and 40,000 net-pay intent already lands mainly on the homepage; retain it as primary hub and keep new spokes on distinct employment/household decisions. Sparse NGO query evidence; no national keyword volumes or ranking promises. This supersedes the 12 December access limitation; checked during production verification, after initial selection.",
+      "privateDotDelivery": "No private Dot messaging capability exposed for requested chat; report through run response.",
+      "releaseCommit": "3088c0b89f1b3705e7e1b5f25210bfa5cfedcf8e",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/4nNhktuR7medrdw8UHU97sz5RDGb",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "verificationEvidence": "docs/research/2026-12-17-verification.json"
     }
   ],
   "nextBatch": [

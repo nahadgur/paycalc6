@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Europe/London",
+  "status": "COMPLETE",
+  "publishedCount": 5,
+  "contentCommit": "3088c0b89f1b3705e7e1b5f25210bfa5cfedcf8e",
+  "vercel": {
+    "state": "success",
+    "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/4nNhktuR7medrdw8UHU97sz5RDGb"
+  },
+  "checks": {
+    "build": "PASS",
+    "payrollRegression": "PASS",
+    "blogAudit": "PASS: 203 articles, 5 redirects, 4 excluded drafts",
+    "localDailyPublishing": "PASS: five articles",
+    "productionDailyPublishing": {
+      "status": "PASS",
+      "mode": "production",
+      "date": "2026-12-17",
+      "count": 5,
+      "articles": [
+        {
+          "title": "How Much Do Junior Software Developers Take Home in Kenya?",
+          "url": "https://www.payecalculator.co.ke/blog/junior-software-developer-take-home-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/junior-software-developer-take-home-kenya-featured.jpg"
+        },
+        {
+          "title": "How Much Take-Home Pay Could a Newly Qualified Doctor Expect?",
+          "url": "https://www.payecalculator.co.ke/blog/newly-qualified-doctor-take-home-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/newly-qualified-doctor-take-home-kenya-featured.jpg"
+        },
+        {
+          "title": "How Much Do NGO Employees Really Take Home in Kenya?",
+          "url": "https://www.payecalculator.co.ke/blog/ngo-employee-take-home-pay-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/ngo-employee-take-home-pay-kenya-featured.jpg"
+        },
+        {
+          "title": "Can You Live Alone in Nairobi on a KSh 40,000 Salary?",
+          "url": "https://www.payecalculator.co.ke/blog/live-alone-nairobi-40000-salary",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/live-alone-nairobi-40000-salary-featured.jpg"
+        },
+        {
+          "title": "How Much Do Hotel Employees Take Home After Salary Deductions?",
+          "url": "https://www.payecalculator.co.ke/blog/hotel-employee-take-home-pay-kenya",
+          "calculatorHub": "https://www.payecalculator.co.ke/",
+          "featuredImage": "https://www.payecalculator.co.ke/blog-images/hotel-employee-take-home-pay-kenya-featured.jpg"
+        }
+      ]
+    },
+    "contentAndImageBytes": [
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/junior-software-developer-take-home-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 123869,
+        "imageSHA256": "fbdaa85ac0abea99980bf8a102052231d9f96102b701c776e6327254589b532f",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/newly-qualified-doctor-take-home-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 111299,
+        "imageSHA256": "64aecf9994066728d7b8031c73b00de07bb47ebb16805e5531e0f3558b9032a4",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/ngo-employee-take-home-pay-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 139442,
+        "imageSHA256": "9afa726cae2840b463b460a5ca041281670b39e264ea2ecf0e319143941d1087",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "url": "https://www.payecalculator.co.ke/blog/live-alone-nairobi-40000-salary",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 122020,
+        "imageSHA256": "25c9f5edfad66c1d81bf6fc2d411a16cab38f7f8e57e93adb0bcf1ea6554ec00",
+        "imageMatchesLocal": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "url": "https://www.payecalculator.co.ke/blog/hotel-employee-take-home-pay-kenya",
+        "http": 200,
+        "reviewedContentMatches": true,
+        "imageBytes": 116102,
+        "imageSHA256": "119eb09db3b374333e6d1d2a91bc45590512f40e890a0773a873da65f362213b",
+        "imageMatchesLocal": true
+      }
+    ],
+    "internalDestinations": [
+      {
+        "url": "https://www.payecalculator.co.ke/",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/are-salary-allowances-taxable-in-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/check-workplace-pension-contributions",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/emergency-fund-kenya-employees",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/expense-claim-reconciliation-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/first-salary-disappointment-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/freelancing-vs-employment-in-kenya-and-which-pays-less-tax",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/is-overtime-taxable-in-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/kenyan-nurse-take-home-pay",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/paye-on-a-partial-month-of-salary",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/payroll-cut-off-dates-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/permanent-job-twelve-month-contract-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/questions-hr-employment-package-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/salary-before-moving-out-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/salary-commuting-costs-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/blog/staff-meals-and-paye-kenya",
+        "status": "200",
+        "error": ""
+      },
+      {
+        "url": "https://www.payecalculator.co.ke/guides/salary-breakdowns",
+        "status": "200",
+        "error": ""
+      }
+    ],
+    "indexabilityHeaders": [
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "xRobotsTag": [],
+        "noHeaderNoindex": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "xRobotsTag": [],
+        "noHeaderNoindex": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "xRobotsTag": [],
+        "noHeaderNoindex": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "xRobotsTag": [],
+        "noHeaderNoindex": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "xRobotsTag": [],
+        "noHeaderNoindex": true
+      }
+    ]
+  },
+  "visualReview": {
+    "status": "PASS",
+    "method": "Real Playwright Chromium viewports at 340, 390 and 1440 CSS pixels. Public-site HTTPS responses supplied through curl because direct browser networking was unavailable. No authentication, protection bypass or site writes. All five loaded article heroes and their exact blog cards visually inspected at every width; no horizontal document overflow, missing images, cropped text or unrelated imagery observed. This is a responsive browser review, not a physical-device test.",
+    "measurements": [
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 340,
+        "document": 340,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "card",
+        "viewport": 340,
+        "document": 340,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "card",
+        "viewport": 340,
+        "document": 340,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 340,
+        "document": 340,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "card",
+        "viewport": 340,
+        "document": 340,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 340,
+        "document": 340,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 390,
+        "document": 390,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "card",
+        "viewport": 390,
+        "document": 390,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "card",
+        "viewport": 390,
+        "document": 390,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 390,
+        "document": 390,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "card",
+        "viewport": 390,
+        "document": 390,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 390,
+        "document": 390,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "article",
+        "viewport": 1440,
+        "document": 1440,
+        "h1": 1,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "junior-software-developer-take-home-kenya",
+        "kind": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "newly-qualified-doctor-take-home-kenya",
+        "kind": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "ngo-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "live-alone-nairobi-40000-salary",
+        "kind": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      },
+      {
+        "slug": "hotel-employee-take-home-pay-kenya",
+        "kind": "card",
+        "viewport": 1440,
+        "document": 1440,
+        "naturalWidth": 1200,
+        "naturalHeight": 630,
+        "complete": true
+      }
+    ]
+  },
+  "searchConsole": {
+    "status": "AVAILABLE_AND_REVIEWED",
+    "window": "2026-11-17 through 2026-12-14",
+    "timing": "During production verification, after initial selection",
+    "finding": "17 December additional connectivity check succeeded. Query/page data for 17 November–14 December reviewed: generic salary-calculator and 40,000 net-pay intent already lands mainly on the homepage; retain it as primary hub and keep new spokes on distinct employment/household decisions. Sparse NGO query evidence; no national keyword volumes or ranking promises. This supersedes the 12 December access limitation; checked during production verification, after initial selection."
+  },
+  "privateDotDelivery": "Unavailable: no private Dot messaging capability exposed. Full visible result delivered in the run response.",
+  "evidence": "Source hashes, public-calculator benchmarks and image provenance are in 2026-12-17-evidence.json; built-page measurements and checks are in 2026-12-17-preflight.json."
+}
