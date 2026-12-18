@@ -1568,6 +1568,48 @@
       "liveCount": 5,
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-17-verification.json"
+    },
+    {
+      "date": "2026-12-18",
+      "articles": [
+        {
+          "ownerTitleNumber": 1,
+          "title": "I Earn KSh 100,000 a Month. Why Am I Always Broke?",
+          "slug": "salary-100000-always-broke",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 2,
+          "title": "Is a KSh 50,000 Salary Enough to Raise a Family in Kenya?",
+          "slug": "family-budget-50000-salary-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 63,
+          "title": "What Salary Do You Need to Live in Kilimani?",
+          "slug": "salary-needed-kilimani",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 75,
+          "title": "Nairobi vs Kisumu: How Far Could the Same Salary Take You?",
+          "slug": "nairobi-kisumu-same-salary",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 71,
+          "title": "Can You Afford to Run a Car on a KSh 60,000 Salary?",
+          "slug": "run-car-60000-salary-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "PENDING production verification",
+      "selectionNote": "Recovered unfinished batch using owner #1, #2, #63, #75 and #71; teacher/guard sources remain held. Spending reconciliation, fixed-income family budget, dated Kilimani rent target, matched relocation budgeting and fixed-income operating mileage are distinct intents. All market and hypothetical figures distinguished. Search Console review from 17 December retained."
     }
   ],
   "nextBatch": [

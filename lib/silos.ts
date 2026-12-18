@@ -114,6 +114,11 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'salary-100000-always-broke',
+      'family-budget-50000-salary-kenya',
+      'salary-needed-kilimani',
+      'nairobi-kisumu-same-salary',
+      'run-car-60000-salary-kenya',
       'junior-software-developer-take-home-kenya',
       'newly-qualified-doctor-take-home-kenya',
       'ngo-employee-take-home-pay-kenya',
@@ -321,6 +326,12 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'salary-100000-always-broke': { href: '/', label: 'Open salary calculator' },
+  'family-budget-50000-salary-kenya': { href: '/', label: 'Open salary calculator' },
+  'salary-needed-kilimani': { href: '/net-gross-calculator', label: 'Open salary calculator' },
+  'nairobi-kisumu-same-salary': { href: '/', label: 'Open salary calculator' },
+  'run-car-60000-salary-kenya': { href: '/', label: 'Open salary calculator' },
+
   'junior-software-developer-take-home-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'newly-qualified-doctor-take-home-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'ngo-employee-take-home-pay-kenya': { href: '/', label: 'Calculate your take-home pay' },
