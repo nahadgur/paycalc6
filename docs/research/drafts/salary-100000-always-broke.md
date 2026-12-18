@@ -1,3 +1,5 @@
+Historical working draft: the verified final article was published on 18 December 2026 at https://www.payecalculator.co.ke/blog/salary-100000-always-broke . The canonical content is in lib/articles.json.
+
 # I Earn KSh 100,000 a Month. Why Am I Always Broke?
 
 Unpublished working draft. Owner queue #1. Intended calculator hub: /. Publication and review dates must be assigned only after the remaining source, calculation, image, editorial and release checks pass.
