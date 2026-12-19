@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.tsc.go.ke/index.php/downloads-b/category/2-circulars",
+    "httpStatus": "503",
+    "exitCode": 0
+  },
+  {
+    "url": "https://www.psra.go.ke/legal-commitment/",
+    "httpStatus": "503",
+    "exitCode": 0
+  },
+  {
+    "url": "https://www.npsc.go.ke/download/statement-on-police-salaries-and-promotion/",
+    "httpStatus": "200",
+    "exitCode": 0
+  }
+]
