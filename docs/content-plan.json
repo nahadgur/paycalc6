@@ -1615,6 +1615,48 @@
       "liveCount": 5,
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-18-production.json"
+    },
+    {
+      "date": "2026-12-20",
+      "articles": [
+        {
+          "ownerTitleNumber": 38,
+          "title": "How Much Do Bank Employees Take Home in Kenya?",
+          "slug": "bank-employee-take-home-pay-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 65,
+          "title": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?",
+          "slug": "salary-two-bedroom-westlands",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 64,
+          "title": "How Much Could You Save by Living in Kitengela Instead of Nairobi?",
+          "slug": "kitengela-nairobi-moving-savings",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 66,
+          "title": "Is Living in Thika and Commuting to Nairobi Really Cheaper?",
+          "slug": "thika-nairobi-commute-break-even",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 74,
+          "title": "What Salary Would You Need to Support a Family of Four in Mombasa?",
+          "slug": "salary-family-four-mombasa",
+          "hub": "/net-gross-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "verificationStatus": "PREPARED",
+      "selectionNote": "Owner #38, #65, #64, #66, #74: bank staff-loan cash reconciliation; Westlands rental bundle and salary target; Kitengela moving-cost payback; Thika location and attendance break-even; Mombasa four-person location-specific family target. Asking rents and hypothetical costs explicitly separated. No calculator changes or unrelated draft publication."
     }
   ],
   "nextBatch": [

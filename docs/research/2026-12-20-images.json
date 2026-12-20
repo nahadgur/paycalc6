@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "bank-employee-take-home-pay-kenya",
+    "path": "public/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "e69d51b0d7436b5c02f9e2e431f4c39972927b2ec0716341a1b59e2ad276eb10",
+    "provenance": "Original built-in image generator, 20 December 2026. Optimised JPEG inspected visually. Editorial illustration, not an actual property or employee."
+  },
+  {
+    "slug": "salary-two-bedroom-westlands",
+    "path": "public/blog-images/salary-two-bedroom-westlands-featured.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "7cd2ec2fe856ff9d1f282a5043b5a7dc4ab9ebc3369db81c9967163615b3d7ea",
+    "provenance": "Original built-in image generator, 20 December 2026. Optimised JPEG inspected visually. Editorial illustration, not an actual property or employee."
+  },
+  {
+    "slug": "kitengela-nairobi-moving-savings",
+    "path": "public/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "88922e7d66517cba57e68e3f1d4446b1cb7967d03a94309489ac72b7f5b82f77",
+    "provenance": "Original built-in image generator, 20 December 2026. Optimised JPEG inspected visually. Editorial illustration, not an actual property or employee."
+  },
+  {
+    "slug": "thika-nairobi-commute-break-even",
+    "path": "public/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "b537e1096bd58384f17a21fbc8a745bf0ca280b6ee2069aa9dcecefc60155be2",
+    "provenance": "Original built-in image generator, 20 December 2026. Optimised JPEG inspected visually. Editorial illustration, not an actual property or employee."
+  },
+  {
+    "slug": "salary-family-four-mombasa",
+    "path": "public/blog-images/salary-family-four-mombasa-featured.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "a5f3df06f45a0246324258e56ce8306327e475e0a8b2d2de73e5fd183f41b57e",
+    "provenance": "Original built-in image generator, 20 December 2026. Optimised JPEG inspected visually. Editorial illustration, not an actual property or employee."
+  }
+]
