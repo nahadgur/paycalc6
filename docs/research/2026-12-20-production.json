@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-20",
+  "releaseCommit": "2c60ad4d5d69a95afe920e674458ae3e2d453ede",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/49HdCpPQJSRY1yCJ8PPiyNFviSDg",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-20",
+    "count": 5,
+    "articles": [
+      {
+        "title": "How Much Do Bank Employees Take Home in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/bank-employee-take-home-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/bank-employee-take-home-pay-kenya-featured.jpg"
+      },
+      {
+        "title": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-two-bedroom-westlands",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-two-bedroom-westlands-featured.jpg"
+      },
+      {
+        "title": "How Much Could You Save by Living in Kitengela Instead of Nairobi?",
+        "url": "https://www.payecalculator.co.ke/blog/kitengela-nairobi-moving-savings",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/kitengela-nairobi-moving-savings-featured.jpg"
+      },
+      {
+        "title": "Is Living in Thika and Commuting to Nairobi Really Cheaper?",
+        "url": "https://www.payecalculator.co.ke/blog/thika-nairobi-commute-break-even",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/thika-nairobi-commute-break-even-featured.jpg"
+      },
+      {
+        "title": "What Salary Would You Need to Support a Family of Four in Mombasa?",
+        "url": "https://www.payecalculator.co.ke/blog/salary-family-four-mombasa",
+        "calculatorHub": "https://www.payecalculator.co.ke/net-gross-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-family-four-mombasa-featured.jpg"
+      }
+    ]
+  },
+  "deployedImages": [
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+      "bytes": 98185,
+      "sha256": "e69d51b0d7436b5c02f9e2e431f4c39972927b2ec0716341a1b59e2ad276eb10",
+      "matchesLocal": true
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/salary-two-bedroom-westlands-featured.jpg",
+      "bytes": 135605,
+      "sha256": "7cd2ec2fe856ff9d1f282a5043b5a7dc4ab9ebc3369db81c9967163615b3d7ea",
+      "matchesLocal": true
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+      "bytes": 107180,
+      "sha256": "88922e7d66517cba57e68e3f1d4446b1cb7967d03a94309489ac72b7f5b82f77",
+      "matchesLocal": true
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+      "bytes": 143148,
+      "sha256": "b537e1096bd58384f17a21fbc8a745bf0ca280b6ee2069aa9dcecefc60155be2",
+      "matchesLocal": true
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/salary-family-four-mombasa-featured.jpg",
+      "bytes": 163902,
+      "sha256": "a5f3df06f45a0246324258e56ce8306327e475e0a8b2d2de73e5fd183f41b57e",
+      "matchesLocal": true
+    }
+  ],
+  "visualReview": {
+    "date": "2026-12-20",
+    "mode": "production-curl-backed-HTTPS",
+    "data": [
+      {
+        "kind": "article",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 340,
+        "document": 340,
+        "title": "How Much Do Bank Employees Take Home in Kenya?",
+        "images": [
+          {
+            "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 340,
+        "document": 340,
+        "title": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?",
+        "images": [
+          {
+            "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 340,
+        "document": 340,
+        "title": "How Much Could You Save by Living in Kitengela Instead of Nairobi?",
+        "images": [
+          {
+            "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 340,
+        "document": 340,
+        "title": "Is Living in Thika and Commuting to Nairobi Really Cheaper?",
+        "images": [
+          {
+            "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 340,
+        "document": 340,
+        "title": "What Salary Would You Need to Support a Family of Four in Mombasa?",
+        "images": [
+          {
+            "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "card",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 340,
+        "document": 340,
+        "text": "How Much Do Bank Employees Take Home in Kenya?\n\nSeparate cash salary, staff-loan repayments and employer benefits to understand a bank job offer, with clearly labelled Kenyan payroll examples.\n\nRead",
+        "image": {
+          "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 340,
+        "document": 340,
+        "text": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?\n\nCompare dated Westlands asking rents, included charges and your household costs, then work backwards from take-home pay to a gross salary target.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 340,
+        "document": 340,
+        "text": "How Much Could You Save by Living in Kitengela Instead of Nairobi?\n\nCalculate the saving after rent, travel and moving costs. Use a dated Kitengela advert as a starting point, with clearly labelled budget assumptions.\n\nRead",
+        "image": {
+          "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 340,
+        "document": 340,
+        "text": "Is Living in Thika and Commuting to Nairobi Really Cheaper?\n\nCheck the exact location, office days and door-to-door fares before comparing Thika with Nairobi. Work through a transparent commuting break-even example.\n\nRead",
+        "image": {
+          "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 340,
+        "document": 340,
+        "text": "What Salary Would You Need to Support a Family of Four in Mombasa?\n\nBuild a Mombasa family budget from a dated rent example, school and utility checks, then translate a clearly stated net target into gross pay.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "article",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 390,
+        "document": 390,
+        "title": "How Much Do Bank Employees Take Home in Kenya?",
+        "images": [
+          {
+            "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 390,
+        "document": 390,
+        "title": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?",
+        "images": [
+          {
+            "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 390,
+        "document": 390,
+        "title": "How Much Could You Save by Living in Kitengela Instead of Nairobi?",
+        "images": [
+          {
+            "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 390,
+        "document": 390,
+        "title": "Is Living in Thika and Commuting to Nairobi Really Cheaper?",
+        "images": [
+          {
+            "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 390,
+        "document": 390,
+        "title": "What Salary Would You Need to Support a Family of Four in Mombasa?",
+        "images": [
+          {
+            "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "card",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 390,
+        "document": 390,
+        "text": "How Much Do Bank Employees Take Home in Kenya?\n\nSeparate cash salary, staff-loan repayments and employer benefits to understand a bank job offer, with clearly labelled Kenyan payroll examples.\n\nRead",
+        "image": {
+          "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 390,
+        "document": 390,
+        "text": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?\n\nCompare dated Westlands asking rents, included charges and your household costs, then work backwards from take-home pay to a gross salary target.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 390,
+        "document": 390,
+        "text": "How Much Could You Save by Living in Kitengela Instead of Nairobi?\n\nCalculate the saving after rent, travel and moving costs. Use a dated Kitengela advert as a starting point, with clearly labelled budget assumptions.\n\nRead",
+        "image": {
+          "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 390,
+        "document": 390,
+        "text": "Is Living in Thika and Commuting to Nairobi Really Cheaper?\n\nCheck the exact location, office days and door-to-door fares before comparing Thika with Nairobi. Work through a transparent commuting break-even example.\n\nRead",
+        "image": {
+          "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 390,
+        "document": 390,
+        "text": "What Salary Would You Need to Support a Family of Four in Mombasa?\n\nBuild a Mombasa family budget from a dated rent example, school and utility checks, then translate a clearly stated net target into gross pay.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "article",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "title": "How Much Do Bank Employees Take Home in Kenya?",
+        "images": [
+          {
+            "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 1440,
+        "document": 1440,
+        "title": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?",
+        "images": [
+          {
+            "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 1440,
+        "document": 1440,
+        "title": "How Much Could You Save by Living in Kitengela Instead of Nairobi?",
+        "images": [
+          {
+            "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 1440,
+        "document": 1440,
+        "title": "Is Living in Thika and Commuting to Nairobi Really Cheaper?",
+        "images": [
+          {
+            "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "article",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 1440,
+        "document": 1440,
+        "title": "What Salary Would You Need to Support a Family of Four in Mombasa?",
+        "images": [
+          {
+            "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+            "loaded": true,
+            "width": 1200,
+            "height": 630
+          }
+        ],
+        "h1s": 1
+      },
+      {
+        "kind": "card",
+        "slug": "bank-employee-take-home-pay-kenya",
+        "viewport": 1440,
+        "document": 1440,
+        "text": "How Much Do Bank Employees Take Home in Kenya?\n\nSeparate cash salary, staff-loan repayments and employer benefits to understand a bank job offer, with clearly labelled Kenyan payroll examples.\n\nRead",
+        "image": {
+          "src": "/blog-images/bank-employee-take-home-pay-kenya-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-two-bedroom-westlands",
+        "viewport": 1440,
+        "document": 1440,
+        "text": "What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?\n\nCompare dated Westlands asking rents, included charges and your household costs, then work backwards from take-home pay to a gross salary target.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-two-bedroom-westlands-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "kitengela-nairobi-moving-savings",
+        "viewport": 1440,
+        "document": 1440,
+        "text": "How Much Could You Save by Living in Kitengela Instead of Nairobi?\n\nCalculate the saving after rent, travel and moving costs. Use a dated Kitengela advert as a starting point, with clearly labelled budget assumptions.\n\nRead",
+        "image": {
+          "src": "/blog-images/kitengela-nairobi-moving-savings-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "thika-nairobi-commute-break-even",
+        "viewport": 1440,
+        "document": 1440,
+        "text": "Is Living in Thika and Commuting to Nairobi Really Cheaper?\n\nCheck the exact location, office days and door-to-door fares before comparing Thika with Nairobi. Work through a transparent commuting break-even example.\n\nRead",
+        "image": {
+          "src": "/blog-images/thika-nairobi-commute-break-even-featured.jpg",
+          "loaded": true
+        }
+      },
+      {
+        "kind": "card",
+        "slug": "salary-family-four-mombasa",
+        "viewport": 1440,
+        "document": 1440,
+        "text": "What Salary Would You Need to Support a Family of Four in Mombasa?\n\nBuild a Mombasa family budget from a dated rent example, school and utility checks, then translate a clearly stated net target into gross pay.\n\nRead",
+        "image": {
+          "src": "/blog-images/salary-family-four-mombasa-featured.jpg",
+          "loaded": true
+        }
+      }
+    ]
+  },
+  "visualInspection": "All five live article heroes and exact blog cards inspected at 340, 390 and 1440 CSS px. One H1, loaded images and no document overflow. Payroll, relocation and family-budget tables reviewed at narrow width. Curl-backed HTTPS only for the authorised public site because direct Chromium networking fails. No sign-in, bypass or site writes.",
+  "preflight": [
+    "npm run build PASS",
+    "node scripts/check-blog-audit.cjs PASS: 213 rendered articles, five redirects and four unpublished drafts",
+    "node scripts/check-payroll.cjs PASS",
+    "node scripts/check-daily-publishing.cjs --date=2026-12-20 PASS"
+  ],
+  "sourceLinks": "2026-12-20-source-links.json: all 12 external links HTTP 200",
+  "calculatorBenchmarks": "2026-12-20-calculator-benchmarks.json: actual hydrated public calculator inputs and outputs",
+  "privateDotDelivery": "No private Dot messaging tool exposed for chat 6af4286cd6b88192bac7e3d9111e9b64; report in run response.",
+  "automation": "Existing publisher remains enabled. No second publisher created. Search Console review dated 17 December remains within weekly interval."
+}

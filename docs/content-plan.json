@@ -1655,8 +1655,14 @@
           "supportingGuide": "/guides/salary-breakdowns"
         }
       ],
-      "verificationStatus": "PREPARED",
-      "selectionNote": "Owner #38, #65, #64, #66, #74: bank staff-loan cash reconciliation; Westlands rental bundle and salary target; Kitengela moving-cost payback; Thika location and attendance break-even; Mombasa four-person location-specific family target. Asking rents and hypothetical costs explicitly separated. No calculator changes or unrelated draft publication."
+      "verificationStatus": "COMPLETE",
+      "selectionNote": "Owner #38, #65, #64, #66, #74: bank staff-loan cash reconciliation; Westlands rental bundle and salary target; Kitengela moving-cost payback; Thika location and attendance break-even; Mombasa four-person location-specific family target. Asking rents and hypothetical costs explicitly separated. No calculator changes or unrelated draft publication.",
+      "releaseCommit": "2c60ad4d5d69a95afe920e674458ae3e2d453ede",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/49HdCpPQJSRY1yCJ8PPiyNFviSDg",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "verificationEvidence": "docs/research/2026-12-20-production.json",
+      "privateDotDelivery": "No private Dot messaging tool exposed for chat 6af4286cd6b88192bac7e3d9111e9b64; report in run response."
     }
   ],
   "nextBatch": [

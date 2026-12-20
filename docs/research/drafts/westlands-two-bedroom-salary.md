@@ -1,3 +1,5 @@
+> Archive update, 20 December 2026: this 19 December research draft was explicitly selected, rechecked and completed as owner #65 at https://www.payecalculator.co.ke/blog/salary-two-bedroom-westlands . The historical draft below is retained; the final article and publication evidence are in the 20 December release.
+
 # What Salary Do You Need to Rent a Two-Bedroom Apartment in Westlands?
 
 Owner title #65. UNPUBLISHED working draft, researched 19 December 2026. Proposed primary hub: /net-gross-calculator. No publication date assigned. Needs final payroll benchmark, original featured asset, wiring and all release checks before publication.
