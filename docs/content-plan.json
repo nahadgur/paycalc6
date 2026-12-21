@@ -1736,6 +1736,16 @@
       "blocker": "Real mobile-width visual review unavailable. Browser exposes no viewport resize; ctrl+equal left measured width unchanged at 1363 CSS px on 4 December. No security bypass attempted.",
       "nextStep": "Provide an authorised browser with viewport control, then finish research, write and illustrate the selected articles, run all build and production gates and log real publication dates.",
       "privateDotDelivery": "No private Dot messaging capability exposed; delivery to chat 6af4286cd6b88192bac7e3d9111e9b64 not completed."
+    },
+    {
+      "date": "2026-12-21",
+      "expectedCount": 5,
+      "publishedCount": 0,
+      "status": "PUBLISHING INCOMPLETE",
+      "researchRecord": "docs/research/2026-12-21-attempt.md",
+      "blocker": "Selection and verification unfinished. TSC and PSRA primary source pages returned HTTP503 after retries. Current police pay/pension evidence not established; alternative candidate intents overlap published articles.",
+      "nextStep": "Complete primary evidence and distinct topic selection, then finish all five article, image, build, mobile and production gates.",
+      "privateDotDelivery": "Unavailable; reported in run response."
     }
   ]
 }

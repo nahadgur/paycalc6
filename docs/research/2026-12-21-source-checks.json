@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.tsc.go.ke/index.php/downloads-b/category/2-circulars",
+    "http": "503",
+    "exit": 0,
+    "error": ""
+  },
+  {
+    "url": "https://www.psra.go.ke/legal-commitment/",
+    "http": "503",
+    "exit": 0,
+    "error": ""
+  },
+  {
+    "url": "https://www.psra.go.ke/downloads/",
+    "http": "503",
+    "exit": 0,
+    "error": ""
+  },
+  {
+    "url": "https://www.npsc.go.ke/",
+    "http": "200",
+    "exit": 0,
+    "error": ""
+  }
+]
