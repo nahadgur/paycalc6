@@ -1704,7 +1704,13 @@
         }
       ],
       "selectionNote": "Owner #3, #16, #39, #59 and #77. See docs/research/2026-12-22-editorial.md for evidence and overlap review.",
-      "verificationStatus": "PREPARED"
+      "verificationStatus": "COMPLETE",
+      "releaseCommit": "3b6b2b7c4b72fba9e5be4526a7a275ccebadc68f",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/AkcPJBe37RgPqXfXsux8p8AHVFsd",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "verificationEvidence": "docs/research/2026-12-22-production.json",
+      "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
     }
   ],
   "nextBatch": [

@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-22",
+  "releaseCommit": "3b6b2b7c4b72fba9e5be4526a7a275ccebadc68f",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/AkcPJBe37RgPqXfXsux8p8AHVFsd",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-22",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What a KSh 200,000 Salary Can Actually Buy You in Nairobi",
+        "url": "https://www.payecalculator.co.ke/blog/what-200000-salary-buys-nairobi",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg"
+      },
+      {
+        "title": "Read This Before Accepting Your Next Job Offer in Kenya",
+        "url": "https://www.payecalculator.co.ke/blog/verify-job-offer-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg"
+      },
+      {
+        "title": "What Can a Kenyan Graduate Expect From Their First Payslip?",
+        "url": "https://www.payecalculator.co.ke/blog/graduate-first-payslip-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg"
+      },
+      {
+        "title": "What to Check on Your Final Payslip Before Leaving a Kenyan Employer",
+        "url": "https://www.payecalculator.co.ke/blog/final-payslip-checklist-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg"
+      },
+      {
+        "title": "How Much of Your Kenyan Salary Can You Safely Commit to Loan Repayments?",
+        "url": "https://www.payecalculator.co.ke/blog/safe-loan-repayments-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg"
+      }
+    ]
+  },
+  "imageByteMatches": [
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+      "bytes": 183256,
+      "sha256": "6ce4f228f3a13b0f3d790b820891ba5d0565c7f8260f1f6e642a105b7d089cc3"
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+      "bytes": 119772,
+      "sha256": "221318eeeddb6641cb856397a53588f457266956bb0ed4684cf24b537593cb1e"
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+      "bytes": 122468,
+      "sha256": "dbdd69b29655a3a75be1a0a87654d1a21eb2ee5d1cb95b02afa77257ed883dfd"
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+      "bytes": 107035,
+      "sha256": "56f713abb463ef03e29dd13c3619237969c8ab3403e2e27c7b6bb9549a36d40c"
+    },
+    {
+      "url": "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+      "bytes": 160964,
+      "sha256": "ffdd21e130241a4ef7ced5bd66f817151d41b60d5cad6bf68c73a96bac395546"
+    }
+  ],
+  "checks": [
+    "Build passed; blog audit: 218 articles, 5 redirects, 4 excluded drafts. Payroll and built publication gates passed.",
+    "Checked 21 internal destinations including inbound links. Rendered copy and H1 matched all five reviewed articles.",
+    "Inspected 5 heroes and 5 exact blog cards per viewport on build and live. Playwright Chromium with curl-backed site responses; responsive viewports, not physical devices. Measurements matched."
+  ],
+  "measurementKey": [
+    "viewportWidth",
+    "documentWidth",
+    "naturalWidth",
+    "naturalHeight",
+    "imageURL",
+    "pageH1Count"
+  ],
+  "measurements": [
+    {
+      "kind": "hero",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "what-200000-salary-buys-nairobi",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/what-200000-salary-buys-nairobi-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "verify-job-offer-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/verify-job-offer-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "graduate-first-payslip-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/graduate-first-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "final-payslip-checklist-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/final-payslip-checklist-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "safe-loan-repayments-salary-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/safe-loan-repayments-salary-kenya-featured.jpg",
+        1
+      ]
+    }
+  ]
+}
