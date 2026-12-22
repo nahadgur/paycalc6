@@ -114,6 +114,11 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'what-200000-salary-buys-nairobi',
+      'verify-job-offer-kenya',
+      'graduate-first-payslip-kenya',
+      'final-payslip-checklist-kenya',
+      'safe-loan-repayments-salary-kenya',
       'bank-employee-take-home-pay-kenya',
       'salary-two-bedroom-westlands',
       'kitengela-nairobi-moving-savings',
@@ -331,6 +336,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'what-200000-salary-buys-nairobi': { href: '/', label: 'Calculate your take-home pay' },
+  'verify-job-offer-kenya': { href: '/salary-comparison', label: 'Compare salaries' },
+  'graduate-first-payslip-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'final-payslip-checklist-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'safe-loan-repayments-salary-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'bank-employee-take-home-pay-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'salary-two-bedroom-westlands': { href: '/net-gross-calculator', label: 'Calculate your gross salary target' },
   'kitengela-nairobi-moving-savings': { href: '/', label: 'Calculate your take-home pay' },

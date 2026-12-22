@@ -1663,6 +1663,48 @@
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-20-production.json",
       "privateDotDelivery": "No private Dot messaging tool exposed for chat 6af4286cd6b88192bac7e3d9111e9b64; report in run response."
+    },
+    {
+      "date": "2026-12-22",
+      "articles": [
+        {
+          "ownerTitleNumber": 3,
+          "title": "What a KSh 200,000 Salary Can Actually Buy You in Nairobi",
+          "slug": "what-200000-salary-buys-nairobi",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 16,
+          "title": "Read This Before Accepting Your Next Job Offer in Kenya",
+          "slug": "verify-job-offer-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 39,
+          "title": "What Can a Kenyan Graduate Expect From Their First Payslip?",
+          "slug": "graduate-first-payslip-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 59,
+          "title": "What to Check on Your Final Payslip Before Leaving a Kenyan Employer",
+          "slug": "final-payslip-checklist-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 77,
+          "title": "How Much of Your Kenyan Salary Can You Safely Commit to Loan Repayments?",
+          "slug": "safe-loan-repayments-salary-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "selectionNote": "Owner #3, #16, #39, #59 and #77. See docs/research/2026-12-22-editorial.md for evidence and overlap review.",
+      "verificationStatus": "PREPARED"
     }
   ],
   "nextBatch": [
