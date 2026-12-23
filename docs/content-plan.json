@@ -1752,7 +1752,13 @@
         }
       ],
       "selectionNote": "Owner #9, #17, #48, #90, #93. Evidence and KNBS inputs: docs/research/2026-12-23-editorial.md.",
-      "verificationStatus": "PREPARED"
+      "verificationStatus": "COMPLETE",
+      "releaseCommit": "f846de899e38281bc5a3974abcbb81e2cd32db83",
+      "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/Gp8bT1xTFzATEZG7HFHpvdkjdNxE",
+      "liveCount": 5,
+      "fullyVerifiedCount": 5,
+      "verificationEvidence": "docs/research/2026-12-23-production.json",
+      "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
     }
   ],
   "nextBatch": [

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-23",
+  "releaseCommit": "f846de899e38281bc5a3974abcbb81e2cd32db83",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/Gp8bT1xTFzATEZG7HFHpvdkjdNxE",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-23",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why Earning Twice as Much Doesn't Always Make You Twice as Comfortable",
+        "url": "https://www.payecalculator.co.ke/blog/double-salary-take-home-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg"
+      },
+      {
+        "title": "Would You Leave a KSh 80,000 Job for One Paying KSh 100,000?",
+        "url": "https://www.payecalculator.co.ke/blog/80000-vs-100000-job-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg"
+      },
+      {
+        "title": "What Happens if Your Employer Deducts SHIF but Doesn't Remit It?",
+        "url": "https://www.payecalculator.co.ke/blog/employer-shif-not-remitted",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg"
+      },
+      {
+        "title": "What Your Payslip Doesn't Tell You About Your Ability to Afford a Loan",
+        "url": "https://www.payecalculator.co.ke/blog/loan-due-date-payslip-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg"
+      },
+      {
+        "title": "What KSh 100,000 Could Buy a Kenyan Employee in 2020 Compared With Today",
+        "url": "https://www.payecalculator.co.ke/blog/kenya-100000-shopping-basket-since-2020",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg"
+      }
+    ]
+  },
+  "destinations": {
+    "inbound": {
+      "/blog/double-salary-take-home-kenya": [
+        "/blog/how-much-of-a-pay-rise-do-you-keep"
+      ],
+      "/blog/80000-vs-100000-job-kenya": [
+        "/blog/how-to-compare-two-salary-offers"
+      ],
+      "/blog/employer-shif-not-remitted": [
+        "/blog/how-to-check-your-sha-contributions"
+      ],
+      "/blog/loan-due-date-payslip-kenya": [
+        "/blog/salary-check-off-loan-checklist-kenya"
+      ],
+      "/blog/kenya-100000-shopping-basket-since-2020": [
+        "/blog/inflation-real-value-salary-kenya"
+      ]
+    },
+    "imageHashes": {
+      "/blog-images/80000-vs-100000-job-kenya-featured.jpg": "cfae161d2b4092d6b4ef3ce7b247f48e5331dd5bd08a8cec2e47e08b55dd10c8",
+      "/blog-images/double-salary-take-home-kenya-featured.jpg": "ee2331d3a5bf3ac1b03d7430ecbdfcc22477a0bd9203a81c688219a02246f0db",
+      "/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg": "1cedaff4b32e292dd6300d7c2c6495c41c8a48e8e1faf5f035e747b69a2147cd",
+      "/blog-images/employer-shif-not-remitted-featured.jpg": "0df98948cb53fc9797554ae7f4365a18f25b9f091322deaee3cd29accf20ac05",
+      "/blog-images/loan-due-date-payslip-kenya-featured.jpg": "e6b623828d06916b1a9e27b66323249ded665405429b2ffc7b892d72a80d9e85"
+    }
+  },
+  "checks": [
+    "Build passed; blog audit: 223 articles, 5 redirects, 4 excluded drafts. Payroll and built publication gates passed.",
+    "21 internal page destinations checked, including inbound links. Rendered copy and H1 matched all five reviewed articles. Five JPEG files matched deployed bytes.",
+    "Inspected 5 heroes and 5 exact blog cards per viewport on build and live. Playwright Chromium with curl-backed site responses; responsive viewports, not physical devices. Measurements matched."
+  ],
+  "measurementKey": [
+    "viewportWidth",
+    "documentWidth",
+    "naturalWidth",
+    "naturalHeight",
+    "imageURL",
+    "pageH1Count"
+  ],
+  "measurements": [
+    {
+      "kind": "hero",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        340,
+        340,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        390,
+        390,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "hero",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "double-salary-take-home-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/double-salary-take-home-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "80000-vs-100000-job-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/80000-vs-100000-job-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "employer-shif-not-remitted",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/employer-shif-not-remitted-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "loan-due-date-payslip-kenya",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/loan-due-date-payslip-kenya-featured.jpg",
+        1
+      ]
+    },
+    {
+      "kind": "card",
+      "slug": "kenya-100000-shopping-basket-since-2020",
+      "m": [
+        1440,
+        1440,
+        1200,
+        630,
+        "https://www.payecalculator.co.ke/blog-images/kenya-100000-shopping-basket-since-2020-featured.jpg",
+        1
+      ]
+    }
+  ]
+}
