@@ -56,6 +56,7 @@ const categories: Record<string, string[]> = {
   ],
   'Statutory deductions': [
     'nssf-employer-details',
+    'employer-shif-not-remitted',
     'sha-planned-treatment',
     'nssf-two-employers',
     'sha-income-change',
@@ -104,6 +105,10 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
+      'double-salary-take-home-kenya',
+      '80000-vs-100000-job-kenya',
+      'loan-due-date-payslip-kenya',
+      'kenya-100000-shopping-basket-since-2020',
       'what-200000-salary-buys-nairobi',
       'verify-job-offer-kenya',
       'graduate-first-payslip-kenya',

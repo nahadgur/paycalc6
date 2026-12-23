@@ -50,6 +50,7 @@ export const SILOS: Silo[] = [
     blurb: 'NSSF, SHIF, and the Housing Levy: the three mandatory deductions that come out of every Kenyan payslip in 2026.',
     spokes: [
       'nssf-employer-details',
+      'employer-shif-not-remitted',
       'sha-planned-treatment',
       'nssf-two-employers',
       'sha-income-change',
@@ -114,6 +115,10 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'double-salary-take-home-kenya',
+      '80000-vs-100000-job-kenya',
+      'loan-due-date-payslip-kenya',
+      'kenya-100000-shopping-basket-since-2020',
       'what-200000-salary-buys-nairobi',
       'verify-job-offer-kenya',
       'graduate-first-payslip-kenya',
@@ -336,6 +341,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'double-salary-take-home-kenya': { href: '/raise-calculator', label: 'Calculate your net pay rise' },
+  '80000-vs-100000-job-kenya': { href: '/salary-comparison', label: 'Compare salaries' },
+  'employer-shif-not-remitted': { href: '/', label: 'Check salary deductions' },
+  'loan-due-date-payslip-kenya': { href: '/', label: 'Calculate your take-home pay' },
+  'kenya-100000-shopping-basket-since-2020': { href: '/', label: 'Calculate your take-home pay' },
   'what-200000-salary-buys-nairobi': { href: '/', label: 'Calculate your take-home pay' },
   'verify-job-offer-kenya': { href: '/salary-comparison', label: 'Compare salaries' },
   'graduate-first-payslip-kenya': { href: '/', label: 'Calculate your take-home pay' },

@@ -1711,6 +1711,48 @@
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-22-production.json",
       "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
+    },
+    {
+      "date": "2026-12-23",
+      "articles": [
+        {
+          "ownerTitleNumber": 9,
+          "title": "Why Earning Twice as Much Doesn't Always Make You Twice as Comfortable",
+          "slug": "double-salary-take-home-kenya",
+          "hub": "/raise-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 17,
+          "title": "Would You Leave a KSh 80,000 Job for One Paying KSh 100,000?",
+          "slug": "80000-vs-100000-job-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 48,
+          "title": "What Happens if Your Employer Deducts SHIF but Doesn't Remit It?",
+          "slug": "employer-shif-not-remitted",
+          "hub": "/",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "ownerTitleNumber": 90,
+          "title": "What Your Payslip Doesn't Tell You About Your Ability to Afford a Loan",
+          "slug": "loan-due-date-payslip-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 93,
+          "title": "What KSh 100,000 Could Buy a Kenyan Employee in 2020 Compared With Today",
+          "slug": "kenya-100000-shopping-basket-since-2020",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "selectionNote": "Owner #9, #17, #48, #90, #93. Evidence and KNBS inputs: docs/research/2026-12-23-editorial.md.",
+      "verificationStatus": "PREPARED"
     }
   ],
   "nextBatch": [

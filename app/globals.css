@@ -403,6 +403,14 @@ input[type="range"]::-moz-range-track {
   overflow: hidden;
 }
 
+@media (max-width: 480px) {
+  .blog-content .price-basket :is(th, td) {
+    padding: 10px 6px;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
 .blog-content thead { background: var(--brand-50); }
 
 .blog-content th {
