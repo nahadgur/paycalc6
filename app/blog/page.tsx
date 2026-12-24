@@ -105,6 +105,9 @@ const categories: Record<string, string[]> = {
     'tax-benefits-for-persons-with-disability-in-kenya',
   ],
   'Salary breakdowns': [
+      'compare-benefits-training-bond-kenya',
+      'salary-loan-buyout-kenya',
+      'kenya-salary-purchasing-power-report',
       'double-salary-take-home-kenya',
       '80000-vs-100000-job-kenya',
       'loan-due-date-payslip-kenya',
@@ -199,6 +202,8 @@ const categories: Record<string, string[]> = {
     'keep-payslips-every-job-kenya',
     'annual-bonus-clear-loans-kenya',
     'lower-salary-fully-remote-job-kenya',
+    'dispute-unauthorised-payroll-deduction-kenya',
+    'three-months-no-payslip-kenya',
     'paid-cash-without-payslip-kenya',
     'payroll-after-suspension-kenya',
     'retention-bonus-agreement-kenya',

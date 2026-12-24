@@ -1759,6 +1759,48 @@
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-23-production.json",
       "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
+    },
+    {
+      "date": "2026-12-24",
+      "articles": [
+        {
+          "ownerTitleNumber": 18,
+          "title": "Why I'd Compare Benefits Before Accepting a Higher Salary",
+          "slug": "compare-benefits-training-bond-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 50,
+          "title": "My Employer Has Deducted Money for Something I Didn't Agree To",
+          "slug": "dispute-unauthorised-payroll-deduction-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 53,
+          "title": "I've Worked for Three Months and Still Haven't Received a Payslip",
+          "slug": "three-months-no-payslip-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "ownerTitleNumber": 76,
+          "title": "Read This Before Taking a Loan Against Your Salary",
+          "slug": "salary-loan-buyout-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "ownerTitleNumber": 95,
+          "title": "The Kenya Salary Purchasing Power Report",
+          "slug": "kenya-salary-purchasing-power-report",
+          "hub": "/raise-calculator",
+          "supportingGuide": "/guides/salary-breakdowns"
+        }
+      ],
+      "selectionNote": "Owner #18, #50, #53, #76 and #95. Source mapping and CPI snapshot in docs/research/2026-12-24-editorial.md.",
+      "verificationStatus": "PREPARED"
     }
   ],
   "nextBatch": [
