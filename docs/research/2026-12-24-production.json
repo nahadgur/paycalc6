@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-24",
+  "releaseCommit": "f45c6759373f06677a188e869106451e8b35f716",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/GwiAueFYWChurjaMv7gHHcDS2jdd",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-24",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Why I'd Compare Benefits Before Accepting a Higher Salary",
+        "url": "https://www.payecalculator.co.ke/blog/compare-benefits-training-bond-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/compare-benefits-training-bond-kenya-featured.jpg"
+      },
+      {
+        "title": "My Employer Has Deducted Money for Something I Didn't Agree To",
+        "url": "https://www.payecalculator.co.ke/blog/dispute-unauthorised-payroll-deduction-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/dispute-unauthorised-payroll-deduction-kenya-featured.jpg"
+      },
+      {
+        "title": "I've Worked for Three Months and Still Haven't Received a Payslip",
+        "url": "https://www.payecalculator.co.ke/blog/three-months-no-payslip-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/three-months-no-payslip-kenya-featured.jpg"
+      },
+      {
+        "title": "Read This Before Taking a Loan Against Your Salary",
+        "url": "https://www.payecalculator.co.ke/blog/salary-loan-buyout-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/salary-loan-buyout-kenya-featured.jpg"
+      },
+      {
+        "title": "The Kenya Salary Purchasing Power Report",
+        "url": "https://www.payecalculator.co.ke/blog/kenya-salary-purchasing-power-report",
+        "calculatorHub": "https://www.payecalculator.co.ke/raise-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/kenya-salary-purchasing-power-report-featured.jpg"
+      }
+    ]
+  },
+  "checks": [
+    "Next build, payroll, blog audit and built release checks passed. 228 rendered articles, five redirects, four excluded drafts.",
+    "30 built and production targets checked including existing inbound articles, contextual links, full body text, SEO titles, descriptions and exact JPEG bytes.",
+    "Chromium CSS viewports on built and production HTML: real browser layout with public site responses via HTTPS curl, not physical devices. Reviewed every hero and matching blog card visually. Single article H1, no horizontal overflow."
+  ],
+  "images": {
+    "compare-benefits-training-bond-kenya": {
+      "bytes": 103106,
+      "sha256": "bf2667ac6045fafd3dbb4a51f253416f03d056d9ccf4311392e6969d43f92c4b",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "dispute-unauthorised-payroll-deduction-kenya": {
+      "bytes": 112034,
+      "sha256": "e1f2a307ea316ed2f853732b56be02b12dddab3955be99b15a1ee58c643b6ffb",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "three-months-no-payslip-kenya": {
+      "bytes": 114385,
+      "sha256": "7018daa136f48d9c10ccdf8dc09858ff34d1cc033faf4bf7bbda4c3bbf6df184",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "salary-loan-buyout-kenya": {
+      "bytes": 134939,
+      "sha256": "d5e3b881e90c58924ea7c63ab66b99608475a0ef8747f0ab5b07344458e0b23d",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "kenya-salary-purchasing-power-report": {
+      "bytes": 146379,
+      "sha256": "dad8fcc07aebe60c7b2b2693bf82bb3c2190c2a93d1b293200eaa0711ef1219c",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    }
+  }
+}
