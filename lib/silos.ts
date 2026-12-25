@@ -98,6 +98,7 @@ export const SILOS: Silo[] = [
       'pension-beneficiary-nominations-in-kenya',
       'check-workplace-pension-contributions',
       'personal-relief-in-kenya',
+      'education-insurance-tax-relief-kenya',
       'claim-tax-relief-through-payroll',
       'documents-for-paye-tax-relief',
       'legal-ways-to-reduce-paye-in-kenya',
@@ -115,6 +116,9 @@ export const SILOS: Silo[] = [
     guideHref: '/guides/salary-breakdowns',
     blurb: 'Exactly what common Kenyan salaries look like after PAYE, NSSF, SHIF, and the Housing Levy, from KES 50,000 to KES 200,000 and beyond.',
     spokes: [
+      'teacher-salary-after-deductions-kenya',
+      'police-officer-payslip-kenya',
+      'security-guard-salary-kenya',
       'compare-benefits-training-bond-kenya',
       'salary-loan-buyout-kenya',
       'kenya-salary-purchasing-power-report',
@@ -299,6 +303,7 @@ export const SILOS: Silo[] = [
       'payroll-contingency-plan-kenya',
       'payroll-handover-checklist-kenya',
       'payroll-year-end-reconciliation-kenya',
+      'staff-loan-fringe-benefit-tax-kenya',
       'payroll-approval-checklist-kenya',
       'payroll-cut-off-dates-kenya',
       'changing-payroll-systems-kenya',
@@ -346,6 +351,11 @@ export function siloByKey(key: string): Silo | undefined {
 // Per-article CTA overrides: where an individual post matches a specific
 // tool more tightly than its silo default. Takes precedence over the silo cta.
 const CTA_OVERRIDES: Record<string, Cta> = {
+  'teacher-salary-after-deductions-kenya': { href: '/', label: 'Check your take-home pay' },
+  'police-officer-payslip-kenya': { href: '/', label: 'Check your take-home pay' },
+  'security-guard-salary-kenya': { href: '/', label: 'Check your take-home pay' },
+  'education-insurance-tax-relief-kenya': { href: '/', label: 'Check your take-home pay' },
+  'staff-loan-fringe-benefit-tax-kenya': { href: '/employer-cost-calculator', label: 'Calculate employer costs' },
   'compare-benefits-training-bond-kenya': { href: '/salary-comparison', label: 'Compare salaries' },
   'dispute-unauthorised-payroll-deduction-kenya': { href: '/', label: 'Calculate your take-home pay' },
   'three-months-no-payslip-kenya': { href: '/', label: 'Calculate your take-home pay' },

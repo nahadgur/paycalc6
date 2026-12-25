@@ -1807,6 +1807,46 @@
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-24-production.json",
       "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
+    },
+    {
+      "date": "2026-12-25",
+      "articles": [
+        {
+          "title": "What Does a Teacher's Salary Really Look Like After Deductions?",
+          "slug": "teacher-salary-after-deductions-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns",
+          "ownerTitleNumber": 31
+        },
+        {
+          "title": "What a Police Officer's Payslip Can Tell You About Their Real Earnings",
+          "slug": "police-officer-payslip-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns",
+          "ownerTitleNumber": 33
+        },
+        {
+          "title": "What a Security Guard's Monthly Salary Really Looks Like",
+          "slug": "security-guard-salary-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/salary-breakdowns",
+          "ownerTitleNumber": 37
+        },
+        {
+          "title": "Education Insurance Tax Relief in Kenya",
+          "slug": "education-insurance-tax-relief-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/tax-relief"
+        },
+        {
+          "title": "Who Pays Fringe Benefit Tax on a Staff Loan in Kenya?",
+          "slug": "staff-loan-fringe-benefit-tax-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Owner #31, #33, #37; secondary education insurance surrender; staff loan employer FBT gap. See docs/research/2026-12-25-editorial.md.",
+      "verificationStatus": "PREPARED"
     }
   ],
   "nextBatch": [
