@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-25",
+  "releaseCommit": "9ec3c66f4a1de65f6edbbf6ed2f3893845ec6696",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/FzvEWcRKT2J1tvBJMHnQR87ABHXE",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-25",
+    "count": 5,
+    "articles": [
+      {
+        "title": "What Does a Teacher's Salary Really Look Like After Deductions?",
+        "url": "https://www.payecalculator.co.ke/blog/teacher-salary-after-deductions-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/teacher-salary-after-deductions-kenya-featured.jpg"
+      },
+      {
+        "title": "What a Police Officer's Payslip Can Tell You About Their Real Earnings",
+        "url": "https://www.payecalculator.co.ke/blog/police-officer-payslip-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/police-officer-payslip-kenya-featured.jpg"
+      },
+      {
+        "title": "What a Security Guard's Monthly Salary Really Looks Like",
+        "url": "https://www.payecalculator.co.ke/blog/security-guard-salary-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/security-guard-salary-kenya-featured.jpg"
+      },
+      {
+        "title": "Education Insurance Tax Relief in Kenya",
+        "url": "https://www.payecalculator.co.ke/blog/education-insurance-tax-relief-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/education-insurance-tax-relief-kenya-featured.jpg"
+      },
+      {
+        "title": "Who Pays Fringe Benefit Tax on a Staff Loan in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/staff-loan-fringe-benefit-tax-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/employer-cost-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/staff-loan-fringe-benefit-tax-kenya-featured.jpg"
+      }
+    ]
+  },
+  "checks": [
+    "Next build, payroll, blog audit and built release checks passed. 233 rendered articles, five redirects, four excluded drafts.",
+    "27 built and production targets checked including existing inbound articles, contextual links, full body text, SEO titles, descriptions and exact JPEG bytes.",
+    "Chromium CSS viewports on built and production HTML: real browser layout with public site responses via HTTPS curl, not physical devices. Reviewed every hero and matching blog card visually. Single article H1, no horizontal overflow."
+  ],
+  "images": {
+    "teacher-salary-after-deductions-kenya": {
+      "bytes": 115225,
+      "sha256": "98bf65e71362889d4494abf0f317c075b4e95549ced6ccc005a249c97855c656",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "police-officer-payslip-kenya": {
+      "bytes": 115778,
+      "sha256": "b240dcdfd7fec2da9e77204b4d56a3b43f1571fc2cdb6c928a21822ab8ba614f",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "security-guard-salary-kenya": {
+      "bytes": 149645,
+      "sha256": "c59e9691b51da3a4ef1d4395d236c6a5b8641b66fa9857da3734a8e15e80264e",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "education-insurance-tax-relief-kenya": {
+      "bytes": 124893,
+      "sha256": "6c111db30802c6fe52cc964180c422a63efd60d5f3f731af37693ea8db69e7d9",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "staff-loan-fringe-benefit-tax-kenya": {
+      "bytes": 148508,
+      "sha256": "f4d16282b4ae3bdbe98b296bc6dd6465b4bf87fc0d393fd7de9577f555e8cb8f",
+      "measurements": [
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 340,
+          "documentWidth": 340,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 390,
+          "documentWidth": 390,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "hero",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "viewport": 1440,
+          "documentWidth": 1440,
+          "location": "card",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    }
+  }
+}
