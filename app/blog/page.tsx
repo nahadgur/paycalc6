@@ -55,6 +55,7 @@ const categories: Record<string, string[]> = {
     'working-backwards-from-net-to-gross-salary-in-kenya',
   ],
   'Statutory deductions': [
+    'nssf-service-pay-kenya',
     'nssf-employer-details',
     'employer-shif-not-remitted',
     'sha-planned-treatment',
@@ -143,6 +144,7 @@ const categories: Record<string, string[]> = {
     'civil-engineer-take-home-pay-kenya',
     'inflation-real-value-salary-kenya',
 
+    'equal-pay-work-equal-value-kenya',
     'salary-reduction-without-agreement-kenya',
     'housekeeper-on-80000-salary-kenya',
     'university-lecturer-payslip-example-kenya',
@@ -211,6 +213,8 @@ const categories: Record<string, string[]> = {
     'paid-cash-without-payslip-kenya',
     'payroll-after-suspension-kenya',
     'retention-bonus-agreement-kenya',
+      'cash-shortage-salary-deduction-kenya',
+      'per-diem-paye-kenya',
       'expense-claim-reconciliation-kenya',
       'employer-closed-unpaid-wages-kenya',
       'piece-rate-wages-paye-kenya',
@@ -270,6 +274,7 @@ const categories: Record<string, string[]> = {
     'payroll-handover-checklist-kenya',
     'payroll-year-end-reconciliation-kenya',
     'staff-loan-fringe-benefit-tax-kenya',
+    'nita-training-levy-kenya',
     'payroll-approval-checklist-kenya',
     'payroll-cut-off-dates-kenya',
     'changing-payroll-systems-kenya',

@@ -1853,6 +1853,43 @@
       "fullyVerifiedCount": 5,
       "verificationEvidence": "docs/research/2026-12-25-production.json",
       "privateDotDelivery": "Private Dot messaging unavailable. Report in run response."
+    },
+    {
+      "date": "2026-12-26",
+      "articles": [
+        {
+          "title": "Can You Claim Service Pay if You Paid NSSF in Kenya?",
+          "slug": "nssf-service-pay-kenya",
+          "hub": "/nssf-calculator",
+          "supportingGuide": "/guides/statutory-deductions"
+        },
+        {
+          "title": "Can Your Employer Deduct a Till Shortage in Kenya?",
+          "slug": "cash-shortage-salary-deduction-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "title": "Equal Pay for Work of Equal Value in Kenya: How to Compare Jobs",
+          "slug": "equal-pay-work-equal-value-kenya",
+          "hub": "/salary-comparison",
+          "supportingGuide": "/guides/salary-breakdowns"
+        },
+        {
+          "title": "Is Per Diem Taxable in Kenya? The KSh 10,000 Daily Rule",
+          "slug": "per-diem-paye-kenya",
+          "hub": "/",
+          "supportingGuide": "/guides/employment-situations"
+        },
+        {
+          "title": "NITA Training Levy in Kenya: Who Pays and How to File",
+          "slug": "nita-training-levy-kenya",
+          "hub": "/employer-cost-calculator",
+          "supportingGuide": "/guides/employer-guide"
+        }
+      ],
+      "selectionNote": "Distinct calculator gaps after screening the December and legacy queues; see docs/research/2026-12-26-editorial.md. No numbered title reused.",
+      "verificationStatus": "PREPARED"
     }
   ],
   "nextBatch": [
