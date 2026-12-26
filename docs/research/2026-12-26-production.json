@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-26",
+  "releaseCommit": "1e210a65a6d940b79b1637ed08ef43e1abc65a54",
+  "vercelStatus": "success",
+  "deploymentUrl": "https://vercel.com/vchatwani-7631s-projects/paycalc5-ik41/77mff9o4GrQYmAL7Y45AAyTy7eq9",
+  "livePublishingCheck": {
+    "status": "PASS",
+    "mode": "production",
+    "date": "2026-12-26",
+    "count": 5,
+    "articles": [
+      {
+        "title": "Can You Claim Service Pay if You Paid NSSF in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/nssf-service-pay-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/nssf-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/nssf-service-pay-kenya-featured.jpg"
+      },
+      {
+        "title": "Can Your Employer Deduct a Till Shortage in Kenya?",
+        "url": "https://www.payecalculator.co.ke/blog/cash-shortage-salary-deduction-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/cash-shortage-salary-deduction-kenya-featured.jpg"
+      },
+      {
+        "title": "Equal Pay for Work of Equal Value in Kenya: How to Compare Jobs",
+        "url": "https://www.payecalculator.co.ke/blog/equal-pay-work-equal-value-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/salary-comparison",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/equal-pay-work-equal-value-kenya-featured.jpg"
+      },
+      {
+        "title": "Is Per Diem Taxable in Kenya? The KSh 10,000 Daily Rule",
+        "url": "https://www.payecalculator.co.ke/blog/per-diem-paye-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/per-diem-paye-kenya-featured.jpg"
+      },
+      {
+        "title": "NITA Training Levy in Kenya: Who Pays and How to File",
+        "url": "https://www.payecalculator.co.ke/blog/nita-training-levy-kenya",
+        "calculatorHub": "https://www.payecalculator.co.ke/employer-cost-calculator",
+        "featuredImage": "https://www.payecalculator.co.ke/blog-images/nita-training-levy-kenya-featured.jpg"
+      }
+    ]
+  },
+  "localChecks": "Build, blog audit (238 pages, 5 redirects, 4 excluded drafts), payroll regression suite and daily checker passed.",
+  "additionalChecks": "32 site destinations checked in build and production, including contextual inbound links, exact article bodies, meta titles, descriptions, indexability and byte-identical featured images.",
+  "visualReview": "Local and production: Playwright Chromium responsive CSS viewports, not physical devices. Production requests via curl HTTPS limited to the public site. All five article images and exact index cards decoded and visually inspected at each width. Measurements agree across environments; rendered article text matches.",
+  "productionMeasurements": [
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "hero",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "hero",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "hero",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "hero",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "hero",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "card",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "card",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "card",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "card",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "card",
+      "viewport": 340,
+      "documentWidth": 340,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "hero",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "hero",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "hero",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "hero",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "hero",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "card",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "card",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "card",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "card",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "card",
+      "viewport": 390,
+      "documentWidth": 390,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "hero",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "hero",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "hero",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "hero",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "hero",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nssf-service-pay-kenya",
+      "view": "card",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "cash-shortage-salary-deduction-kenya",
+      "view": "card",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "equal-pay-work-equal-value-kenya",
+      "view": "card",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "per-diem-paye-kenya",
+      "view": "card",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    },
+    {
+      "slug": "nita-training-levy-kenya",
+      "view": "card",
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "intrinsic": [
+        1200,
+        630
+      ]
+    }
+  ]
+}
